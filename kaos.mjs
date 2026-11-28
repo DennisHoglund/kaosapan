@@ -1,0 +1,263 @@
+// Kaosapan – släpper gremlins.js lös på sidor och sparar allt som går sönder.
+// Användning:
+//   node kaos.mjs                              # hela configen, seed från datum
+//   node kaos.mjs --seed 4711 --page /sv/ --device "iPhone 14" --actions 200
+//   node kaos.mjs --config test/fixture.config.json --out test/out
+import { chromium, webkit, firefox, devices } from '@playwright/test';
+import fs from 'node:fs';
+import path from 'node:path';
+import { createRequire } from 'node:module';
+
+const require = createRequire(import.meta.url);
+const GREMLINS = require.resolve('gremlins.js/dist/gremlins.min.js');
+
+const args = parseArgs(process.argv.slice(2));
+const cfg = JSON.parse(fs.readFileSync(args.config || 'kaos.config.json', 'utf8'));
+const outRoot = args.out || 'docs/data';
+const traceRoot = args.traces || 'out/traces';
+const baseSeed = Number(args.seed ?? todaySeed());
+const pages = args.page ? [args.page] : cfg.pages;
+const deviceNames = args.device ? [args.device] : cfg.devices;
+const actions = Number(args.actions ?? cfg.actionsPerSession);
+const channel = process.env.KAOS_CHANNEL; // t.ex. "chrome" lokalt
+const executablePath = process.env.KAOS_CHROMIUM; // valfri sökväg till egen Chromium
+
+const runId = new Date().toISOString().replace(/[:.]/g, '-').slice(0, 19);
+const runDir = path.join(outRoot, 'runs', runId);
+fs.mkdirSync(runDir, { recursive: true });
+
+const sessions = [];
+let n = 0;
+for (const pagePath of pages) {
+  for (const deviceName of deviceNames) {
+    const seed = baseSeed + n++;
+    const s = await runSession({ pagePath, deviceName, seed });
+    sessions.push(s);
+    const f = s.findings.length;
+    console.log(`${f ? '!!' : 'ok'} ${deviceName.padEnd(10)} ${pagePath.padEnd(34)} seed ${seed}  ${s.steps.length} steg  ${f} fynd`);
+  }
+}
+
+const summary = {
+  runId,
+  date: new Date().toISOString(),
+  baseUrl: cfg.baseUrl,
+  baseSeed,
+  sessions: sessions.length,
+  findings: sessions.reduce((a, s) => a + s.findings.length, 0),
+  bySeverity: countBy(sessions.flatMap((s) => s.findings), 'severity'),
+};
+fs.writeFileSync(path.join(runDir, 'result.json'), JSON.stringify({ ...summary, sessions }, null, 1));
+updateIndex(summary);
+console.log(`\nKörning ${runId}: ${summary.findings} fynd i ${summary.sessions} sessioner → ${runDir}`);
+if (args['fail-on-findings'] && summary.findings > 0) process.exitCode = 1;
+
+// ---------------------------------------------------------------------------
+
+async function runSession({ pagePath, deviceName, seed }) {
+  const device = devices[deviceName];
+  if (!device) throw new Error(`Okänd device: ${deviceName}`);
+  const id = `${slug(pagePath)}__${slug(deviceName)}__${seed}`;
+  const dir = path.join(runDir, id);
+  const tmpVideo = path.join('out', 'video-tmp', id);
+  fs.mkdirSync(dir, { recursive: true });
+
+  const browserType = { chromium, webkit, firefox }[device.defaultBrowserType] || chromium;
+  const launchOpts = browserType !== chromium ? {} : executablePath ? { executablePath } : channel ? { channel } : {};
+  const browser = await browserType.launch(launchOpts);
+  const context = await browser.newContext({
+    ...device,
+    locale: 'sv-SE',
+    acceptDownloads: false,
+    recordVideo: { dir: tmpVideo, size: device.viewport },
+  });
+  await context.tracing.start({ screenshots: true, snapshots: true });
+  await context.addInitScript({ path: GREMLINS });
+
+  const startUrl = cfg.baseUrl + pagePath;
+  const t0 = Date.now();
+  const steps = [];
+  const findings = [];
+  const shots = [];
+  const seenFindings = new Set();
+  const page = await context.newPage();
+
+  const allowed = (u) => {
+    try { return cfg.allowedHosts.includes(new URL(u).hostname); } catch { return false; }
+  };
+  const addFinding = (type, severity, message, extra = {}) => {
+    const key = `${type}|${message}|${pathOf(page.url())}`;
+    if (seenFindings.has(key)) return;
+    seenFindings.add(key);
+    findings.push({ type, severity, message: String(message).slice(0, 500), step: steps.length, url: page.url(), t: Date.now() - t0, ...extra });
+  };
+
+  await page.exposeBinding('__kaosLog', (_src, e) => {
+    steps.push({ i: steps.length + 1, t: Date.now() - t0, url: page.url(), ...e });
+  });
+  await context.route('**/*', (route) => {
+    const req = route.request();
+    if (req.isNavigationRequest() && req.frame() === page.mainFrame()) {
+      const u = req.url();
+      if (!allowed(u) || /\.(pdf|docx?|xlsx?|zip)(\?|$)/i.test(u)) {
+        steps.push({ i: steps.length + 1, t: Date.now() - t0, url: page.url(), type: 'blockerad', note: u });
+        return route.abort();
+      }
+    }
+    return route.continue();
+  });
+
+  page.on('pageerror', (e) => addFinding('js-error', 'hög', e.message, { stack: (e.stack || '').slice(0, 1500) }));
+  page.on('crash', () => addFinding('crash', 'hög', 'Sidan kraschade'));
+  page.on('console', (m) => {
+    if (m.type() !== 'error') return;
+    const text = m.text();
+    if (cfg.ignoreConsole?.some((s) => text.includes(s) || (m.location().url || '').includes(s))) return;
+    if (/net::ERR_FAILED|ERR_BLOCKED|Failed to load resource/.test(text)) return; // blockeringar + http-fel fångas redan via response
+    addFinding('console-error', 'låg', text, { source: m.location().url });
+  });
+  page.on('response', (r) => {
+    const rt = r.request().resourceType();
+    if (r.status() < 400 || !allowed(r.url()) || !['document', 'xhr', 'fetch'].includes(rt)) return;
+    addFinding(`http-${r.status()}`, r.status() >= 500 ? 'hög' : 'medel', `${r.status()} ${pathOf(r.url())}`, { resource: rt });
+  });
+  page.on('dialog', (d) => d.dismiss().catch(() => {}));
+  let needSnap = true;
+  page.on('framenavigated', (f) => {
+    if (f !== page.mainFrame()) return;
+    if (steps.length) steps.push({ i: steps.length + 1, t: Date.now() - t0, url: f.url(), type: 'navigering' });
+    needSnap = true;
+  });
+
+  const snap = async (reason) => {
+    const file = `shot-${shots.length}.jpg`;
+    try {
+      await page.screenshot({ path: path.join(dir, file), type: 'jpeg', quality: 55 });
+      shots.push({ file, step: steps.length, url: page.url(), reason });
+    } catch {}
+  };
+
+  try {
+    await page.goto(startUrl, { waitUntil: 'domcontentloaded', timeout: 30000 });
+    await page.waitForLoadState('load', { timeout: 15000 }).catch(() => {});
+  } catch (e) {
+    addFinding('start-fel', 'hög', `Kunde inte öppna ${startUrl}: ${e.message.split('\n')[0]}`);
+  }
+
+  let batch = 0;
+  let stuck = 0;
+  while (steps.length < actions && stuck < 8 && findings.every((f) => f.type !== 'crash')) {
+    if (!allowed(page.url())) {
+      steps.push({ i: steps.length + 1, t: Date.now() - t0, url: page.url(), type: 'tillbaka' });
+      await page.goBack().catch(() => page.goto(startUrl).catch(() => {}));
+    }
+    if (needSnap) {
+      needSnap = false;
+      if (shots.length < 15) await snap('ny sida');
+    }
+    const before = steps.length;
+    try {
+      if (!(await page.evaluate(() => !!window.gremlins).catch(() => false))) await page.addScriptTag({ path: GREMLINS }).catch(() => {});
+      await page.evaluate(unleash, { seed: seed * 1000 + batch, nb: Math.min(cfg.batchSize, actions - steps.length), delay: cfg.delayMs });
+    } catch (e) {
+      if (process.env.KAOS_DEBUG) console.warn('  batch-fel:', e.message.split('\n')[0]);
+      // navigering mitt i en batch förstör kontexten – vänta in nya sidan och fortsätt
+      await page.waitForLoadState('domcontentloaded', { timeout: 15000 }).catch(() => {});
+    }
+    stuck = steps.length === before ? stuck + 1 : 0;
+    batch++;
+    if (findings.some((f) => !f.shot)) {
+      await snap('fynd');
+      for (const f of findings) if (!f.shot) f.shot = shots.at(-1)?.file;
+    }
+  }
+
+  const hasFindings = findings.length > 0;
+  const tracePath = path.join(traceRoot, `${id}.zip`);
+  if (hasFindings) fs.mkdirSync(traceRoot, { recursive: true });
+  await context.tracing.stop(hasFindings ? { path: tracePath } : {});
+  const video = page.video();
+  await page.close().catch(() => {});
+  let videoFile = null;
+  if (video) {
+    if (hasFindings) {
+      try {
+        await video.saveAs(path.join(dir, 'video.webm'));
+        videoFile = 'video.webm';
+      } catch (e) {
+        console.warn(`  (ingen video: ${e.message.split('\n')[0]})`);
+      }
+    }
+  }
+  await context.close();
+  await browser.close();
+  fs.rmSync(tmpVideo, { recursive: true, force: true });
+  if (!hasFindings) {
+    // inga fynd: behåll bara första skärmdumpen som bakgrund
+    for (const s of shots.slice(1)) fs.rmSync(path.join(dir, s.file), { force: true });
+    shots.splice(1);
+  }
+
+  return {
+    id, page: pagePath, startUrl, device: deviceName, browser: device.defaultBrowserType,
+    viewport: device.viewport, seed, durationMs: Date.now() - t0,
+    steps, findings, shots, video: videoFile, trace: hasFindings ? path.basename(tracePath) : null,
+    replay: `node kaos.mjs --page "${pagePath}" --device "${deviceName}" --seed ${seed} --actions ${actions}`,
+  };
+}
+
+// Körs i webbläsaren
+async function unleash({ seed, nb, delay }) {
+  const g = window.gremlins;
+  const log = (...a) => {
+    if (a[0] !== 'gremlin') return;
+    const at = a.indexOf('at');
+    const nums = a.filter((v) => typeof v === 'number');
+    const kind = String(a[1]).trim().replace(' type', '');
+    const e = { type: kind };
+    if (kind === 'clicker' || kind === 'toucher') e.action = a[2];
+    if (kind === 'typer') e.action = `tangent "${a[2]}"`;
+    if (kind === 'formFiller') e.action = a.slice(2).filter((v) => typeof v === 'string').join(' ').slice(0, 60);
+    if (kind === 'scroller') e.action = 'scroll';
+    const xy = at > -1 ? a.slice(at + 1).filter((v) => typeof v === 'number') : nums;
+    if (xy.length >= 2) { e.x = Math.round(xy[0]); e.y = Math.round(xy[1]); }
+    window.__kaosLog(e);
+  };
+  const noop = () => {};
+  await g.createHorde({
+    species: [
+      g.species.clicker({ clickTypes: ['click', 'click', 'click', 'dblclick'], showAction: () => {}, log: true }),
+      g.species.toucher({ touchTypes: ['tap', 'tap', 'doubletap', 'gesture'], showAction: () => {}, log: true }),
+      g.species.formFiller({ showAction: () => {}, log: true }),
+      g.species.scroller({ log: true }),
+      g.species.typer({ log: true }),
+    ],
+    mogwais: [g.mogwais.alert(), g.mogwais.gizmo({ maxErrors: 1000 })],
+    strategies: [g.strategies.distribution({ distribution: [0.3, 0.25, 0.15, 0.2, 0.1], delay, nb })],
+    randomizer: new g.Chance(seed),
+    logger: { log, info: noop, warn: noop, error: noop },
+  }).unleash();
+}
+
+function updateIndex(summary) {
+  const file = path.join(outRoot, 'index.json');
+  let idx = [];
+  try { idx = JSON.parse(fs.readFileSync(file, 'utf8')); } catch {}
+  idx = [summary, ...idx.filter((r) => r.runId !== summary.runId)];
+  for (const old of idx.slice(cfg.keepRuns)) fs.rmSync(path.join(outRoot, 'runs', old.runId), { recursive: true, force: true });
+  fs.writeFileSync(file, JSON.stringify(idx.slice(0, cfg.keepRuns), null, 1));
+}
+
+function parseArgs(a) {
+  const o = {};
+  for (let i = 0; i < a.length; i++) {
+    if (!a[i].startsWith('--')) continue;
+    const k = a[i].slice(2);
+    o[k] = a[i + 1] && !a[i + 1].startsWith('--') ? a[++i] : true;
+  }
+  return o;
+}
+function todaySeed() { const d = new Date(); return Number(`${d.getUTCFullYear() % 100}${String(d.getUTCMonth() + 1).padStart(2, '0')}${String(d.getUTCDate()).padStart(2, '0')}`) * 100; }
+function slug(s) { return s.replace(/[^a-z0-9]+/gi, '-').replace(/^-|-$/g, '').toLowerCase() || 'start'; }
+function pathOf(u) { try { const x = new URL(u); return x.pathname + x.search; } catch { return u; } }
+function countBy(arr, k) { return arr.reduce((o, x) => ((o[x[k]] = (o[x[k]] || 0) + 1), o), {}); }

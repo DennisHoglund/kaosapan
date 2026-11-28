@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#050805">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Kaosapan</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="row"><span class="prompt">&gt; kaosapan</span><span id="clock" class="dim"></span></div>
+  <div id="summary" class="dim">laddar…</div>
+  <label class="dim">körning <select id="runSel"></select></label>
+</header>
+
+<main>
+  <section id="listView">
+    <div class="tabs"><button data-f="fynd" class="on">med fynd</button><button data-f="alla">alla</button></div>
+    <ul id="sessions"></ul>
+    <h2>&gt; oftast trasigt</h2>
+    <ul id="stats" class="stats"></ul>
+  </section>
+
+  <section id="detailView" hidden>
+    <button id="back" class="link">&lt; tillbaka</button>
+    <div id="dHead"></div>
+    <div class="screen-wrap">
+      <div id="screen">
+        <img id="shot" alt="Skärmdump av sidan">
+        <svg id="overlay" preserveAspectRatio="none"></svg>
+        <div id="boom" hidden></div>
+      </div>
+    </div>
+    <div class="controls">
+      <button id="play">▶ spela upp</button>
+      <input id="scrub" type="range" min="0" value="0" step="1" aria-label="Steg">
+      <span id="stepNo" class="dim">0</span>
+    </div>
+    <pre id="log" class="log"></pre>
+    <h2>&gt; fynd</h2>
+    <ul id="findings"></ul>
+    <div id="videoBox"></div>
+    <h2>&gt; kör om exakt samma kaos</h2>
+    <pre id="cmd" class="cmd"></pre>
+    <button id="copy">kopiera kommando</button>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

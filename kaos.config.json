@@ -1,0 +1,18 @@
+{
+  "baseUrl": "https://www.riksdagen.se",
+  "allowedHosts": ["www.riksdagen.se", "riksdagen.se"],
+  "pages": [
+    "/sv/",
+    "/sv/aktuellt/",
+    "/sv/dokument-och-lagar/",
+    "/sv/ledamoter-och-partier/",
+    "/sv/webb-tv/",
+    "/sv/sa-funkar-riksdagen/ordbok/"
+  ],
+  "devices": ["iPhone 14", "Pixel 7"],
+  "actionsPerSession": 300,
+  "batchSize": 25,
+  "delayMs": 60,
+  "keepRuns": 30,
+  "ignoreConsole": ["favicon", "googletagmanager", "siteimprove"]
+}

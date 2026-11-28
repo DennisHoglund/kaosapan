@@ -1,0 +1,175 @@
+const $ = (s) => document.querySelector(s);
+const NS = 'http://www.w3.org/2000/svg';
+const state = { runs: [], run: null, filter: 'fynd', session: null, step: 0, timer: null };
+
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+setInterval(() => ($('#clock').textContent = new Date().toLocaleTimeString('sv-SE')), 1000);
+
+init();
+
+async function init() {
+  try {
+    state.runs = await (await fetch('data/index.json', { cache: 'no-store' })).json();
+  } catch { state.runs = []; }
+  if (!state.runs.length) {
+    $('#summary').textContent = 'inga körningar än – apan sover';
+    $('#sessions').innerHTML = '<li class="empty">Kör workflowet "Kaosapan" i GitHub Actions.</li>';
+    return;
+  }
+  $('#runSel').innerHTML = state.runs
+    .map((r) => `<option value="${r.runId}">${fmtDate(r.date)} · ${r.findings} fynd</option>`)
+    .join('');
+  $('#runSel').onchange = (e) => loadRun(e.target.value);
+  document.querySelectorAll('.tabs button').forEach((b) => (b.onclick = () => {
+    state.filter = b.dataset.f;
+    document.querySelectorAll('.tabs button').forEach((x) => x.classList.toggle('on', x === b));
+    renderList();
+  }));
+  $('#back').onclick = () => location.hash = '';
+  window.onhashchange = route;
+  await loadRun(state.runs[0].runId);
+}
+
+async function loadRun(runId) {
+  state.run = await (await fetch(`data/runs/${runId}/result.json`)).json();
+  state.run.dir = `data/runs/${runId}`;
+  const r = state.run;
+  const sev = r.bySeverity || {};
+  $('#summary').innerHTML = `${r.sessions.length} sessioner · ${r.sessions.reduce((a, s) => a + s.steps.length, 0)} handlingar · `
+    + `<span class="hög">${sev['hög'] || 0} hög</span> <span class="medel">${sev.medel || 0} medel</span> <span class="låg">${sev['låg'] || 0} låg</span>`;
+  renderList();
+  renderStats();
+  route();
+}
+
+function renderList() {
+  const list = state.run.sessions.filter((s) => state.filter === 'alla' || s.findings.length);
+  $('#sessions').innerHTML = list.length ? list.map((s) => {
+    const worst = worstSev(s.findings);
+    return `<li data-id="${s.id}">
+      <div class="s-top"><span class="s-page">${s.page}</span><span class="badge ${worst}">${s.findings.length ? '● ' + s.findings.length + ' fynd' : '○ ok'}</span></div>
+      <div class="dim">${s.device} · ${s.browser} · seed ${s.seed} · ${s.steps.length} steg</div>
+      ${s.findings[0] ? `<div class="${s.findings[0].severity}">${esc(s.findings[0].message.slice(0, 90))}</div>` : ''}
+    </li>`;
+  }).join('') : '<li class="empty">Inga fynd i den här körningen. Apan är besviken.</li>';
+  document.querySelectorAll('#sessions li[data-id]').forEach((li) => (li.onclick = () => (location.hash = li.dataset.id)));
+}
+
+function renderStats() {
+  const count = {};
+  for (const s of state.run.sessions) for (const f of s.findings) {
+    const p = safePath(f.url);
+    count[p] = (count[p] || 0) + 1;
+  }
+  const rows = Object.entries(count).sort((a, b) => b[1] - a[1]).slice(0, 8);
+  const max = rows[0]?.[1] || 1;
+  $('#stats').innerHTML = rows.length
+    ? rows.map(([p, n]) => `<li><span class="s-page">${esc(p)}</span><span><span class="bar">${'▮'.repeat(Math.ceil((n / max) * 8))}</span> ${n}</span></li>`).join('')
+    : '<li class="dim">inget att visa</li>';
+}
+
+function route() {
+  const id = decodeURIComponent(location.hash.slice(1));
+  const s = state.run?.sessions.find((x) => x.id === id);
+  stop();
+  $('#listView').hidden = !!s;
+  $('#detailView').hidden = !s;
+  if (s) openSession(s);
+  window.scrollTo(0, 0);
+}
+
+function openSession(s) {
+  state.session = s;
+  const end = s.findings.length ? Math.max(...s.findings.map((f) => f.step)) : s.steps.length;
+  $('#dHead').innerHTML = `<div class="s-page">${esc(s.page)}</div>
+    <div class="dim">${s.device} · ${s.browser} · seed ${s.seed} · ${s.steps.length} steg · ${(s.durationMs / 1000).toFixed(1)} s</div>`;
+  $('#overlay').setAttribute('viewBox', `0 0 ${s.viewport.width} ${s.viewport.height}`);
+  $('#scrub').max = s.steps.length;
+  $('#scrub').oninput = (e) => { stop(); show(Number(e.target.value)); };
+  $('#play').onclick = () => (state.timer ? stop() : play());
+  $('#log').innerHTML = s.steps.map((st) => `<span data-i="${st.i}" class="${stepClass(st)}">${fmtStep(st)}</span>`).join('\n');
+  $('#findings').innerHTML = s.findings.length ? s.findings.map((f, i) => `<li class="${f.severity}" data-i="${i}">
+      <span class="${f.severity}">● ${f.type}</span> ${esc(f.message.slice(0, 200))}
+      <small>steg ${f.step} · ${esc(safePath(f.url))}${f.stack ? '\n' + esc(f.stack.split('\n').slice(1, 3).join(' ')) : ''}</small></li>`).join('')
+    : '<li class="dim">inga fynd</li>';
+  document.querySelectorAll('#findings li[data-i]').forEach((li) => (li.onclick = () => {
+    stop();
+    show(s.findings[li.dataset.i].step);
+    $('#screen').scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }));
+  $('#videoBox').innerHTML = s.video ? `<h2>&gt; video</h2><video src="${state.run.dir}/${s.id}/${s.video}" controls playsinline muted></video>` : '';
+  $('#cmd').textContent = s.replay;
+  $('#copy').onclick = () => navigator.clipboard?.writeText(s.replay).then(() => ($('#copy').textContent = 'kopierat ✓'));
+  show(end);
+}
+
+function show(k) {
+  const s = state.session;
+  state.step = k;
+  $('#scrub').value = k;
+  $('#stepNo').textContent = `${k}/${s.steps.length}`;
+
+  const curUrl = (s.steps[k - 1] || {}).url || s.startUrl;
+  const shot = [...s.shots].reverse().find((x) => x.step <= k && x.url === curUrl)
+    || [...s.shots].reverse().find((x) => x.step <= k) || s.shots[0];
+  if (shot) $('#shot').src = `${state.run.dir}/${s.id}/${shot.file}`;
+
+  // rita prickar för stegen på aktuell sida (sedan senaste navigering)
+  const svg = $('#overlay');
+  svg.innerHTML = '';
+  let from = 0;
+  for (let i = k - 1; i >= 0; i--) if (s.steps[i].type === 'navigering') { from = i + 1; break; }
+  const pts = s.steps.slice(from, k).filter((st) => Number.isFinite(st.x) && st.type !== 'scroller' && st.url === curUrl).slice(-30);
+  const r = s.viewport.width / 60;
+  pts.forEach((p, idx) => {
+    const last = idx === pts.length - 1;
+    if (idx > 0) line(svg, pts[idx - 1], p, r);
+    const c = el(svg, 'circle', { cx: p.x, cy: p.y, r: last ? r * 1.4 : r, fill: last ? '#ffc23d' : '#39ff7a', opacity: last ? 1 : 0.75 });
+    if (p.type === 'typer') c.setAttribute('fill', '#6fd0ff');
+    if (pts.length - idx <= 12) {
+      const t = el(svg, 'text', { x: p.x + r * 1.6, y: p.y - r, fill: '#ffc23d', 'font-size': r * 2.2, 'font-family': 'monospace' });
+      t.textContent = p.i;
+    }
+  });
+
+  const hit = s.findings.filter((f) => f.step <= k && f.step > k - 3).sort((a, b) => sevRank(b.severity) - sevRank(a.severity))[0];
+  $('#boom').hidden = !hit;
+  if (hit) $('#boom').innerHTML = `${hit.severity === 'hög' ? 'KRASCH' : 'FEL'} · ${hit.type}<br><small>${esc(hit.message.slice(0, 80))}</small>`;
+
+  document.querySelectorAll('#log .cur').forEach((x) => x.classList.remove('cur'));
+  const cur = document.querySelector(`#log [data-i="${k}"]`);
+  if (cur) { cur.classList.add('cur'); cur.scrollIntoView({ block: 'nearest' }); }
+}
+
+function play() {
+  const s = state.session;
+  if (state.step >= s.steps.length) state.step = 0;
+  $('#play').textContent = '❚❚ paus';
+  state.timer = setInterval(() => {
+    if (state.step >= s.steps.length) return stop();
+    show(state.step + 1);
+    if (s.findings.some((f) => f.step === state.step && f.severity === 'hög')) stop();
+  }, 140);
+}
+function stop() {
+  clearInterval(state.timer);
+  state.timer = null;
+  $('#play').textContent = '▶ spela upp';
+}
+
+function line(svg, a, b, r) { el(svg, 'line', { x1: a.x, y1: a.y, x2: b.x, y2: b.y, stroke: '#ffc23d', 'stroke-width': r / 3, opacity: 0.45 }); }
+function el(p, t, a) { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; }
+function fmtStep(st) {
+  const n = String(st.i).padStart(3, '0');
+  if (st.type === 'navigering') return `${n} → ${safePath(st.url)}`;
+  if (st.type === 'blockerad') return `${n} ⨯ blockerade ${st.note}`;
+  if (st.type === 'tillbaka') return `${n} ← tillbaka (lämnade sajten)`;
+  const where = Number.isFinite(st.x) && st.type !== 'scroller' ? ` @ ${st.x},${st.y}` : '';
+  return `${n} ${st.type} ${st.action || ''}${where}`;
+}
+function stepClass(st) { return st.type === 'navigering' ? 'nav' : st.type === 'blockerad' ? 'bad' : ''; }
+function sevRank(s) { return { hög: 3, medel: 2, låg: 1 }[s] || 0; }
+function worstSev(f) { return f.reduce((w, x) => (sevRank(x.severity) > sevRank(w) ? x.severity : w), 'låg'); }
+function safePath(u) { try { const x = new URL(u); return x.pathname + x.search; } catch { return u; } }
+function fmtDate(d) { return new Date(d).toLocaleString('sv-SE', { dateStyle: 'short', timeStyle: 'short' }); }
+function esc(s) { return String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }

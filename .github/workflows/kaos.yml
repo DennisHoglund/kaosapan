@@ -1,0 +1,85 @@
+name: Kaosapan
+
+on:
+  schedule:
+    - cron: '17 2 * * *'   # 03:17 svensk vintertid
+  workflow_dispatch:
+    inputs:
+      page:
+        description: 'En sida, t.ex. /sv/webb-tv/ (tomt = alla i configen)'
+        required: false
+      device:
+        description: 'En device, t.ex. "iPhone 14" (tomt = alla)'
+        required: false
+      seed:
+        description: 'Seed för att köra om exakt samma kaos (tomt = dagens)'
+        required: false
+      actions:
+        description: 'Antal handlingar per session'
+        required: false
+        default: '300'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: kaosapan
+  cancel-in-progress: false
+
+jobs:
+  kaos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium webkit
+
+      - name: Släpp apan
+        run: |
+          mkdir -p out
+          ARGS=()
+          [ -n "${{ inputs.page }}" ]    && ARGS+=(--page "${{ inputs.page }}")
+          [ -n "${{ inputs.device }}" ]  && ARGS+=(--device "${{ inputs.device }}")
+          [ -n "${{ inputs.seed }}" ]    && ARGS+=(--seed "${{ inputs.seed }}")
+          [ -n "${{ inputs.actions }}" ] && ARGS+=(--actions "${{ inputs.actions }}")
+          node kaos.mjs "${ARGS[@]}" | tee out/summary.txt || true
+
+      - name: Sammanfattning
+        if: always()
+        run: |
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          cat out/summary.txt >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Spara traces
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: traces-${{ github.run_id }}
+          path: out/traces
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Committa resultat
+        run: |
+          git config user.name "kaosapan[bot]"
+          git config user.email "kaosapan@users.noreply.github.com"
+          git add docs/data
+          git commit -m "Kaosapan: körning $(date -u +%F)" || exit 0
+          git pull --rebase origin main
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - uses: actions/deploy-pages@v4

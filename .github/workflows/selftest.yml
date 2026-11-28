@@ -1,0 +1,29 @@
+name: Självtest
+
+# Testar testaren: apan släpps på en lokal sida med kända buggar och måste hitta dem.
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['docs/data/**']
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  selftest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm test
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: selftest-out
+          path: test/out
+          retention-days: 7
