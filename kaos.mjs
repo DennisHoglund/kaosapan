@@ -68,6 +68,7 @@ async function runSession({ pagePath, deviceName, seed }) {
   const context = await browser.newContext({
     ...device,
     locale: 'sv-SE',
+    timezoneId: 'Europe/Stockholm',
     acceptDownloads: false,
     recordVideo: { dir: tmpVideo, size: device.viewport },
   });
@@ -107,7 +108,10 @@ async function runSession({ pagePath, deviceName, seed }) {
     return route.continue();
   });
 
-  page.on('pageerror', (e) => addFinding('js-error', 'hög', e.message, { stack: (e.stack || '').slice(0, 1500) }));
+  page.on('pageerror', (e) => {
+    const hydration = /Minified React error #(418|423|425)|Hydration failed/.test(e.message);
+    addFinding(hydration ? 'react-hydrering' : 'js-error', hydration ? 'medel' : 'hög', e.message, { stack: (e.stack || '').slice(0, 1500) });
+  });
   page.on('crash', () => addFinding('crash', 'hög', 'Sidan kraschade'));
   page.on('console', (m) => {
     if (m.type() !== 'error') return;
