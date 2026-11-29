@@ -10,6 +10,8 @@
     "/sv/sa-funkar-riksdagen/ordbok/"
   ],
   "devices": ["iPhone 14", "Pixel 7"],
+  "randomPages": 6,
+  "wanderEvery": 75,
   "actionsPerSession": 300,
   "batchSize": 25,
   "delayMs": 60,

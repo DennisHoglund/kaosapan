@@ -48,7 +48,7 @@ function renderList() {
   $('#sessions').innerHTML = list.length ? list.map((s) => {
     const worst = worstSev(s.findings);
     return `<li data-id="${s.id}">
-      <div class="s-top"><span class="s-page">${s.page}</span><span class="badge ${worst}">${s.findings.length ? '● ' + s.findings.length + ' fynd' : '○ ok'}</span></div>
+      <div class="s-top"><span class="s-page">${s.kind === 'slump' ? '🎲 ' : ''}${esc(s.page)}</span><span class="badge ${worst}">${s.findings.length ? '● ' + s.findings.length + ' fynd' : '○ ok'}</span></div>
       <div class="dim">${s.device} · ${s.browser} · seed ${s.seed} · ${s.steps.length} steg</div>
       ${s.findings[0] ? `<div class="${s.findings[0].severity}">${esc(s.findings[0].message.slice(0, 90))}</div>` : ''}
     </li>`;
@@ -222,6 +222,7 @@ function el(p, t, a) { const e = document.createElementNS(NS, t); for (const k i
 function fmtStep(st) {
   const n = String(st.i).padStart(3, '0');
   if (st.type === 'navigering') return `${n} → ${safePath(st.url)}`;
+  if (st.type === 'vandring') return `${n} 🎲 vandrar vidare`;
   if (st.type === 'blockerad') {
     const u = parseUrl(st.note);
     const internal = u && /(^|\.)riksdagen\.se$/.test(u.hostname) && !u.hostname.includes('primo');
@@ -233,7 +234,7 @@ function fmtStep(st) {
   const where = Number.isFinite(st.x) && st.type !== 'scroller' ? ` @ ${st.x},${st.y}` : '';
   return `${n} ${st.type} ${st.action || ''}${where}`;
 }
-function stepClass(st) { return st.type === 'navigering' ? 'nav' : st.type === 'blockerad' || st.type === 'tillbaka' ? 'ext' : ''; }
+function stepClass(st) { return st.type === 'navigering' || st.type === 'vandring' ? 'nav' : st.type === 'blockerad' || st.type === 'tillbaka' ? 'ext' : ''; }
 function parseUrl(u) { try { return new URL(u); } catch { return null; } }
 function sevRank(s) { return { hög: 3, medel: 2, låg: 1 }[s] || 0; }
 function worstSev(f) { return f.reduce((w, x) => (sevRank(x.severity) > sevRank(w) ? x.severity : w), 'låg'); }

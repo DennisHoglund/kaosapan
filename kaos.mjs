@@ -26,16 +26,25 @@ const runId = new Date().toISOString().replace(/[:.]/g, '-').slice(0, 19);
 const runDir = path.join(outRoot, 'runs', runId);
 fs.mkdirSync(runDir, { recursive: true });
 
+// Plan: fasta sidor × alla devices (baslinje) + slumpade sidor från sitemap (en device var, växlande)
+const plan = [];
+for (const pagePath of pages) for (const deviceName of deviceNames) plan.push({ pagePath, deviceName, kind: 'fast' });
+if (!args.page && (cfg.randomPages ?? 0) > 0) {
+  const extra = await pickFromSitemap(cfg.randomPages, baseSeed, new Set(pages));
+  extra.forEach((pagePath, i) => plan.push({ pagePath, deviceName: deviceNames[i % deviceNames.length], kind: 'slump' }));
+  console.log(`Sitemap: ${extra.length} slumpade sidor – ${extra.join(', ')}`);
+}
+
 const sessions = [];
 let n = 0;
-for (const pagePath of pages) {
-  for (const deviceName of deviceNames) {
-    const seed = baseSeed + n++;
-    const s = await runSession({ pagePath, deviceName, seed });
-    sessions.push(s);
-    const f = s.findings.length;
-    console.log(`${f ? '!!' : 'ok'} ${deviceName.padEnd(10)} ${pagePath.padEnd(34)} seed ${seed}  ${s.steps.length} steg  ${f} fynd`);
-  }
+for (const { pagePath, deviceName, kind } of plan) {
+  const seed = baseSeed + n++;
+  const s = await runSession({ pagePath, deviceName, seed });
+  s.kind = kind;
+  sessions.push(s);
+  const f = s.findings.length;
+  const pages = new Set([s.startUrl, ...s.steps.filter((x) => x.type === 'navigering').map((x) => x.url.split('?')[0])]).size;
+  console.log(`${f ? '!!' : 'ok'} ${kind === 'slump' ? '🎲' : '  '} ${deviceName.padEnd(10)} ${pagePath.slice(0, 40).padEnd(40)} seed ${seed}  ${s.steps.length} steg  ${pages} sidor  ${f} fynd`);
 }
 
 const summary = {
@@ -176,6 +185,7 @@ async function runSession({ pagePath, deviceName, seed }) {
 
   let batch = 0;
   let stuck = 0;
+  let lastWander = 0;
   while (steps.length < actions && stuck < 8 && findings.every((f) => f.type !== 'crash')) {
     if (!allowed(page.url())) {
       steps.push({ i: steps.length + 1, t: Date.now() - t0, url: page.url(), type: 'tillbaka' });
@@ -196,6 +206,19 @@ async function runSession({ pagePath, deviceName, seed }) {
     }
     stuck = steps.length === before ? stuck + 1 : 0;
     batch++;
+    // Vandring: efter wanderEvery handlingar på samma sida hoppar apan vidare via en slumpad intern länk
+    if (cfg.wanderEvery && steps.length - lastWander >= cfg.wanderEvery && steps.length < actions) {
+      lastWander = steps.length;
+      const links = await page.evaluate(() => [...document.querySelectorAll('a[href]')]
+        .map((a) => a.href).filter((h) => h.startsWith(location.origin) && !h.includes('#') && h.split('?')[0] !== location.href.split('?')[0])).catch(() => []);
+      const ok = [...new Set(links)].filter((h) => allowed(h) && !/\.(pdf|docx?|xlsx?|zip)(\?|$)/i.test(h));
+      if (ok.length) {
+        const to = ok[Math.floor(rng(seed * 31 + batch)() * ok.length)];
+        steps.push({ i: steps.length + 1, t: Date.now() - t0, url: page.url(), type: 'vandring', note: to });
+        await page.goto(to, { waitUntil: 'domcontentloaded', timeout: 30000 }).catch(() => {});
+        await page.waitForLoadState('load', { timeout: 15000 }).catch(() => {});
+      }
+    }
     if (findings.some((f) => !f.shot)) {
       await snap('fynd');
       for (const f of findings) if (!f.shot) f.shot = shots.at(-1)?.file;
@@ -359,4 +382,42 @@ async function toMp4(src, dest) {
       '-pix_fmt', 'yuv420p', '-vf', 'scale=trunc(iw/2)*2:trunc(ih/2)*2', '-movflags', '+faststart', dest],
     (err) => resolve(!err && fs.existsSync(dest)));
   });
+}
+
+// Seedad slump (mulberry32) – samma seed ger samma sidval och vandringar
+function rng(seed) {
+  let a = seed >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+async function pickFromSitemap(count, seed, exclude) {
+  const r = rng(seed);
+  const locs = (xml) => [...xml.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)].map((m) => m[1].replace(/&amp;/g, '&'));
+  const get = (u) => fetch(u, { signal: AbortSignal.timeout(20000) }).then((x) => (x.ok ? x.text() : ''));
+  try {
+    let xml = await get(cfg.sitemapUrl || `${cfg.baseUrl}/sitemap.xml`);
+    let urls = locs(xml);
+    if (/<sitemapindex/i.test(xml)) {
+      // index med flera sitemaps – hämta några slumpade
+      const subs = urls.filter((u) => /sv|sitemap/i.test(u));
+      const pick = [...subs].sort(() => r() - 0.5).slice(0, 4);
+      urls = (await Promise.all(pick.map((u) => get(u).then(locs).catch(() => [])))).flat();
+    }
+    const cands = [...new Set(urls)]
+      .filter((u) => { try { const x = new URL(u); return cfg.allowedHosts.includes(x.hostname) && x.pathname.startsWith('/sv/') && !/\.(pdf|docx?|xlsx?|zip)$/i.test(x.pathname); } catch { return false; } })
+      .map((u) => { const x = new URL(u); return x.pathname + x.search; })
+      .filter((p) => !exclude.has(p));
+    const out = [];
+    while (out.length < count && cands.length) out.push(cands.splice(Math.floor(r() * cands.length), 1)[0]);
+    return out;
+  } catch (e) {
+    console.warn(`Sitemap gick inte att läsa (${e.message}) – kör bara fasta sidor`);
+    return [];
+  }
 }

@@ -1,11 +1,18 @@
 {
   "baseUrl": "http://localhost:4173",
-  "allowedHosts": ["localhost"],
-  "pages": ["/"],
-  "devices": ["Pixel 7"],
+  "allowedHosts": [
+    "localhost"
+  ],
+  "pages": [
+    "/"
+  ],
+  "devices": [
+    "Pixel 7"
+  ],
   "actionsPerSession": 200,
   "batchSize": 25,
   "delayMs": 20,
   "keepRuns": 5,
-  "ignoreConsole": []
+  "ignoreConsole": [],
+  "wanderEvery": 0
 }

@@ -122,6 +122,7 @@ function toAction(st) {
       if (['textbox', 'searchbox'].includes(st.target?.role) && st.value) return { kind: 'fill', value: st.value, ...at };
       return { kind: 'click', ...at };
     case 'scroller': return Number.isFinite(st.x) ? { kind: 'scroll', x: st.x, y: st.y } : null;
+    case 'vandring': return st.note ? { kind: 'goto', url: st.note } : null;
     default: return null; // navigering/blockerad/tillbaka är följder, inte handlingar
   }
 }
@@ -169,6 +170,7 @@ async function replay(browser, device, startUrl, actions, pause = 0) {
 async function exec(page, a) {
   if (a.kind === 'type') return page.keyboard.type(a.key);
   if (a.kind === 'scroll') return page.evaluate(([x, y]) => window.scrollTo(x, y), [a.x, a.y]);
+  if (a.kind === 'goto') return page.goto(a.url, { waitUntil: 'load', timeout: 30000 });
   const loc = a.target ? locatorFor(page, a.target) : null;
   if (loc) {
     try {
@@ -215,6 +217,7 @@ function generateSpec({ s, f, startUrl, actions, pause, verified, onlyBrowser })
   const lines = actions.map((a) => {
     if (a.kind === 'type') return `  await page.keyboard.type(${q(a.key)});`;
     if (a.kind === 'scroll') return `  await page.evaluate(() => window.scrollTo(${a.x}, ${a.y}));`;
+    if (a.kind === 'goto') return `  await page.goto(${q(pathOf(a.url))});`;
     if (a.target && !a.coords) {
       const loc = a.target.role && a.target.name
         ? `page.getByRole(${q(a.target.role)}, { name: ${q(a.target.name)}, exact: true }).first()`
@@ -261,6 +264,7 @@ ${assertion}
 
 function describeAction(a) {
   const t = a.target && !a.coords ? (a.target.name ? `${a.target.role} "${a.target.name}"` : `#${a.target.id}`) : `${a.x},${a.y}`;
+  if (a.kind === 'goto') return `gå till ${pathOf(a.url)}`;
   return { type: 'tangent', scroll: 'scroll' }[a.kind] ? `${a.kind} ${a.key ?? `${a.x},${a.y}`}` : `${a.kind} ${t}${a.kind === 'fill' ? ` = "${a.value}"` : ''}`;
 }
 
