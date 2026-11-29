@@ -14,5 +14,6 @@ jobs:
           for u in ${{ inputs.urls }}; do
             echo "################ $u"
             curl -sSL -m 20 -D - -o /tmp/b -A "Mozilla/5.0 Kaosapan" "$u" | grep -iE "^HTTP/|content-type|location"
+            if [ "$(head -c2 /tmp/b | od -An -tx1 | tr -d ' ')" = "1f8b" ]; then gunzip -c /tmp/b > /tmp/b2 && mv /tmp/b2 /tmp/b; echo "(gzip uppackad)"; fi
             head -c 1500 /tmp/b; echo; echo "... ($(wc -c </tmp/b) bytes, $(grep -o '<loc>' /tmp/b | wc -l) loc)"
           done
