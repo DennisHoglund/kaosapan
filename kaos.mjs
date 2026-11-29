@@ -49,6 +49,7 @@ const summary = {
 };
 fs.writeFileSync(path.join(runDir, 'result.json'), JSON.stringify({ ...summary, sessions }, null, 1));
 updateIndex(summary);
+pruneVideos();
 console.log(`\nKörning ${runId}: ${summary.findings} fynd i ${summary.sessions} sessioner → ${runDir}`);
 if (args['fail-on-findings'] && summary.findings > 0) process.exitCode = 1;
 
@@ -290,6 +291,30 @@ async function unleash({ seed, nb, delay }) {
     randomizer: new g.Chance(seed),
     logger: { log, info: noop, warn: noop, error: noop },
   }).unleash();
+}
+
+// Videor tar mest plats – sopa dem efter keepVideoDays, resten av körningen (steg, bilder, tester) sparas
+function pruneVideos() {
+  const days = cfg.keepVideoDays ?? 3;
+  const limit = Date.now() - days * 86400000;
+  let removed = 0;
+  for (const run of fs.readdirSync(path.join(outRoot, 'runs'))) {
+    const file = path.join(outRoot, 'runs', run, 'result.json');
+    if (!fs.existsSync(file)) continue;
+    const res = JSON.parse(fs.readFileSync(file, 'utf8'));
+    if (new Date(res.date).getTime() > limit) continue;
+    let changed = false;
+    for (const s of res.sessions) {
+      if (!s.video) continue;
+      fs.rmSync(path.join(outRoot, 'runs', run, s.id, s.video), { force: true });
+      s.video = null;
+      s.videoRemoved = true;
+      changed = true;
+      removed++;
+    }
+    if (changed) fs.writeFileSync(file, JSON.stringify(res, null, 1));
+  }
+  if (removed) console.log(`Sopade ${removed} videor äldre än ${days} dagar`);
 }
 
 function updateIndex(summary) {

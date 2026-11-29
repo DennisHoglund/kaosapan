@@ -14,5 +14,6 @@
   "batchSize": 25,
   "delayMs": 60,
   "keepRuns": 30,
+  "keepVideoDays": 3,
   "ignoreConsole": ["favicon", "googletagmanager", "siteimprove"]
 }
