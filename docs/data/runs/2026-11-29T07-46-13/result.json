@@ -1,0 +1,2840 @@
+{
+ "runId": "2026-11-29T07-46-13",
+ "date": "2026-11-29T07:48:22.881Z",
+ "baseUrl": "https://www.riksdagen.se",
+ "baseSeed": 26112908,
+ "sessions": [
+  {
+   "id": "sv-webb-tv__iphone-14__26112908",
+   "page": "/sv/webb-tv/",
+   "startUrl": "https://www.riksdagen.se/sv/webb-tv/",
+   "device": "iPhone 14",
+   "browser": "webkit",
+   "viewport": {
+    "width": 390,
+    "height": 664
+   },
+   "seed": 26112908,
+   "durationMs": 128669,
+   "steps": [
+    {
+     "i": 1,
+     "t": 10189,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2108
+    },
+    {
+     "i": 2,
+     "t": 10260,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "typer",
+     "action": "tangent \"(\"",
+     "x": 366,
+     "y": 98
+    },
+    {
+     "i": 3,
+     "t": 10377,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 265,
+     "y": 277
+    },
+    {
+     "i": 4,
+     "t": 10438,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 163,
+     "y": 413
+    },
+    {
+     "i": 5,
+     "t": 10505,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 270,
+     "y": 70
+    },
+    {
+     "i": 6,
+     "t": 10563,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 16,
+     "y": 4276
+    },
+    {
+     "i": 7,
+     "t": 10635,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 9,
+     "y": 1932
+    },
+    {
+     "i": 8,
+     "t": 10696,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 134,
+     "y": 425
+    },
+    {
+     "i": 9,
+     "t": 10757,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "typer",
+     "action": "tangent \"\"",
+     "x": 351,
+     "y": 164
+    },
+    {
+     "i": 10,
+     "t": 10821,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "typer",
+     "action": "tangent \"¦\"",
+     "x": 125,
+     "y": 455
+    },
+    {
+     "i": 11,
+     "t": 10884,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 60,
+     "y": 488
+    },
+    {
+     "i": 12,
+     "t": 10949,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 14,
+     "y": 3325
+    },
+    {
+     "i": 13,
+     "t": 11076,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 13,
+     "y": 3617
+    },
+    {
+     "i": 14,
+     "t": 11204,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "typer",
+     "action": "tangent \"\u0016\"",
+     "x": 327,
+     "y": 270
+    },
+    {
+     "i": 15,
+     "t": 11275,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 69,
+     "y": 364
+    },
+    {
+     "i": 16,
+     "t": 11332,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 3809
+    },
+    {
+     "i": 17,
+     "t": 11399,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "typer",
+     "action": "tangent \"n\"",
+     "x": 233,
+     "y": 78
+    },
+    {
+     "i": 18,
+     "t": 11462,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2320
+    },
+    {
+     "i": 19,
+     "t": 11531,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 277,
+     "y": 10
+    },
+    {
+     "i": 20,
+     "t": 11592,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 1,
+     "y": 3929
+    },
+    {
+     "i": 21,
+     "t": 11610,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 318,
+     "y": 661
+    },
+    {
+     "i": 22,
+     "t": 11837,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 125,
+     "y": 463
+    },
+    {
+     "i": 23,
+     "t": 11897,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 194,
+     "y": 481
+    },
+    {
+     "i": 24,
+     "t": 12022,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 119,
+     "y": 4
+    },
+    {
+     "i": 25,
+     "t": 12023,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 191,
+     "y": 651
+    },
+    {
+     "i": 26,
+     "t": 12143,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 356,
+     "y": 157
+    },
+    {
+     "i": 27,
+     "t": 12218,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 196,
+     "y": 115
+    },
+    {
+     "i": 28,
+     "t": 12329,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 292,
+     "y": 155
+    },
+    {
+     "i": 29,
+     "t": 12396,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 219,
+     "y": 202
+    },
+    {
+     "i": 30,
+     "t": 12456,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "typer",
+     "action": "tangent \"¤\"",
+     "x": 336,
+     "y": 334
+    },
+    {
+     "i": 31,
+     "t": 12509,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 337,
+     "y": 156
+    },
+    {
+     "i": 32,
+     "t": 12529,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "typer",
+     "action": "tangent \"\"",
+     "x": 323,
+     "y": 254
+    },
+    {
+     "i": 33,
+     "t": 12650,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 176,
+     "y": 538
+    },
+    {
+     "i": 34,
+     "t": 12900,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 1005
+    },
+    {
+     "i": 35,
+     "t": 13048,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 188,
+     "y": 243
+    },
+    {
+     "i": 36,
+     "t": 13094,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 173,
+     "y": 407
+    },
+    {
+     "i": 37,
+     "t": 13170,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 23,
+     "y": 496
+    },
+    {
+     "i": 38,
+     "t": 13234,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 25,
+     "y": 91
+    },
+    {
+     "i": 39,
+     "t": 13488,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 1,
+     "y": 578
+    },
+    {
+     "i": 40,
+     "t": 13552,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 15,
+     "y": 622
+    },
+    {
+     "i": 41,
+     "t": 13640,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-redovisning-av-fordelning-av-medel-fran_hec320261125sou6/",
+     "type": "navigering"
+    },
+    {
+     "i": 42,
+     "t": 13667,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-redovisning-av-fordelning-av-medel-fran_hec320261125sou6/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 151
+    },
+    {
+     "i": 43,
+     "t": 13710,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-redovisning-av-fordelning-av-medel-fran_hec320261125sou6/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 163,
+     "y": 18
+    },
+    {
+     "i": 44,
+     "t": 13785,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-redovisning-av-fordelning-av-medel-fran_hec320261125sou6/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 12,
+     "y": 263
+    },
+    {
+     "i": 45,
+     "t": 13811,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-redovisning-av-fordelning-av-medel-fran_hec320261125sou6/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 328,
+     "y": 171
+    },
+    {
+     "i": 46,
+     "t": 13837,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-redovisning-av-fordelning-av-medel-fran_hec320261125sou6/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 295,
+     "y": 602
+    },
+    {
+     "i": 47,
+     "t": 13843,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-redovisning-av-fordelning-av-medel-fran_hec320261125sou6/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 359
+    },
+    {
+     "i": 48,
+     "t": 13965,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-redovisning-av-fordelning-av-medel-fran_hec320261125sou6/",
+     "type": "clicker",
+     "action": "click",
+     "x": 262,
+     "y": 370
+    },
+    {
+     "i": 49,
+     "t": 14026,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-redovisning-av-fordelning-av-medel-fran_hec320261125sou6/",
+     "type": "clicker",
+     "action": "click",
+     "x": 177,
+     "y": 346
+    },
+    {
+     "i": 50,
+     "t": 14219,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-redovisning-av-fordelning-av-medel-fran_hec320261125sou6/",
+     "type": "clicker",
+     "action": "click",
+     "x": 177,
+     "y": 253
+    },
+    {
+     "i": 51,
+     "t": 14226,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-redovisning-av-fordelning-av-medel-fran_hec320261125sou6/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 320,
+     "y": 32
+    },
+    {
+     "i": 52,
+     "t": 14322,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-redovisning-av-fordelning-av-medel-fran_hec320261125sou6/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 3534
+    },
+    {
+     "i": 53,
+     "t": 14390,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-redovisning-av-fordelning-av-medel-fran_hec320261125sou6/",
+     "type": "clicker",
+     "action": "click",
+     "x": 325,
+     "y": 455
+    },
+    {
+     "i": 54,
+     "t": 14452,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-redovisning-av-fordelning-av-medel-fran_hec320261125sou6/",
+     "type": "clicker",
+     "action": "click",
+     "x": 251,
+     "y": 141
+    },
+    {
+     "i": 55,
+     "t": 14488,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-redovisning-av-fordelning-av-medel-fran_hec320261125sou6/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 358,
+     "y": 34
+    },
+    {
+     "i": 56,
+     "t": 14509,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-redovisning-av-fordelning-av-medel-fran_hec320261125sou6/",
+     "type": "typer",
+     "action": "tangent \"Ö\"",
+     "x": 79,
+     "y": 136
+    },
+    {
+     "i": 57,
+     "t": 14531,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-redovisning-av-fordelning-av-medel-fran_hec320261125sou6/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 159,
+     "y": 198
+    },
+    {
+     "i": 58,
+     "t": 14635,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-redovisning-av-fordelning-av-medel-fran_hec320261125sou6/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 375,
+     "y": 337
+    },
+    {
+     "i": 59,
+     "t": 14650,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-redovisning-av-fordelning-av-medel-fran_hec320261125sou6/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 97,
+     "y": 319
+    },
+    {
+     "i": 60,
+     "t": 14705,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-redovisning-av-fordelning-av-medel-fran_hec320261125sou6/",
+     "type": "formFiller",
+     "action": "input % in"
+    },
+    {
+     "i": 61,
+     "t": 14771,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-redovisning-av-fordelning-av-medel-fran_hec320261125sou6/",
+     "type": "typer",
+     "action": "tangent \"\u000e\"",
+     "x": 24,
+     "y": 380
+    },
+    {
+     "i": 62,
+     "t": 14837,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-redovisning-av-fordelning-av-medel-fran_hec320261125sou6/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 3100
+    },
+    {
+     "i": 63,
+     "t": 14869,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "navigering"
+    },
+    {
+     "i": 64,
+     "t": 14922,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "clicker",
+     "action": "click",
+     "x": 228,
+     "y": 601
+    },
+    {
+     "i": 65,
+     "t": 14986,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "formFiller",
+     "action": "input auto in"
+    },
+    {
+     "i": 66,
+     "t": 15044,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "clicker",
+     "action": "click",
+     "x": 387,
+     "y": 301
+    },
+    {
+     "i": 67,
+     "t": 15182,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 3727
+    },
+    {
+     "i": 68,
+     "t": 15415,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 260,
+     "y": 584
+    },
+    {
+     "i": 69,
+     "t": 15490,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "typer",
+     "action": "tangent \"×\"",
+     "x": 94,
+     "y": 387
+    },
+    {
+     "i": 70,
+     "t": 15539,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 317,
+     "y": 357
+    },
+    {
+     "i": 71,
+     "t": 15555,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "formFiller",
+     "action": "input audio in"
+    },
+    {
+     "i": 72,
+     "t": 15676,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 4204
+    },
+    {
+     "i": 73,
+     "t": 15824,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 226,
+     "y": 484
+    },
+    {
+     "i": 74,
+     "t": 15853,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2840
+    },
+    {
+     "i": 75,
+     "t": 15917,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 3633
+    },
+    {
+     "i": 76,
+     "t": 15975,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "clicker",
+     "action": "click",
+     "x": 153,
+     "y": 36
+    },
+    {
+     "i": 77,
+     "t": 16041,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "typer",
+     "action": "tangent \"\"",
+     "x": 216,
+     "y": 563
+    },
+    {
+     "i": 78,
+     "t": 16069,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 98,
+     "y": 209
+    },
+    {
+     "i": 79,
+     "t": 16100,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 88,
+     "y": 214
+    },
+    {
+     "i": 80,
+     "t": 16120,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 147,
+     "y": 334
+    },
+    {
+     "i": 81,
+     "t": 16233,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 1009
+    },
+    {
+     "i": 82,
+     "t": 16302,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "clicker",
+     "action": "click",
+     "x": 75,
+     "y": 78
+    },
+    {
+     "i": 83,
+     "t": 16367,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "clicker",
+     "action": "click",
+     "x": 170,
+     "y": 256
+    },
+    {
+     "i": 84,
+     "t": 16497,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2594
+    },
+    {
+     "i": 85,
+     "t": 16548,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 962
+    },
+    {
+     "i": 86,
+     "t": 16560,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 253,
+     "y": 469
+    },
+    {
+     "i": 87,
+     "t": 16640,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 230,
+     "y": 167
+    },
+    {
+     "i": 88,
+     "t": 16679,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "clicker",
+     "action": "click",
+     "x": 132,
+     "y": 274
+    },
+    {
+     "i": 89,
+     "t": 16740,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 193,
+     "y": 650
+    },
+    {
+     "i": 90,
+     "t": 16741,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "formFiller",
+     "action": "input current in"
+    },
+    {
+     "i": 91,
+     "t": 16806,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 549
+    },
+    {
+     "i": 92,
+     "t": 16868,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "formFiller",
+     "action": "input 500000 in"
+    },
+    {
+     "i": 93,
+     "t": 16943,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "clicker",
+     "action": "click",
+     "x": 386,
+     "y": 392
+    },
+    {
+     "i": 94,
+     "t": 17027,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "clicker",
+     "action": "click",
+     "x": 211,
+     "y": 454
+    },
+    {
+     "i": 95,
+     "t": 17107,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 35,
+     "y": 20
+    },
+    {
+     "i": 96,
+     "t": 17148,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "formFiller",
+     "action": "input f in"
+    },
+    {
+     "i": 97,
+     "t": 17328,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 1323
+    },
+    {
+     "i": 98,
+     "t": 17389,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "type": "clicker",
+     "action": "click",
+     "x": 28,
+     "y": 74
+    },
+    {
+     "i": 99,
+     "t": 17394,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/?pos=62&autoplay=true",
+     "type": "navigering"
+    },
+    {
+     "i": 100,
+     "t": 17450,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/?pos=62&autoplay=true",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 115
+    },
+    {
+     "i": 101,
+     "t": 17518,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/?pos=62&autoplay=true",
+     "type": "typer",
+     "action": "tangent \"C\"",
+     "x": 374,
+     "y": 88
+    },
+    {
+     "i": 102,
+     "t": 17572,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/?pos=62&autoplay=true",
+     "type": "typer",
+     "action": "tangent \"\"",
+     "x": 238,
+     "y": 190
+    },
+    {
+     "i": 103,
+     "t": 17630,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/?pos=62&autoplay=true",
+     "type": "toucher",
+     "action": "tap",
+     "x": 190,
+     "y": 439
+    },
+    {
+     "i": 104,
+     "t": 17638,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/?pos=62&autoplay=true",
+     "type": "clicker",
+     "action": "click",
+     "x": 359,
+     "y": 190
+    },
+    {
+     "i": 105,
+     "t": 17701,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/?pos=62&autoplay=true",
+     "type": "clicker",
+     "action": "click",
+     "x": 103,
+     "y": 9
+    },
+    {
+     "i": 106,
+     "t": 17820,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/?pos=62&autoplay=true",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 9,
+     "y": 4126
+    },
+    {
+     "i": 107,
+     "t": 17821,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/?pos=62&autoplay=true",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 359,
+     "y": 74
+    },
+    {
+     "i": 108,
+     "t": 17949,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/?pos=62&autoplay=true",
+     "type": "clicker",
+     "action": "click",
+     "x": 354,
+     "y": 503
+    },
+    {
+     "i": 109,
+     "t": 18013,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/?pos=62&autoplay=true",
+     "type": "formFiller",
+     "action": "input full in"
+    },
+    {
+     "i": 110,
+     "t": 18072,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/?pos=62&autoplay=true",
+     "type": "clicker",
+     "action": "click",
+     "x": 189,
+     "y": 502
+    },
+    {
+     "i": 111,
+     "t": 18136,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/?pos=62&autoplay=true",
+     "type": "typer",
+     "action": "tangent \"]\"",
+     "x": 201,
+     "y": 617
+    },
+    {
+     "i": 112,
+     "t": 18211,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/?pos=62&autoplay=true",
+     "type": "clicker",
+     "action": "click",
+     "x": 140,
+     "y": 372
+    },
+    {
+     "i": 113,
+     "t": 18242,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "navigering"
+    },
+    {
+     "i": 114,
+     "t": 19062,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "navigering"
+    },
+    {
+     "i": 115,
+     "t": 19828,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 32,
+     "y": 111
+    },
+    {
+     "i": 116,
+     "t": 20009,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 141,
+     "y": 584
+    },
+    {
+     "i": 117,
+     "t": 20089,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "navigering"
+    },
+    {
+     "i": 118,
+     "t": 20744,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "navigering"
+    },
+    {
+     "i": 119,
+     "t": 22236,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 369,
+     "y": 567
+    },
+    {
+     "i": 120,
+     "t": 22359,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 381,
+     "y": 340
+    },
+    {
+     "i": 121,
+     "t": 22537,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 54,
+     "y": 557
+    },
+    {
+     "i": 122,
+     "t": 22662,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 266,
+     "y": 532
+    },
+    {
+     "i": 123,
+     "t": 22724,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 61,
+     "y": 641
+    },
+    {
+     "i": 124,
+     "t": 22793,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 6544
+    },
+    {
+     "i": 125,
+     "t": 22865,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 338,
+     "y": 371
+    },
+    {
+     "i": 126,
+     "t": 23000,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "navigering"
+    },
+    {
+     "i": 127,
+     "t": 23010,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 258,
+     "y": 240
+    },
+    {
+     "i": 128,
+     "t": 23071,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 3,
+     "y": 645
+    },
+    {
+     "i": 129,
+     "t": 23111,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 172,
+     "y": 72
+    },
+    {
+     "i": 130,
+     "t": 23152,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 244,
+     "y": 153
+    },
+    {
+     "i": 131,
+     "t": 23278,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 50,
+     "y": 229
+    },
+    {
+     "i": 132,
+     "t": 23361,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 3003
+    },
+    {
+     "i": 133,
+     "t": 23432,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "clicker",
+     "action": "click",
+     "x": 364,
+     "y": 219
+    },
+    {
+     "i": 134,
+     "t": 23557,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "typer",
+     "action": "tangent \"\"",
+     "x": 116,
+     "y": 444
+    },
+    {
+     "i": 135,
+     "t": 23652,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "typer",
+     "action": "tangent \"ú\"",
+     "x": 335,
+     "y": 502
+    },
+    {
+     "i": 136,
+     "t": 23653,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 28,
+     "y": 152
+    },
+    {
+     "i": 137,
+     "t": 23905,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 380,
+     "y": 314
+    },
+    {
+     "i": 138,
+     "t": 24177,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "typer",
+     "action": "tangent \"\u0006\"",
+     "x": 374,
+     "y": 38
+    },
+    {
+     "i": 139,
+     "t": 24292,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 14,
+     "y": 7794
+    },
+    {
+     "i": 140,
+     "t": 24304,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 327,
+     "y": 569
+    },
+    {
+     "i": 141,
+     "t": 24471,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "typer",
+     "action": "tangent \"\t\"",
+     "x": 266,
+     "y": 74
+    },
+    {
+     "i": 142,
+     "t": 24551,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 386,
+     "y": 52
+    },
+    {
+     "i": 143,
+     "t": 24593,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 240,
+     "y": 72
+    },
+    {
+     "i": 144,
+     "t": 24794,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 3,
+     "y": 7187
+    },
+    {
+     "i": 145,
+     "t": 24854,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "clicker",
+     "action": "click",
+     "x": 352,
+     "y": 63
+    },
+    {
+     "i": 146,
+     "t": 25040,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "clicker",
+     "action": "click",
+     "x": 165,
+     "y": 152
+    },
+    {
+     "i": 147,
+     "t": 25111,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "clicker",
+     "action": "click",
+     "x": 376,
+     "y": 150
+    },
+    {
+     "i": 148,
+     "t": 25176,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "typer",
+     "action": "tangent \"¿\"",
+     "x": 276,
+     "y": 280
+    },
+    {
+     "i": 149,
+     "t": 25304,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2940
+    },
+    {
+     "i": 150,
+     "t": 25367,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2126
+    },
+    {
+     "i": 151,
+     "t": 25432,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 6619
+    },
+    {
+     "i": 152,
+     "t": 25444,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 2,
+     "y": 29
+    },
+    {
+     "i": 153,
+     "t": 25617,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 17,
+     "y": 54
+    },
+    {
+     "i": 154,
+     "t": 25740,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "clicker",
+     "action": "click",
+     "x": 326,
+     "y": 574
+    },
+    {
+     "i": 155,
+     "t": 25871,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 155,
+     "y": 336
+    },
+    {
+     "i": 156,
+     "t": 25921,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "typer",
+     "action": "tangent \"P\"",
+     "x": 107,
+     "y": 398
+    },
+    {
+     "i": 157,
+     "t": 26005,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "clicker",
+     "action": "click",
+     "x": 165,
+     "y": 219
+    },
+    {
+     "i": 158,
+     "t": 26058,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "clicker",
+     "action": "click",
+     "x": 162,
+     "y": 497
+    },
+    {
+     "i": 159,
+     "t": 26105,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 94,
+     "y": 448
+    },
+    {
+     "i": 160,
+     "t": 26121,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "clicker",
+     "action": "click",
+     "x": 159,
+     "y": 342
+    },
+    {
+     "i": 161,
+     "t": 26194,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "blockerad",
+     "note": "https://www.facebook.com/sharer.php?t=Valet%202026&u=https%3A%2F%2Fwww.riksdagen.se%2Fsv%2Faktuellt%2Fvalet-2026%2F"
+    },
+    {
+     "i": 162,
+     "t": 26240,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "clicker",
+     "action": "click",
+     "x": 145,
+     "y": 186
+    },
+    {
+     "i": 163,
+     "t": 26306,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "clicker",
+     "action": "click",
+     "x": 294,
+     "y": 436
+    },
+    {
+     "i": 164,
+     "t": 26373,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 672
+    },
+    {
+     "i": 165,
+     "t": 26501,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "type": "clicker",
+     "action": "click",
+     "x": 5,
+     "y": 645
+    },
+    {
+     "i": 166,
+     "t": 26503,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "navigering"
+    },
+    {
+     "i": 167,
+     "t": 26573,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 12604
+    },
+    {
+     "i": 168,
+     "t": 26636,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "typer",
+     "action": "tangent \"³\"",
+     "x": 157,
+     "y": 405
+    },
+    {
+     "i": 169,
+     "t": 26719,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 339,
+     "y": 276
+    },
+    {
+     "i": 170,
+     "t": 26770,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 47,
+     "y": 114
+    },
+    {
+     "i": 171,
+     "t": 26902,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "typer",
+     "action": "tangent \"\u001d\"",
+     "x": 136,
+     "y": 185
+    },
+    {
+     "i": 172,
+     "t": 26960,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "typer",
+     "action": "tangent \":\"",
+     "x": 347,
+     "y": 619
+    },
+    {
+     "i": 173,
+     "t": 27036,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "typer",
+     "action": "tangent \"9\"",
+     "x": 211,
+     "y": 419
+    },
+    {
+     "i": 174,
+     "t": 27215,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 125,
+     "y": 197
+    },
+    {
+     "i": 175,
+     "t": 27230,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 362,
+     "y": 174
+    },
+    {
+     "i": 176,
+     "t": 27343,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 46,
+     "y": 530
+    },
+    {
+     "i": 177,
+     "t": 27590,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 73,
+     "y": 114
+    },
+    {
+     "i": 178,
+     "t": 27595,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 305,
+     "y": 215
+    },
+    {
+     "i": 179,
+     "t": 27692,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 89,
+     "y": 498
+    },
+    {
+     "i": 180,
+     "t": 27716,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 224,
+     "y": 638
+    },
+    {
+     "i": 181,
+     "t": 27775,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "typer",
+     "action": "tangent \"K\"",
+     "x": 328,
+     "y": 493
+    },
+    {
+     "i": 182,
+     "t": 27900,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 7823
+    },
+    {
+     "i": 183,
+     "t": 27900,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 10,
+     "y": 11
+    },
+    {
+     "i": 184,
+     "t": 27928,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 330,
+     "y": 146
+    },
+    {
+     "i": 185,
+     "t": 27962,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 11022
+    },
+    {
+     "i": 186,
+     "t": 28080,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "typer",
+     "action": "tangent \"/\"",
+     "x": 355,
+     "y": 498
+    },
+    {
+     "i": 187,
+     "t": 28209,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 5,
+     "y": 4279
+    },
+    {
+     "i": 188,
+     "t": 28243,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 108,
+     "y": 504
+    },
+    {
+     "i": 189,
+     "t": 28244,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 277,
+     "y": 128
+    },
+    {
+     "i": 190,
+     "t": 28285,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 18,
+     "y": 494
+    },
+    {
+     "i": 191,
+     "t": 28346,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 140,
+     "y": 195
+    },
+    {
+     "i": 192,
+     "t": 28361,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 4,
+     "y": 194
+    },
+    {
+     "i": 193,
+     "t": 28400,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 68,
+     "y": 291
+    },
+    {
+     "i": 194,
+     "t": 28407,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 167,
+     "y": 7
+    },
+    {
+     "i": 195,
+     "t": 28530,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 109,
+     "y": 291
+    },
+    {
+     "i": 196,
+     "t": 28656,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 5,
+     "y": 4477
+    },
+    {
+     "i": 197,
+     "t": 28700,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 62,
+     "y": 313
+    },
+    {
+     "i": 198,
+     "t": 28721,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 32,
+     "y": 441
+    },
+    {
+     "i": 199,
+     "t": 28784,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 332,
+     "y": 497
+    },
+    {
+     "i": 200,
+     "t": 28981,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 338,
+     "y": 16
+    },
+    {
+     "i": 201,
+     "t": 29066,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "navigering"
+    },
+    {
+     "i": 202,
+     "t": 29076,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 255,
+     "y": 131
+    },
+    {
+     "i": 203,
+     "t": 29131,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 299,
+     "y": 302
+    },
+    {
+     "i": 204,
+     "t": 29138,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 1252
+    },
+    {
+     "i": 205,
+     "t": 29206,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "typer",
+     "action": "tangent \"¹\"",
+     "x": 227,
+     "y": 177
+    },
+    {
+     "i": 206,
+     "t": 29343,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 205,
+     "y": 409
+    },
+    {
+     "i": 207,
+     "t": 29412,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 3927
+    },
+    {
+     "i": 208,
+     "t": 29526,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 3200
+    },
+    {
+     "i": 209,
+     "t": 29577,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 11,
+     "y": 15
+    },
+    {
+     "i": 210,
+     "t": 29606,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 22,
+     "y": 54
+    },
+    {
+     "i": 211,
+     "t": 29621,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 309,
+     "y": 316
+    },
+    {
+     "i": 212,
+     "t": 29851,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "clicker",
+     "action": "click",
+     "x": 196,
+     "y": 577
+    },
+    {
+     "i": 213,
+     "t": 29914,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "typer",
+     "action": "tangent \"Æ\"",
+     "x": 335,
+     "y": 608
+    },
+    {
+     "i": 214,
+     "t": 29984,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "typer",
+     "action": "tangent \"`\"",
+     "x": 136,
+     "y": 47
+    },
+    {
+     "i": 215,
+     "t": 30036,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 1592
+    },
+    {
+     "i": 216,
+     "t": 30103,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2271
+    },
+    {
+     "i": 217,
+     "t": 30116,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 21,
+     "y": 594
+    },
+    {
+     "i": 218,
+     "t": 30241,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 156,
+     "y": 614
+    },
+    {
+     "i": 219,
+     "t": 30279,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 18,
+     "y": 318
+    },
+    {
+     "i": 220,
+     "t": 30302,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "typer",
+     "action": "tangent \"ý\"",
+     "x": 181,
+     "y": 62
+    },
+    {
+     "i": 221,
+     "t": 30312,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 79,
+     "y": 436
+    },
+    {
+     "i": 222,
+     "t": 30424,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "clicker",
+     "action": "click",
+     "x": 299,
+     "y": 597
+    },
+    {
+     "i": 223,
+     "t": 30493,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 370,
+     "y": 461
+    },
+    {
+     "i": 224,
+     "t": 30493,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 1085
+    },
+    {
+     "i": 225,
+     "t": 30560,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "typer",
+     "action": "tangent \"®\"",
+     "x": 308,
+     "y": 407
+    },
+    {
+     "i": 226,
+     "t": 30616,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "typer",
+     "action": "tangent \"n\"",
+     "x": 172,
+     "y": 275
+    },
+    {
+     "i": 227,
+     "t": 30696,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 221,
+     "y": 612
+    },
+    {
+     "i": 228,
+     "t": 30893,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 78,
+     "y": 89
+    },
+    {
+     "i": 229,
+     "t": 60914,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 70,
+     "y": 364
+    },
+    {
+     "i": 230,
+     "t": 60975,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 3667
+    },
+    {
+     "i": 231,
+     "t": 61044,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 91,
+     "y": 97
+    },
+    {
+     "i": 232,
+     "t": 61098,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 6962
+    },
+    {
+     "i": 233,
+     "t": 61150,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 52,
+     "y": 602
+    },
+    {
+     "i": 234,
+     "t": 61164,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 60,
+     "y": 308
+    },
+    {
+     "i": 235,
+     "t": 61221,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 3460
+    },
+    {
+     "i": 236,
+     "t": 61365,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "clicker",
+     "action": "click",
+     "x": 382,
+     "y": 117
+    },
+    {
+     "i": 237,
+     "t": 61413,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "clicker",
+     "action": "click",
+     "x": 94,
+     "y": 153
+    },
+    {
+     "i": 238,
+     "t": 61436,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 41,
+     "y": 345
+    },
+    {
+     "i": 239,
+     "t": 61436,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 203,
+     "y": 531
+    },
+    {
+     "i": 240,
+     "t": 61474,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2241
+    },
+    {
+     "i": 241,
+     "t": 61537,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 122,
+     "y": 261
+    },
+    {
+     "i": 242,
+     "t": 61925,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 7422
+    },
+    {
+     "i": 243,
+     "t": 61991,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/kristdemokraterna/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 187,
+     "y": 426
+    },
+    {
+     "i": 244,
+     "t": 62021,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/hans-eklind_f270f5c5-c28f-4267-8dff-0bead595f631/",
+     "type": "navigering"
+    },
+    {
+     "i": 245,
+     "t": 62052,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/hans-eklind_f270f5c5-c28f-4267-8dff-0bead595f631/",
+     "type": "clicker",
+     "action": "click",
+     "x": 144,
+     "y": 89
+    },
+    {
+     "i": 246,
+     "t": 62195,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/hans-eklind_f270f5c5-c28f-4267-8dff-0bead595f631/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 302,
+     "y": 470
+    },
+    {
+     "i": 247,
+     "t": 62244,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/hans-eklind_f270f5c5-c28f-4267-8dff-0bead595f631/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 7025
+    },
+    {
+     "i": 248,
+     "t": 62599,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/hans-eklind_f270f5c5-c28f-4267-8dff-0bead595f631/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 19,
+     "y": 39
+    },
+    {
+     "i": 249,
+     "t": 62599,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/hans-eklind_f270f5c5-c28f-4267-8dff-0bead595f631/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 110,
+     "y": 441
+    },
+    {
+     "i": 250,
+     "t": 92701,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/hans-eklind_f270f5c5-c28f-4267-8dff-0bead595f631/",
+     "type": "clicker",
+     "action": "click",
+     "x": 22,
+     "y": 27
+    },
+    {
+     "i": 251,
+     "t": 92762,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/hans-eklind_f270f5c5-c28f-4267-8dff-0bead595f631/",
+     "type": "clicker",
+     "action": "click",
+     "x": 165,
+     "y": 67
+    },
+    {
+     "i": 252,
+     "t": 92823,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/hans-eklind_f270f5c5-c28f-4267-8dff-0bead595f631/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 8508
+    },
+    {
+     "i": 253,
+     "t": 93016,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/hans-eklind_f270f5c5-c28f-4267-8dff-0bead595f631/",
+     "type": "clicker",
+     "action": "click",
+     "x": 235,
+     "y": 71
+    },
+    {
+     "i": 254,
+     "t": 93068,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/hans-eklind_f270f5c5-c28f-4267-8dff-0bead595f631/",
+     "type": "clicker",
+     "action": "click",
+     "x": 269,
+     "y": 183
+    },
+    {
+     "i": 255,
+     "t": 93100,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/hans-eklind_f270f5c5-c28f-4267-8dff-0bead595f631/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 287,
+     "y": 486
+    },
+    {
+     "i": 256,
+     "t": 93155,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/hans-eklind_f270f5c5-c28f-4267-8dff-0bead595f631/",
+     "type": "typer",
+     "action": "tangent \"$\"",
+     "x": 265,
+     "y": 51
+    },
+    {
+     "i": 257,
+     "t": 93193,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/hans-eklind_f270f5c5-c28f-4267-8dff-0bead595f631/",
+     "type": "typer",
+     "action": "tangent \"\"",
+     "x": 133,
+     "y": 60
+    },
+    {
+     "i": 258,
+     "t": 93254,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/hans-eklind_f270f5c5-c28f-4267-8dff-0bead595f631/",
+     "type": "clicker",
+     "action": "click",
+     "x": 95,
+     "y": 466
+    },
+    {
+     "i": 259,
+     "t": 93290,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/",
+     "type": "navigering"
+    },
+    {
+     "i": 260,
+     "t": 93389,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/",
+     "type": "clicker",
+     "action": "click",
+     "x": 76,
+     "y": 328
+    },
+    {
+     "i": 261,
+     "t": 93444,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/",
+     "type": "typer",
+     "action": "tangent \"\"",
+     "x": 163,
+     "y": 336
+    },
+    {
+     "i": 262,
+     "t": 93461,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 277,
+     "y": 189
+    },
+    {
+     "i": 263,
+     "t": 93527,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/",
+     "type": "clicker",
+     "action": "click",
+     "x": 125,
+     "y": 176
+    },
+    {
+     "i": 264,
+     "t": 93599,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 299,
+     "y": 470
+    },
+    {
+     "i": 265,
+     "t": 93661,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 91,
+     "y": 48
+    },
+    {
+     "i": 266,
+     "t": 93788,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 1,
+     "y": 453
+    },
+    {
+     "i": 267,
+     "t": 93925,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/",
+     "type": "clicker",
+     "action": "click",
+     "x": 311,
+     "y": 460
+    },
+    {
+     "i": 268,
+     "t": 94176,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 96,
+     "y": 348
+    },
+    {
+     "i": 269,
+     "t": 94240,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/",
+     "type": "typer",
+     "action": "tangent \"Õ\"",
+     "x": 336,
+     "y": 532
+    },
+    {
+     "i": 270,
+     "t": 94430,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 131,
+     "y": 278
+    },
+    {
+     "i": 271,
+     "t": 94566,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 254,
+     "y": 537
+    },
+    {
+     "i": 272,
+     "t": 124335,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 3873
+    },
+    {
+     "i": 273,
+     "t": 124402,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/",
+     "type": "clicker",
+     "action": "click",
+     "x": 340,
+     "y": 94
+    },
+    {
+     "i": 274,
+     "t": 124459,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 1337
+    },
+    {
+     "i": 275,
+     "t": 124524,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/",
+     "type": "clicker",
+     "action": "click",
+     "x": 369,
+     "y": 431
+    },
+    {
+     "i": 276,
+     "t": 124584,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/",
+     "type": "clicker",
+     "action": "click",
+     "x": 79,
+     "y": 214
+    },
+    {
+     "i": 277,
+     "t": 124787,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/",
+     "type": "typer",
+     "action": "tangent \"£\"",
+     "x": 245,
+     "y": 166
+    },
+    {
+     "i": 278,
+     "t": 124788,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 181,
+     "y": 660
+    },
+    {
+     "i": 279,
+     "t": 124826,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 3168
+    },
+    {
+     "i": 280,
+     "t": 124887,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 4013
+    },
+    {
+     "i": 281,
+     "t": 125017,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/",
+     "type": "clicker",
+     "action": "click",
+     "x": 376,
+     "y": 154
+    },
+    {
+     "i": 282,
+     "t": 125146,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2636
+    },
+    {
+     "i": 283,
+     "t": 125345,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 115
+    },
+    {
+     "i": 284,
+     "t": 125473,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/",
+     "type": "typer",
+     "action": "tangent \"\"",
+     "x": 195,
+     "y": 175
+    },
+    {
+     "i": 285,
+     "t": 125535,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 3327
+    },
+    {
+     "i": 286,
+     "t": 125599,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/",
+     "type": "clicker",
+     "action": "click",
+     "x": 157,
+     "y": 72
+    },
+    {
+     "i": 287,
+     "t": 125655,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 67,
+     "y": 551
+    },
+    {
+     "i": 288,
+     "t": 125795,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/",
+     "type": "clicker",
+     "action": "click",
+     "x": 168,
+     "y": 224
+    },
+    {
+     "i": 289,
+     "t": 125952,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/#top",
+     "type": "navigering"
+    },
+    {
+     "i": 290,
+     "t": 125966,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/#top",
+     "type": "navigering"
+    },
+    {
+     "i": 291,
+     "t": 125966,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/#top",
+     "type": "clicker",
+     "action": "click",
+     "x": 387,
+     "y": 590
+    },
+    {
+     "i": 292,
+     "t": 125989,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/#top",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 303,
+     "y": 105
+    },
+    {
+     "i": 293,
+     "t": 126002,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/#top",
+     "type": "toucher",
+     "action": "tap",
+     "x": 132,
+     "y": 553
+    },
+    {
+     "i": 294,
+     "t": 126028,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/#top",
+     "type": "typer",
+     "action": "tangent \"z\"",
+     "x": 283,
+     "y": 152
+    },
+    {
+     "i": 295,
+     "t": 126081,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/#top",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2032
+    },
+    {
+     "i": 296,
+     "t": 126146,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/#top",
+     "type": "clicker",
+     "action": "click",
+     "x": 284,
+     "y": 325
+    },
+    {
+     "i": 297,
+     "t": 126268,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/#top",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2674
+    },
+    {
+     "i": 298,
+     "t": 126332,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/#top",
+     "type": "clicker",
+     "action": "click",
+     "x": 27,
+     "y": 613
+    },
+    {
+     "i": 299,
+     "t": 126378,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/#top",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 163,
+     "y": 541
+    },
+    {
+     "i": 300,
+     "t": 126401,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/#top",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 1946
+    },
+    {
+     "i": 301,
+     "t": 126454,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/#top",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 366,
+     "y": 433
+    },
+    {
+     "i": 302,
+     "t": 126583,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/#top",
+     "type": "typer",
+     "action": "tangent \"h\"",
+     "x": 312,
+     "y": 157
+    },
+    {
+     "i": 303,
+     "t": 126643,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/#top",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 1304
+    },
+    {
+     "i": 304,
+     "t": 127161,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/overklagandemissbruk-inom-lou_he022475/#top",
+     "type": "toucher",
+     "action": "tap",
+     "x": 35,
+     "y": 464
+    }
+   ],
+   "findings": [
+    {
+     "type": "react-hydrering",
+     "severity": "medel",
+     "message": "Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "t": 8183,
+     "stack": "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at reportError (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:39904)\n    at f (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:194574)\n    at iT (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:135075)\n    at i_ (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:132980)\n    at iu (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:118966)\n    at io (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:117412)\n    at iX (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:139205)\n    at R (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:3084)",
+     "shot": "shot-1.jpg"
+    },
+    {
+     "type": "js-error",
+     "severity": "hög",
+     "message": "AbortError: The operation was aborted.",
+     "step": 104,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/?pos=62&autoplay=true",
+     "t": 17639,
+     "stack": "",
+     "shot": "shot-3.jpg"
+    },
+    {
+     "type": "js-error",
+     "severity": "hög",
+     "message": "InvalidStateError: The object is in an invalid state.",
+     "step": 108,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/?pos=62&autoplay=true",
+     "t": 17950,
+     "stack": "Unhandled Promise Rejection: InvalidStateError: The object is in an invalid state.\n    at webkitEnterFullScreen (https://www.riksdagen.se/_next/static/chunks/e08afcf46289167b.js:1:290051)\n    at enterFullScreen (https://www.riksdagen.se/_next/static/chunks/e08afcf46289167b.js:1:290051)\n    at unknown (https://www.riksdagen.se/_next/static/chunks/e08afcf46289167b.js:10:11228)\n    at ready (https://www.riksdagen.se/_next/static/chunks/e08afcf46289167b.js:1:157960)\n    at techCall_ (https://www.riksdagen.se/_next/static/chunks/e08afcf46289167b.js:10:11050)\n    at requestFullscreenHelper_ (https://www.riksdagen.se/_next/static/chunks/e08afcf46289167b.js:10:15765)\n    at unknown (https://www.riksdagen.se/_next/static/chunks/e08afcf46289167b.js:10:15351)\n    at Promise ([native code]:0:0)\n    at requestFullscreen (https://www.riksdagen.se/_next/static/chunks/e08afcf46289167b.js:10:15141)\n    at handleClick (https://www.riksdagen.se/_next/static/chunks/e08afcf46289167b.js:1:235572)\n    at unknown (https://www.riksdagen.se/_next/static/chunks/e08afcf46289167b.js:1:146886)\n    at dispatchEvent ([native code]:0:0)\n    at unknown (web-inspector://bootstrap.js:970:219741)",
+     "shot": "shot-3.jpg"
+    },
+    {
+     "type": "avbruten-hämtning",
+     "severity": "låg",
+     "message": "/mamstream.riksdagen.se/VOD1/_definst_/smil:HD/2442611250058591321.smil/media_w380386447_b3000000_6.ts due to access control checks.",
+     "step": 112,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/?pos=62&autoplay=true",
+     "t": 18212,
+     "stack": "XMLHttpRequest cannot load https://mamstream.riksdagen.se/VOD1/_definst_/smil:HD/2442611250058591321.smil/media_w380386447_b3000000_6.ts due to access control checks.\n    at d (https://www.riksdagen.se/_next/static/chunks/e08afcf46289167b.js:1:10713)\n    at e (https://www.riksdagen.se/_next/static/chunks/e08afcf46289167b.js:19:32094)\n    at unknown (https://www.riksdagen.se/_next/static/chunks/e08afcf46289167b.js:31:4544)\n    at updateTransmuxerAndRequestSegment_ (https://www.riksdagen.se/_next/static/chunks/e08afcf46289167b.js:31:5489)\n    at loadSegment_ (https://www.riksdagen.se/_next/static/chunks/e08afcf46289167b.js:29:14493)\n    at fillBuffer_ (https://www.riksdagen.se/_next/static/chunks/e08afcf46289167b.js:24:3786)\n    at monitorBufferTick_ (https://www.riksdagen.se/_next/static/chunks/e08afcf46289167b.js:24:3206)",
+     "note": "CORS ok (*) – hämtningen avbröts, troligen vid navigering",
+     "shot": "shot-3.jpg"
+    },
+    {
+     "type": "cors-misstänkt",
+     "severity": "hög",
+     "message": "/socket.riksdagen.se/socket.io/?EIO=4&transport=polling&t=Q8cHH-t&sid=bHtdoI5j3pXWmNsKeusR due to access control checks.",
+     "step": 115,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "t": 19830,
+     "stack": "XMLHttpRequest cannot load https://socket.riksdagen.se/socket.io/?EIO=4&transport=polling&t=Q8cHH-t&sid=bHtdoI5j3pXWmNsKeusR due to access control checks.\n    at create (https://www.riksdagen.se/_next/static/chunks/1c365203f4ea09b5.js:1:7050)\n    at Y (https://www.riksdagen.se/_next/static/chunks/1c365203f4ea09b5.js:1:6041)\n    at request (https://www.riksdagen.se/_next/static/chunks/1c365203f4ea09b5.js:1:13465)\n    at doWrite (https://www.riksdagen.se/_next/static/chunks/1c365203f4ea09b5.js:1:13511)\n    at e (https://www.riksdagen.se/_next/static/chunks/1c365203f4ea09b5.js:1:13035)\n    at unknown (https://www.riksdagen.se/_next/static/chunks/1c365203f4ea09b5.js:1:13160)\n    at unknown (https://www.riksdagen.se/_next/static/chunks/1c365203f4ea09b5.js:1:13133)\n    at forEach (:2645:11)\n    at write (https://www.riksdagen.se/_next/static/chunks/1c365203f4ea09b5.js:1:13123)\n    at t (https://www.riksdagen.se/_next/static/chunks/1c365203f4ea09b5.js:1:12906)\n    at doClose (https://www.riksdagen.se/_next/static/chunks/1c365203f4ea09b5.js:1:12952)\n    at close (https://www.riksdagen.se/_next/static/chunks/1c365203f4ea09b5.js:1:4428)\n    at onClose (https://www.riksdagen.se/_next/static/chunks/1c365203f4ea09b5.js:1:22034)\n    at onError (https://www.riksdagen.se/_next/static/chunks/1c365203f4ea09b5.js:1:21806)\n    at unknown (https://www.riksdagen.se/_next/static/chunks/1c365203f4ea09b5.js:1:3382)\n    at onError (https://www.riksdagen.se/_next/static/chunks/1c365203f4ea09b5.js:1:425",
+     "shot": "shot-5.jpg",
+     "note": "Servern svarade utan Access-Control-Allow-Origin – riktigt CORS-fel"
+    },
+    {
+     "type": "console-error",
+     "severity": "låg",
+     "message": "WebSocket connection to 'wss://socket.riksdagen.se/socket.io/?EIO=4&transport=websocket&sid=bHtdoI5j3pXWmNsKeusR' failed: WebSocket is closed before the connection is established.",
+     "step": 115,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "t": 19832,
+     "source": "https://www.riksdagen.se/_next/static/chunks/1c365203f4ea09b5.js",
+     "shot": "shot-5.jpg"
+    },
+    {
+     "type": "react-hydrering",
+     "severity": "medel",
+     "message": "Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+     "step": 118,
+     "url": "https://www.riksdagen.se/sv/",
+     "t": 20922,
+     "stack": "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at reportError (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:39904)\n    at f (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:194574)\n    at iT (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:135075)\n    at i_ (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:132980)\n    at iu (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:118966)\n    at io (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:117412)\n    at iX (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:139205)\n    at R (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:3084)",
+     "shot": "shot-5.jpg"
+    }
+   ],
+   "shots": [
+    {
+     "file": "shot-0.jpg",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "reason": "ny sida"
+    },
+    {
+     "file": "shot-1.jpg",
+     "step": 21,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "reason": "fynd"
+    },
+    {
+     "file": "shot-2.jpg",
+     "step": 67,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-en-forandrad-abortlag_hec320261125sou3/",
+     "reason": "ny sida"
+    },
+    {
+     "file": "shot-3.jpg",
+     "step": 114,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "reason": "fynd"
+    },
+    {
+     "file": "shot-4.jpg",
+     "step": 114,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "reason": "ny sida"
+    },
+    {
+     "file": "shot-5.jpg",
+     "step": 118,
+     "url": "https://www.riksdagen.se/sv/",
+     "reason": "fynd"
+    },
+    {
+     "file": "shot-6.jpg",
+     "step": 118,
+     "url": "https://www.riksdagen.se/sv/",
+     "reason": "ny sida"
+    },
+    {
+     "file": "shot-7.jpg",
+     "step": 137,
+     "url": "https://www.riksdagen.se/sv/aktuellt/valet-2026/",
+     "reason": "ny sida"
+    },
+    {
+     "file": "shot-8.jpg",
+     "step": 176,
+     "url": "https://www.riksdagen.se/sv/",
+     "reason": "ny sida"
+    }
+   ],
+   "video": "video.webm",
+   "trace": "sv-webb-tv__iphone-14__26112908.zip",
+   "replay": "node kaos.mjs --page \"/sv/webb-tv/\" --device \"iPhone 14\" --seed 26112908 --actions 300"
+  }
+ ],
+ "findings": 7,
+ "bySeverity": {
+  "medel": 2,
+  "hög": 3,
+  "låg": 2
+ }
+}
