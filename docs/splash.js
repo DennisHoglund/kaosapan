@@ -170,6 +170,8 @@
     wrap.classList.add('out');
     setTimeout(() => { cancelAnimationFrame(raf); wrap.remove(); removeEventListener('resize', resize); }, 380);
   }
-  wrap.addEventListener('pointerdown', begin);
+  // iOS låser upp ljud bara vid touchend/click (inte pointerdown/touchstart)
+  wrap.addEventListener('touchend', (e) => { e.preventDefault(); begin(); }, { passive: false });
+  wrap.addEventListener('click', begin);
   addEventListener('keydown', begin, { once: true });
 })();

@@ -7,7 +7,11 @@ setInterval(() => ($('#clock').textContent = new Date().toLocaleTimeString('sv-S
 
 const muteBtn = $('#mute');
 const paintMute = () => (muteBtn.textContent = window.KaosSound?.muted() ? '🔇' : '🔊');
-muteBtn.onclick = () => { KaosSound.setMuted(!KaosSound.muted()); paintMute(); };
+muteBtn.onclick = () => {
+  KaosSound.setMuted(!KaosSound.muted());
+  paintMute();
+  if (!KaosSound.muted()) KaosSound.intro(); // slå på = provspela jingeln
+};
 paintMute();
 
 init();

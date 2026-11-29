@@ -11,6 +11,11 @@ window.KaosSound = (() => {
     const AC = window.AudioContext || window.webkitAudioContext;
     if (!AC) return null;
     ctx = new AC();
+    // Spela en tyst buffert direkt i gesten – krävs för att låsa upp ljudet i iOS Safari
+    const b = ctx.createBufferSource();
+    b.buffer = ctx.createBuffer(1, 1, 22050);
+    b.connect(ctx.destination);
+    b.start(0);
     return ctx;
   }
 
@@ -49,7 +54,7 @@ window.KaosSound = (() => {
   // Startjingel, ca 1,6 s. Returnerar längden i ms.
   function intro() {
     if (muted() || !audio()) return 0;
-    if (ctx.state === 'suspended') ctx.resume();
+    if (ctx.state !== 'running') ctx.resume();
     const t = ctx.currentTime + 0.05;
     const N = { C5: 523.25, E5: 659.25, G5: 783.99, A5: 880, C6: 1046.5, D6: 1174.66, E6: 1318.51, G4: 392 };
     // arpeggio uppåt
