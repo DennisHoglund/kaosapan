@@ -51,3 +51,5 @@ video { width: min(100%, 320px); display: block; margin: 10px auto; border: 1px 
 .code { max-height: 260px; overflow: auto; font-size: 11px; background: #08110a; border: 1px solid #12301b; border-radius: 6px; padding: 8px; color: #b8e8c4; white-space: pre; }
 .row-btn { display: flex; gap: 8px; }
 .dl { color: var(--g); border: 1px solid var(--dark); border-radius: 4px; padding: 6px 10px; text-decoration: none; }
+.ready li { border: 1px solid var(--g); border-radius: 6px; padding: 10px; margin-bottom: 6px; cursor: pointer; word-break: break-all; }
+.ready li:active { background: #0c2414; }

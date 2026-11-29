@@ -37,6 +37,7 @@ async function loadRun(runId) {
   const sev = r.bySeverity || {};
   $('#summary').innerHTML = `${r.sessions.length} sessioner · ${r.sessions.reduce((a, s) => a + s.steps.length, 0)} handlingar · `
     + `<span class="hög">${sev['hög'] || 0} hög</span> <span class="medel">${sev.medel || 0} medel</span> <span class="låg">${sev['låg'] || 0} låg</span>`;
+  renderReadyTests();
   renderList();
   renderStats();
   route();
@@ -53,6 +54,20 @@ function renderList() {
     </li>`;
   }).join('') : '<li class="empty">Inga fynd i den här körningen. Apan är besviken.</li>';
   document.querySelectorAll('#sessions li[data-id]').forEach((li) => (li.onclick = () => (location.hash = li.dataset.id)));
+}
+
+// Alla färdiga tester i körningen överst – det är dem man flyttar till sviten
+function renderReadyTests() {
+  const items = state.run.sessions.flatMap((s) => s.findings.filter((f) => f.minimal?.file).map((f) => ({ s, f })));
+  $('#readyTests').innerHTML = items.length
+    ? `<h2>&gt; färdiga tester till sviten (${items.length})</h2><ul class="ready">${items.map(({ s, f }) =>
+        `<li data-id="${s.id}"><span class="${f.severity}">✂ ${f.type}</span> ${esc(f.minimal.startPath || s.page)}
+         <div class="dim">${s.device} · ${f.minimal.from} → ${f.minimal.steps} steg · återskapat ${f.minimal.verified}</div></li>`).join('')}</ul>`
+    : '';
+  document.querySelectorAll('.ready li').forEach((li) => (li.onclick = () => {
+    location.hash = li.dataset.id;
+    setTimeout(() => $('#tests')?.scrollIntoView({ behavior: 'smooth' }), 400);
+  }));
 }
 
 function renderStats() {
