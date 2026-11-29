@@ -1,0 +1,45 @@
+name: Krympapan (manuellt)
+
+# Kör krympapan igen på en tidigare körning, t.ex. med fler försök eller ett enskilt fynd.
+on:
+  workflow_dispatch:
+    inputs:
+      run:
+        description: 'Körnings-id (tomt = senaste)'
+        required: false
+      finding:
+        description: 'Enskilt fynd: <sessionId>:<index> (tomt = alla)'
+        required: false
+      debug:
+        description: 'Visa varje omkörning (ja/nej)'
+        required: false
+        default: 'nej'
+
+permissions:
+  contents: write
+
+jobs:
+  krymp:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium webkit
+      - name: Krymp
+        env:
+          KAOS_DEBUG: ${{ inputs.debug == 'ja' && '1' || '' }}
+        run: |
+          ARGS=()
+          [ -n "${{ inputs.run }}" ] && ARGS+=(--run "${{ inputs.run }}")
+          [ -n "${{ inputs.finding }}" ] && ARGS+=(--finding "${{ inputs.finding }}" --max-runs 40)
+          node krymp.mjs "${ARGS[@]}"
+      - name: Committa
+        run: |
+          git config user.name "kaosapan[bot]"
+          git config user.email "kaosapan@users.noreply.github.com"
+          git add docs/data
+          git commit -m "Krympapan: omkörning" || exit 0
+          git pull --rebase origin main && git push

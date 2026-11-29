@@ -17,6 +17,7 @@ const MAX_MS = Number(args['max-min'] ?? 5) * 60_000; // tid per fynd
 const SKIP = new Set(['avbruten-hämtning', 'avbruten-uppspelning', 'emulator-helskärm', 'console-error', 'start-fel']);
 const channel = process.env.KAOS_CHANNEL;
 const executablePath = process.env.KAOS_CHROMIUM;
+const DEBUG = !!process.env.KAOS_DEBUG;
 
 const runId = args.run || JSON.parse(fs.readFileSync(path.join(outRoot, 'index.json'), 'utf8'))[0].runId;
 const resultFile = path.join(outRoot, 'runs', runId, 'result.json');
@@ -25,8 +26,10 @@ const result = JSON.parse(fs.readFileSync(resultFile, 'utf8'));
 // Välj unika fynd att krympa: hög före medel, ett per felnyckel
 const seen = new Set();
 const todo = [];
+const only = args.finding ? String(args.finding) : null; // "<sessionId>:<index>"
 for (const s of result.sessions) for (const [idx, f] of s.findings.entries()) {
-  if (SKIP.has(f.type) || f.severity === 'låg' || f.minimal) continue;
+  if (only) { if (`${s.id}:${idx}` !== only) continue; delete f.minimal; }
+  else if (SKIP.has(f.type) || f.severity === 'låg' || f.minimal) continue;
   const key = findingKey(f);
   if (seen.has(key)) continue;
   seen.add(key);
@@ -44,10 +47,12 @@ for (const { s, f, idx, key } of todo.slice(0, MAX_FINDINGS)) {
   const reproduces = async (startUrl, actions) => {
     runs++;
     const keys = await replay(browser, device, startUrl, actions);
+    if (DEBUG) console.log(`    [${runs}] ${pathOf(startUrl)} + ${actions.length} steg → ${keys.has(key) ? 'JA' : 'nej'}  (såg: ${[...keys].map((k) => k.slice(0, 70)).join(' | ') || 'inget'})`);
     return keys.has(key);
   };
 
   console.log(`\n» ${f.type} @ steg ${f.step} (${s.device}, ${s.page})\n  ${f.message.slice(0, 110)}`);
+  if (DEBUG) console.log(`  nyckel: ${key}\n  segment: ${segments(s, f.step).slice(0, 3).map((g) => `${pathOf(g.startUrl)} (+${g.actions.length})`).join(', ')}`);
   let found = null;
   // Prova fönster bakåt: sedan senaste navigering, sedan navigeringen före, osv.
   // En trasig sida ska testas från sidan som länkar dit – inte genom att öppna den direkt
