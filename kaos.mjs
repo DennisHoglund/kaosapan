@@ -399,14 +399,25 @@ function rng(seed) {
 async function pickFromSitemap(count, seed, exclude) {
   const r = rng(seed);
   const locs = (xml) => [...xml.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)].map((m) => m[1].replace(/&amp;/g, '&'));
-  const get = (u) => fetch(u, { signal: AbortSignal.timeout(20000) }).then((x) => (x.ok ? x.text() : ''));
+  const { gunzipSync } = await import('node:zlib');
+  // Hämta text, packa upp gzip (riksdagen.se använder .xml.gz)
+  const get = async (u) => {
+    const x = await fetch(u, { signal: AbortSignal.timeout(30000) });
+    if (!x.ok) return '';
+    const buf = Buffer.from(await x.arrayBuffer());
+    return (buf[0] === 0x1f && buf[1] === 0x8b ? gunzipSync(buf) : buf).toString('utf8');
+  };
   try {
-    let xml = await get(cfg.sitemapUrl || `${cfg.baseUrl}/sitemap.xml`);
+    // Sitemapens adress står i robots.txt
+    const robots = await get(`${cfg.baseUrl}/robots.txt`).catch(() => '');
+    const fromRobots = [...robots.matchAll(/^sitemap:\s*(\S+)/gim)].map((m) => m[1]);
+    let xml = await get(cfg.sitemapUrl || fromRobots[0] || `${cfg.baseUrl}/sitemap.xml`);
     let urls = locs(xml);
     if (/<sitemapindex/i.test(xml)) {
       // index med flera sitemaps – hämta några slumpade
-      const subs = urls.filter((u) => /sv|sitemap/i.test(u));
-      const pick = [...subs].sort(() => r() - 0.5).slice(0, 4);
+      const subs = [...urls];
+      const pick = [];
+      while (pick.length < 4 && subs.length) pick.push(subs.splice(Math.floor(r() * subs.length), 1)[0]);
       urls = (await Promise.all(pick.map((u) => get(u).then(locs).catch(() => [])))).flat();
     }
     const cands = [...new Set(urls)]
