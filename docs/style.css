@@ -53,3 +53,6 @@ video { width: min(100%, 320px); display: block; margin: 10px auto; border: 1px 
 .dl { color: var(--g); border: 1px solid var(--dark); border-radius: 4px; padding: 6px 10px; text-decoration: none; }
 .ready li { border: 1px solid var(--g); border-radius: 6px; padding: 10px; margin-bottom: 6px; cursor: pointer; word-break: break-all; }
 .ready li:active { background: #0c2414; }
+#splash { position: fixed; inset: 0; z-index: 100; background: #050805; transition: opacity .35s, transform .35s; cursor: pointer; }
+#splash.out { opacity: 0; transform: scale(1.04); }
+#splash canvas { display: block; image-rendering: pixelated; }
