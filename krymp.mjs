@@ -230,7 +230,7 @@ function generateSpec({ s, f, startUrl, actions, pause, verified, onlyBrowser })
   const needle = stableNeedle(f.message);
   const [listen, assertion] = http
     ? [
-        `  const svar = [];\n  page.on('response', (r) => {\n    if (r.status() === ${http[1]} && new URL(r.url()).pathname === ${q(new URL(f.message.split(' ')[1] || '/', 'http://x').pathname)}) svar.push(r.url());\n  });`,
+        `  const svar = [];\n  page.on('response', (r) => {\n    // _next/data/<build-id> byts vid varje deploy – jämför utan det\n    const p = new URL(r.url()).pathname.replace(/^\\/_next\\/data\\/[^/]+/, '/_next/data');\n    if (r.status() === ${http[1]} && p === ${q(new URL(f.message.split(' ')[1] || '/', 'http://x').pathname.replace(/^\/_next\/data\/[^/]+/, '/_next/data'))}) svar.push(r.url());\n  });`,
         `  expect(svar, 'Inga ${http[1]}-svar').toEqual([]);`,
       ]
     : [
@@ -275,9 +275,10 @@ function normalize(m) {
     .replace(/[0-9a-f]{8,}|\d{3,}/gi, '#')
     .slice(0, 140);
 }
+// Den stabila delen av ett felmeddelande: före query-strängar, id:n och långa tal
 function stableNeedle(m) {
-  const first = String(m).split('\n')[0];
-  const cut = first.search(/https?:\/\/|\d{4,}|[0-9a-f]{12,}/i);
+  const first = String(m).split('\n')[0].replace(/^https?:\/\//, '');
+  const cut = first.search(/[?]|https?:\/\/|\d{4,}|[0-9a-f]{12,}/i);
   return (cut > 15 ? first.slice(0, cut) : first).slice(0, 70).trim();
 }
 function rank(s) { return { hög: 3, medel: 2, låg: 1 }[s] || 0; }
