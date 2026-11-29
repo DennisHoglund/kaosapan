@@ -6,8 +6,8 @@ window.KaosSound = (() => {
 
   function audio() {
     if (ctx) return ctx;
-    // Följ telefonens tyst-läge där det går (Safari)
-    try { if (navigator.audioSession) navigator.audioSession.type = 'ambient'; } catch {}
+    // 'playback' = hörs även när ringknappen står på tyst (🔇 i appen stänger av)
+    try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch {}
     const AC = window.AudioContext || window.webkitAudioContext;
     if (!AC) return null;
     ctx = new AC();

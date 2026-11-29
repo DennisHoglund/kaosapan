@@ -2,7 +2,12 @@ const $ = (s) => document.querySelector(s);
 const NS = 'http://www.w3.org/2000/svg';
 const state = { runs: [], run: null, filter: 'fynd', session: null, step: 0, timer: null };
 
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js').then((r) => r.update()).catch(() => {});
+  // Ny version tog över → ladda om en gång så att den syns direkt
+  let reloaded = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (!reloaded) { reloaded = true; location.reload(); } });
+}
 setInterval(() => ($('#clock').textContent = new Date().toLocaleTimeString('sv-SE')), 1000);
 
 const muteBtn = $('#mute');
