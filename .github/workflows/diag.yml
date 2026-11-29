@@ -1,0 +1,24 @@
+name: Diagnos webb-tv CORS
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: 'Video-id i mamstream'
+        required: false
+        default: '2442611250058603321'
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium webkit
+      - name: curl CORS
+        run: bash diag/cors.sh "${{ inputs.id }}" 2>&1 | tee cors.txt
+      - name: Spelare i WebKit och Chromium
+        run: node diag/player.mjs 2>&1 | tee player.txt
+      - uses: actions/upload-artifact@v4
+        with: { name: diag, path: '*.txt' }
