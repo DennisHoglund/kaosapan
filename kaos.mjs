@@ -415,17 +415,30 @@ async function pickFromSitemap(count, seed, exclude) {
     let urls = locs(xml);
     if (/<sitemapindex/i.test(xml)) {
       // index med flera sitemaps – hämta några slumpade
-      const subs = [...urls];
-      const pick = [];
-      while (pick.length < 4 && subs.length) pick.push(subs.splice(Math.floor(r() * subs.length), 1)[0]);
-      urls = (await Promise.all(pick.map((u) => get(u).then(locs).catch(() => [])))).flat();
+      // alla delsitemaps – dokumenten dominerar, så vi blandar per sektion nedan
+      urls = (await Promise.all(urls.map((u) => get(u).then(locs).catch(() => [])))).flat();
     }
     const cands = [...new Set(urls)]
       .filter((u) => { try { const x = new URL(u); return cfg.allowedHosts.includes(x.hostname) && x.pathname.startsWith('/sv/') && !/\.(pdf|docx?|xlsx?|zip)$/i.test(x.pathname); } catch { return false; } })
       .map((u) => { const x = new URL(u); return x.pathname + x.search; })
       .filter((p) => !exclude.has(p));
+    // Gruppera per sektion och plocka runt-runt, så att inte bara dokument väljs (högst var tredje)
+    const section = (p) => (p.includes('/dokument/') ? 'dokument' : p.split('/')[2] || 'start');
+    const groups = {};
+    for (const p of cands) (groups[section(p)] ||= []).push(p);
+    const maxDocs = Math.max(1, Math.floor(count / 3));
+    const order = Object.keys(groups).sort(() => r() - 0.5);
     const out = [];
-    while (out.length < count && cands.length) out.push(cands.splice(Math.floor(r() * cands.length), 1)[0]);
+    let docs = 0;
+    for (let round = 0; out.length < count && round < 50; round++) {
+      for (const g of order) {
+        if (out.length >= count || !groups[g].length) continue;
+        if (g === 'dokument' && docs >= maxDocs) continue;
+        out.push(groups[g].splice(Math.floor(r() * groups[g].length), 1)[0]);
+        if (g === 'dokument') docs++;
+      }
+    }
+    console.log(`Sitemap: ${cands.length} sidor i ${order.length} sektioner (${order.map((g) => `${g} ${groups[g].length}`).slice(0, 8).join(', ')}…)`);
     return out;
   } catch (e) {
     console.warn(`Sitemap gick inte att läsa (${e.message}) – kör bara fasta sidor`);
