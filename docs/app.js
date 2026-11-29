@@ -138,7 +138,7 @@ function openSession(s) {
     $('#screen').scrollIntoView({ behavior: 'smooth', block: 'center' });
   }));
   renderTests(s);
-  $('#videoBox').innerHTML = s.video ? `<h2>&gt; video</h2><video src="${state.run.dir}/${s.id}/${s.video}" controls playsinline muted></video>` : '';
+  $('#videoBox').innerHTML = s.video ? `<h2>&gt; video</h2><video src="${state.run.dir}/${s.id}/${s.video}" controls playsinline muted preload="metadata"></video>${s.video.endsWith('.webm') ? '<div class="dim">(äldre körning: WebM spelas inte på iPhone)</div>' : ''}` : '';
   $('#cmd').textContent = s.replay;
   $('#copy').onclick = () => navigator.clipboard?.writeText(s.replay).then(() => ($('#copy').textContent = 'kopierat ✓'));
   show(end);

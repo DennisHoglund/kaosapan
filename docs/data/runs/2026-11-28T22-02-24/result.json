@@ -1425,7 +1425,7 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.webm",
+   "video": "video.mp4",
    "trace": "sv__iphone-14__26112800.zip",
    "replay": "node kaos.mjs --page \"/sv/\" --device \"iPhone 14\" --seed 26112800 --actions 150"
   },
@@ -2864,7 +2864,7 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.webm",
+   "video": "video.mp4",
    "trace": "sv__pixel-7__26112801.zip",
    "replay": "node kaos.mjs --page \"/sv/\" --device \"Pixel 7\" --seed 26112801 --actions 150"
   },
@@ -4308,7 +4308,7 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.webm",
+   "video": "video.mp4",
    "trace": "sv-aktuellt__iphone-14__26112802.zip",
    "replay": "node kaos.mjs --page \"/sv/aktuellt/\" --device \"iPhone 14\" --seed 26112802 --actions 150"
   },
@@ -5728,7 +5728,7 @@
      "reason": "fynd"
     }
    ],
-   "video": "video.webm",
+   "video": "video.mp4",
    "trace": "sv-aktuellt__pixel-7__26112803.zip",
    "replay": "node kaos.mjs --page \"/sv/aktuellt/\" --device \"Pixel 7\" --seed 26112803 --actions 150"
   },
@@ -7137,7 +7137,7 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.webm",
+   "video": "video.mp4",
    "trace": "sv-dokument-och-lagar__iphone-14__26112804.zip",
    "replay": "node kaos.mjs --page \"/sv/dokument-och-lagar/\" --device \"iPhone 14\" --seed 26112804 --actions 150"
   },
@@ -8567,7 +8567,7 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.webm",
+   "video": "video.mp4",
    "trace": "sv-dokument-och-lagar__pixel-7__26112805.zip",
    "replay": "node kaos.mjs --page \"/sv/dokument-och-lagar/\" --device \"Pixel 7\" --seed 26112805 --actions 150"
   },
@@ -9982,7 +9982,7 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.webm",
+   "video": "video.mp4",
    "trace": "sv-ledamoter-och-partier__iphone-14__26112806.zip",
    "replay": "node kaos.mjs --page \"/sv/ledamoter-och-partier/\" --device \"iPhone 14\" --seed 26112806 --actions 150"
   },
@@ -11401,7 +11401,7 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.webm",
+   "video": "video.mp4",
    "trace": "sv-ledamoter-och-partier__pixel-7__26112807.zip",
    "replay": "node kaos.mjs --page \"/sv/ledamoter-och-partier/\" --device \"Pixel 7\" --seed 26112807 --actions 150"
   },
@@ -12888,7 +12888,7 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.webm",
+   "video": "video.mp4",
    "trace": "sv-webb-tv__iphone-14__26112808.zip",
    "replay": "node kaos.mjs --page \"/sv/webb-tv/\" --device \"iPhone 14\" --seed 26112808 --actions 150"
   },
@@ -14292,7 +14292,7 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.webm",
+   "video": "video.mp4",
    "trace": "sv-webb-tv__pixel-7__26112809.zip",
    "replay": "node kaos.mjs --page \"/sv/webb-tv/\" --device \"Pixel 7\" --seed 26112809 --actions 150"
   },
@@ -15716,7 +15716,7 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.webm",
+   "video": "video.mp4",
    "trace": "sv-sa-funkar-riksdagen-ordbok__iphone-14__26112810.zip",
    "replay": "node kaos.mjs --page \"/sv/sa-funkar-riksdagen/ordbok/\" --device \"iPhone 14\" --seed 26112810 --actions 150"
   },
@@ -17134,7 +17134,7 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.webm",
+   "video": "video.mp4",
    "trace": "sv-sa-funkar-riksdagen-ordbok__pixel-7__26112811.zip",
    "replay": "node kaos.mjs --page \"/sv/sa-funkar-riksdagen/ordbok/\" --device \"Pixel 7\" --seed 26112811 --actions 150"
   }

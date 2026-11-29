@@ -214,6 +214,9 @@ async function runSession({ pagePath, deviceName, seed }) {
       try {
         await video.saveAs(path.join(dir, 'video.webm'));
         videoFile = 'video.webm';
+        // iPhone/Safari spelar inte WebM – gör en MP4 om ffmpeg finns
+        const mp4 = await toMp4(path.join(dir, 'video.webm'), path.join(dir, 'video.mp4'));
+        if (mp4) { fs.rmSync(path.join(dir, 'video.webm')); videoFile = 'video.mp4'; }
       } catch (e) {
         console.warn(`  (ingen video: ${e.message.split('\n')[0]})`);
       }
@@ -321,5 +324,14 @@ async function verifyCors(url, origin) {
       const m = /^access-control-allow-origin:\s*(.+)$/im.exec(out || '');
       resolve(m ? m[1].trim() : null);
     });
+  });
+}
+
+async function toMp4(src, dest) {
+  const { execFile } = await import('node:child_process');
+  return new Promise((resolve) => {
+    execFile('ffmpeg', ['-y', '-loglevel', 'error', '-i', src, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '30',
+      '-pix_fmt', 'yuv420p', '-vf', 'scale=trunc(iw/2)*2:trunc(ih/2)*2', '-movflags', '+faststart', dest],
+    (err) => resolve(!err && fs.existsSync(dest)));
   });
 }
