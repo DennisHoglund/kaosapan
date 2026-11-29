@@ -44,9 +44,11 @@ for (const { s, f, idx, key } of todo.slice(0, MAX_FINDINGS)) {
   const device = devices[s.device];
   const browser = (browsers[device.defaultBrowserType] ||= await launch(device.defaultBrowserType));
   let runs = 0;
+  let lastFallbacks = new Set();
   const reproduces = async (startUrl, actions, pause) => {
     runs++;
-    const keys = await replay(browser, device, startUrl, actions, pause);
+    const { keys, fallbacks } = await replay(browser, device, startUrl, actions, pause);
+    if (keys.has(key)) lastFallbacks = fallbacks;
     if (DEBUG) console.log(`    [${runs}] ${pathOf(startUrl)} + ${actions.length} steg, paus ${pause} ms → ${keys.has(key) ? 'JA' : 'nej'}  (såg: ${[...keys].map((k) => k.slice(0, 70)).join(' | ') || 'inget'})`);
     return keys.has(key);
   };
@@ -80,6 +82,8 @@ for (const { s, f, idx, key } of todo.slice(0, MAX_FINDINGS)) {
   let ok = 0;
   for (let i = 0; i < 2; i++) if (await reproduces(found.startUrl, minimal, found.pause)) ok++;
 
+  // Steg där locatorn inte gick att använda i den senast lyckade omkörningen blir koordinatsteg i testet
+  minimal.forEach((a, i) => { if (lastFallbacks.has(i)) a.coords = true; });
   const otherBrowser = result.sessions.some((o) => o.browser !== s.browser && o.findings.some((x) => findingKey(x) === key));
   const file = `kaos-${idx}.spec.js`;
   const code = generateSpec({ s, f, startUrl: found.startUrl, actions: minimal, pause: found.pause, verified: `${ok}/2`, onlyBrowser: otherBrowser ? null : s.browser });
@@ -131,6 +135,7 @@ async function replay(browser, device, startUrl, actions, pause = 0) {
   const ctx = await browser.newContext({ ...device, locale: 'sv-SE', timezoneId: 'Europe/Stockholm', acceptDownloads: false });
   const page = await ctx.newPage();
   const keys = new Set();
+  const fallbacks = new Set();
   const allowed = (u) => { try { return cfg.allowedHosts.includes(new URL(u).hostname); } catch { return false; } };
   await ctx.route('**/*', (r) => {
     const q = r.request();
@@ -151,32 +156,33 @@ async function replay(browser, device, startUrl, actions, pause = 0) {
   try {
     await page.goto(startUrl, { waitUntil: 'load', timeout: 30000 });
     await page.waitForTimeout(500);
-    for (const a of actions) {
-      await exec(page, a).catch(() => {});
+    for (const [i, a] of actions.entries()) {
+      if ((await exec(page, a).catch(() => null)) === 'coords') fallbacks.add(i);
       if (pause) await page.waitForTimeout(pause);
     }
     await page.waitForTimeout(1500);
   } catch {}
   await ctx.close();
-  return keys;
+  return { keys, fallbacks };
 }
 
 async function exec(page, a) {
   if (a.kind === 'type') return page.keyboard.type(a.key);
   if (a.kind === 'scroll') return page.evaluate(([x, y]) => window.scrollTo(x, y), [a.x, a.y]);
   const loc = a.target ? locatorFor(page, a.target) : null;
-  if (loc && !a.coords) {
+  if (loc) {
     try {
       if (a.kind === 'fill') return await loc.fill(a.value, { timeout: 2000 });
       return await loc[a.kind]({ timeout: 2000 });
     } catch {
-      a.coords = true; // elementet gick inte att använda – koordinater i fortsättningen (även i testet)
+      // elementet gick inte att använda just nu – koordinater för den här omkörningen
     }
   }
   if (!Number.isFinite(a.x)) return;
-  if (a.kind === 'dblclick') return page.mouse.dblclick(a.x, a.y);
-  await page.mouse.click(a.x, a.y);
-  if (a.kind === 'fill') return page.keyboard.type(a.value);
+  if (a.kind === 'dblclick') await page.mouse.dblclick(a.x, a.y);
+  else await page.mouse.click(a.x, a.y);
+  if (a.kind === 'fill') await page.keyboard.type(a.value);
+  return loc ? 'coords' : undefined;
 }
 
 function locatorFor(page, t) {
