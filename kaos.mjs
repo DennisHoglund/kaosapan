@@ -122,6 +122,7 @@ async function runSession({ pagePath, deviceName, seed }) {
       const f = addFinding('cors-misstänkt', 'hög', e.message, { stack });
       if (f) checks.push(verifyCors(cors[1], new URL(cfg.baseUrl).origin).then((ok) => {
         if (ok) Object.assign(f, { type: 'avbruten-hämtning', severity: 'låg', note: `CORS ok (${ok}) – hämtningen avbröts, troligen vid navigering` });
+        else if (ok === undefined) f.note = 'Kunde inte verifiera CORS (inget svar från servern)';
         else f.note = 'Servern svarade utan Access-Control-Allow-Origin – riktigt CORS-fel';
       }));
       return;
@@ -283,11 +284,14 @@ function slug(s) { return s.replace(/[^a-z0-9]+/gi, '-').replace(/^-|-$/g, '').t
 function pathOf(u) { try { const x = new URL(u); return x.pathname + x.search; } catch { return u; } }
 function countBy(arr, k) { return arr.reduce((o, x) => ((o[x[k]] = (o[x[k]] || 0) + 1), o), {}); }
 
+// curl i stället för fetch: Node-fetch skickar inte alltid Origin, och socket.riksdagen.se speglar bara godkända origins.
 async function verifyCors(url, origin) {
-  try {
-    const r = await fetch(url, { headers: { Origin: origin }, signal: AbortSignal.timeout(8000) });
-    return r.headers.get('access-control-allow-origin');
-  } catch {
-    return null;
-  }
+  const { execFile } = await import('node:child_process');
+  return new Promise((resolve) => {
+    execFile('curl', ['-s', '-o', '/dev/null', '-D', '-', '-m', '8', '-H', `Origin: ${origin}`, url], (err, out) => {
+      if (err && !out) return resolve(undefined); // gick inte att verifiera
+      const m = /^access-control-allow-origin:\s*(.+)$/im.exec(out || '');
+      resolve(m ? m[1].trim() : null);
+    });
+  });
 }
