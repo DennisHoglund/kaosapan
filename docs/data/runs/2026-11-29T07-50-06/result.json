@@ -1,0 +1,2800 @@
+{
+ "runId": "2026-11-29T07-50-06",
+ "date": "2026-11-29T07:50:41.176Z",
+ "baseUrl": "https://www.riksdagen.se",
+ "baseSeed": 26112908,
+ "sessions": [
+  {
+   "id": "sv-webb-tv__iphone-14__26112908",
+   "page": "/sv/webb-tv/",
+   "startUrl": "https://www.riksdagen.se/sv/webb-tv/",
+   "device": "iPhone 14",
+   "browser": "webkit",
+   "viewport": {
+    "width": 390,
+    "height": 664
+   },
+   "seed": 26112908,
+   "durationMs": 33939,
+   "steps": [
+    {
+     "i": 1,
+     "t": 5291,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2108
+    },
+    {
+     "i": 2,
+     "t": 5353,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "typer",
+     "action": "tangent \"(\"",
+     "x": 366,
+     "y": 98
+    },
+    {
+     "i": 3,
+     "t": 5477,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 265,
+     "y": 277
+    },
+    {
+     "i": 4,
+     "t": 5541,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 163,
+     "y": 413
+    },
+    {
+     "i": 5,
+     "t": 5602,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 270,
+     "y": 70
+    },
+    {
+     "i": 6,
+     "t": 5668,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 16,
+     "y": 4276
+    },
+    {
+     "i": 7,
+     "t": 5719,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 9,
+     "y": 1932
+    },
+    {
+     "i": 8,
+     "t": 5779,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 134,
+     "y": 425
+    },
+    {
+     "i": 9,
+     "t": 5841,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "typer",
+     "action": "tangent \"\"",
+     "x": 351,
+     "y": 164
+    },
+    {
+     "i": 10,
+     "t": 5903,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "typer",
+     "action": "tangent \"¦\"",
+     "x": 125,
+     "y": 455
+    },
+    {
+     "i": 11,
+     "t": 5967,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 60,
+     "y": 488
+    },
+    {
+     "i": 12,
+     "t": 6031,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 14,
+     "y": 3325
+    },
+    {
+     "i": 13,
+     "t": 6161,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 13,
+     "y": 3617
+    },
+    {
+     "i": 14,
+     "t": 6287,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "typer",
+     "action": "tangent \"\u0016\"",
+     "x": 327,
+     "y": 270
+    },
+    {
+     "i": 15,
+     "t": 6351,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 69,
+     "y": 364
+    },
+    {
+     "i": 16,
+     "t": 6415,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 3809
+    },
+    {
+     "i": 17,
+     "t": 6479,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "typer",
+     "action": "tangent \"n\"",
+     "x": 233,
+     "y": 78
+    },
+    {
+     "i": 18,
+     "t": 6543,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2320
+    },
+    {
+     "i": 19,
+     "t": 6607,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 277,
+     "y": 10
+    },
+    {
+     "i": 20,
+     "t": 6667,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 318,
+     "y": 661
+    },
+    {
+     "i": 21,
+     "t": 6681,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 1,
+     "y": 3929
+    },
+    {
+     "i": 22,
+     "t": 6934,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 125,
+     "y": 463
+    },
+    {
+     "i": 23,
+     "t": 6999,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 194,
+     "y": 481
+    },
+    {
+     "i": 24,
+     "t": 7103,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 191,
+     "y": 651
+    },
+    {
+     "i": 25,
+     "t": 7121,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 119,
+     "y": 4
+    },
+    {
+     "i": 26,
+     "t": 7242,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 356,
+     "y": 157
+    },
+    {
+     "i": 27,
+     "t": 7290,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "navigering"
+    },
+    {
+     "i": 28,
+     "t": 7305,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 196,
+     "y": 115
+    },
+    {
+     "i": 29,
+     "t": 7424,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 292,
+     "y": 155
+    },
+    {
+     "i": 30,
+     "t": 7507,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 219,
+     "y": 202
+    },
+    {
+     "i": 31,
+     "t": 7571,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "typer",
+     "action": "tangent \"¤\"",
+     "x": 336,
+     "y": 334
+    },
+    {
+     "i": 32,
+     "t": 7625,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 337,
+     "y": 156
+    },
+    {
+     "i": 33,
+     "t": 7638,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "typer",
+     "action": "tangent \"\"",
+     "x": 323,
+     "y": 254
+    },
+    {
+     "i": 34,
+     "t": 7761,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 176,
+     "y": 538
+    },
+    {
+     "i": 35,
+     "t": 8016,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 813
+    },
+    {
+     "i": 36,
+     "t": 8160,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 188,
+     "y": 243
+    },
+    {
+     "i": 37,
+     "t": 8221,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 173,
+     "y": 407
+    },
+    {
+     "i": 38,
+     "t": 8274,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 23,
+     "y": 496
+    },
+    {
+     "i": 39,
+     "t": 8346,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 25,
+     "y": 91
+    },
+    {
+     "i": 40,
+     "t": 8613,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 1,
+     "y": 578
+    },
+    {
+     "i": 41,
+     "t": 8706,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 15,
+     "y": 622
+    },
+    {
+     "i": 42,
+     "t": 8813,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 163,
+     "y": 18
+    },
+    {
+     "i": 43,
+     "t": 8817,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 736
+    },
+    {
+     "i": 44,
+     "t": 8938,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 12,
+     "y": 263
+    },
+    {
+     "i": 45,
+     "t": 8958,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 295,
+     "y": 602
+    },
+    {
+     "i": 46,
+     "t": 8962,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 328,
+     "y": 171
+    },
+    {
+     "i": 47,
+     "t": 8997,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 1752
+    },
+    {
+     "i": 48,
+     "t": 9131,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 262,
+     "y": 370
+    },
+    {
+     "i": 49,
+     "t": 9181,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 177,
+     "y": 346
+    },
+    {
+     "i": 50,
+     "t": 9244,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 177,
+     "y": 253
+    },
+    {
+     "i": 51,
+     "t": 9262,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 320,
+     "y": 32
+    },
+    {
+     "i": 52,
+     "t": 9312,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 4604
+    },
+    {
+     "i": 53,
+     "t": 9371,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 325,
+     "y": 455
+    },
+    {
+     "i": 54,
+     "t": 9427,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 159,
+     "y": 198
+    },
+    {
+     "i": 55,
+     "t": 9438,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 251,
+     "y": 141
+    },
+    {
+     "i": 56,
+     "t": 9504,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "typer",
+     "action": "tangent \"Ö\"",
+     "x": 79,
+     "y": 136
+    },
+    {
+     "i": 57,
+     "t": 9614,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 375,
+     "y": 337
+    },
+    {
+     "i": 58,
+     "t": 9633,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 97,
+     "y": 319
+    },
+    {
+     "i": 59,
+     "t": 9634,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 358,
+     "y": 34
+    },
+    {
+     "i": 60,
+     "t": 9821,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 581
+    },
+    {
+     "i": 61,
+     "t": 9890,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 24,
+     "y": 380
+    },
+    {
+     "i": 62,
+     "t": 10011,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2833
+    },
+    {
+     "i": 63,
+     "t": 10083,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "typer",
+     "action": "tangent \"ª\"",
+     "x": 337,
+     "y": 106
+    },
+    {
+     "i": 64,
+     "t": 10146,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 387,
+     "y": 301
+    },
+    {
+     "i": 65,
+     "t": 10306,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "typer",
+     "action": "tangent \"×\"",
+     "x": 94,
+     "y": 387
+    },
+    {
+     "i": 66,
+     "t": 10358,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 317,
+     "y": 357
+    },
+    {
+     "i": 67,
+     "t": 10425,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "typer",
+     "action": "tangent \"f\"",
+     "x": 98,
+     "y": 209
+    },
+    {
+     "i": 68,
+     "t": 10491,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 246,
+     "y": 527
+    },
+    {
+     "i": 69,
+     "t": 10548,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "typer",
+     "action": "tangent \"b\"",
+     "x": 196,
+     "y": 553
+    },
+    {
+     "i": 70,
+     "t": 10680,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2721
+    },
+    {
+     "i": 71,
+     "t": 10731,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 3954
+    },
+    {
+     "i": 72,
+     "t": 10925,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 3918
+    },
+    {
+     "i": 73,
+     "t": 10984,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 153,
+     "y": 36
+    },
+    {
+     "i": 74,
+     "t": 11049,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "typer",
+     "action": "tangent \"\"",
+     "x": 216,
+     "y": 563
+    },
+    {
+     "i": 75,
+     "t": 11117,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 126,
+     "y": 564
+    },
+    {
+     "i": 76,
+     "t": 11230,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 224,
+     "y": 425
+    },
+    {
+     "i": 77,
+     "t": 11282,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2611
+    },
+    {
+     "i": 78,
+     "t": 11344,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 1088
+    },
+    {
+     "i": 79,
+     "t": 11415,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 75,
+     "y": 78
+    },
+    {
+     "i": 80,
+     "t": 11487,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 170,
+     "y": 256
+    },
+    {
+     "i": 81,
+     "t": 11496,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "navigering"
+    },
+    {
+     "i": 82,
+     "t": 12094,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "navigering"
+    },
+    {
+     "i": 83,
+     "t": 13132,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 211,
+     "y": 454
+    },
+    {
+     "i": 84,
+     "t": 13213,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 35,
+     "y": 20
+    },
+    {
+     "i": 85,
+     "t": 13376,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 231,
+     "y": 204
+    },
+    {
+     "i": 86,
+     "t": 13435,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 207,
+     "y": 79
+    },
+    {
+     "i": 87,
+     "t": 13566,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 288,
+     "y": 340
+    },
+    {
+     "i": 88,
+     "t": 13592,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 115,
+     "y": 20
+    },
+    {
+     "i": 89,
+     "t": 13616,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 374,
+     "y": 88
+    },
+    {
+     "i": 90,
+     "t": 13784,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 27,
+     "y": 335
+    },
+    {
+     "i": 91,
+     "t": 13806,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 77,
+     "y": 159
+    },
+    {
+     "i": 92,
+     "t": 13867,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 227,
+     "y": 465
+    },
+    {
+     "i": 93,
+     "t": 13931,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "typer",
+     "action": "tangent \"g\"",
+     "x": 19,
+     "y": 109
+    },
+    {
+     "i": 94,
+     "t": 13995,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 5073
+    },
+    {
+     "i": 95,
+     "t": 14064,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 3516
+    },
+    {
+     "i": 96,
+     "t": 14143,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 101,
+     "y": 27
+    },
+    {
+     "i": 97,
+     "t": 14193,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 5365
+    },
+    {
+     "i": 98,
+     "t": 14256,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "typer",
+     "action": "tangent \"\"",
+     "x": 362,
+     "y": 157
+    },
+    {
+     "i": 99,
+     "t": 14385,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 6,
+     "y": 4522
+    },
+    {
+     "i": 100,
+     "t": 14391,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 238,
+     "y": 190
+    },
+    {
+     "i": 101,
+     "t": 14526,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 342,
+     "y": 16
+    },
+    {
+     "i": 102,
+     "t": 14602,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 218,
+     "y": 194
+    },
+    {
+     "i": 103,
+     "t": 14603,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 380,
+     "y": 153
+    },
+    {
+     "i": 104,
+     "t": 14631,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 372,
+     "y": 572
+    },
+    {
+     "i": 105,
+     "t": 14871,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 32,
+     "y": 111
+    },
+    {
+     "i": 106,
+     "t": 15051,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 141,
+     "y": 584
+    },
+    {
+     "i": 107,
+     "t": 15182,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "typer",
+     "action": "tangent \"Þ\"",
+     "x": 216,
+     "y": 81
+    },
+    {
+     "i": 108,
+     "t": 15363,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 211,
+     "y": 143
+    },
+    {
+     "i": 109,
+     "t": 15372,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 165,
+     "y": 175
+    },
+    {
+     "i": 110,
+     "t": 15416,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 3526
+    },
+    {
+     "i": 111,
+     "t": 15479,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 169,
+     "y": 469
+    },
+    {
+     "i": 112,
+     "t": 15679,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 27,
+     "y": 74
+    },
+    {
+     "i": 113,
+     "t": 15743,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "typer",
+     "action": "tangent \"\b\"",
+     "x": 26,
+     "y": 210
+    },
+    {
+     "i": 114,
+     "t": 15867,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 3310
+    },
+    {
+     "i": 115,
+     "t": 15878,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 195,
+     "y": 4
+    },
+    {
+     "i": 116,
+     "t": 15933,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 1543
+    },
+    {
+     "i": 117,
+     "t": 16059,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2618
+    },
+    {
+     "i": 118,
+     "t": 16124,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "typer",
+     "action": "tangent \"¡\"",
+     "x": 317,
+     "y": 87
+    },
+    {
+     "i": 119,
+     "t": 16135,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 327,
+     "y": 634
+    },
+    {
+     "i": 120,
+     "t": 16168,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 198,
+     "y": 552
+    },
+    {
+     "i": 121,
+     "t": 16318,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 5021
+    },
+    {
+     "i": 122,
+     "t": 16379,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "typer",
+     "action": "tangent \"â\"",
+     "x": 377,
+     "y": 551
+    },
+    {
+     "i": 123,
+     "t": 16601,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 369,
+     "y": 567
+    },
+    {
+     "i": 124,
+     "t": 16734,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 381,
+     "y": 340
+    },
+    {
+     "i": 125,
+     "t": 16909,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 54,
+     "y": 557
+    },
+    {
+     "i": 126,
+     "t": 16914,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 105,
+     "y": 144
+    },
+    {
+     "i": 127,
+     "t": 17035,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 266,
+     "y": 532
+    },
+    {
+     "i": 128,
+     "t": 17093,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 61,
+     "y": 641
+    },
+    {
+     "i": 129,
+     "t": 17157,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 19,
+     "y": 2888
+    },
+    {
+     "i": 130,
+     "t": 17220,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 338,
+     "y": 371
+    },
+    {
+     "i": 131,
+     "t": 17371,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 134,
+     "y": 262
+    },
+    {
+     "i": 132,
+     "t": 17371,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 258,
+     "y": 240
+    },
+    {
+     "i": 133,
+     "t": 17431,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 3,
+     "y": 645
+    },
+    {
+     "i": 134,
+     "t": 17484,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 172,
+     "y": 72
+    },
+    {
+     "i": 135,
+     "t": 17518,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 244,
+     "y": 153
+    },
+    {
+     "i": 136,
+     "t": 17635,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 50,
+     "y": 229
+    },
+    {
+     "i": 137,
+     "t": 17674,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2182
+    },
+    {
+     "i": 138,
+     "t": 17742,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 364,
+     "y": 219
+    },
+    {
+     "i": 139,
+     "t": 17854,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 28,
+     "y": 152
+    },
+    {
+     "i": 140,
+     "t": 17867,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "typer",
+     "action": "tangent \"\"",
+     "x": 116,
+     "y": 444
+    },
+    {
+     "i": 141,
+     "t": 17927,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "typer",
+     "action": "tangent \"ú\"",
+     "x": 335,
+     "y": 502
+    },
+    {
+     "i": 142,
+     "t": 17988,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 380,
+     "y": 314
+    },
+    {
+     "i": 143,
+     "t": 18224,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "typer",
+     "action": "tangent \"\u0006\"",
+     "x": 374,
+     "y": 38
+    },
+    {
+     "i": 144,
+     "t": 18345,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 14,
+     "y": 5349
+    },
+    {
+     "i": 145,
+     "t": 18361,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 327,
+     "y": 569
+    },
+    {
+     "i": 146,
+     "t": 18526,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "typer",
+     "action": "tangent \"\t\"",
+     "x": 266,
+     "y": 74
+    },
+    {
+     "i": 147,
+     "t": 18599,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 386,
+     "y": 52
+    },
+    {
+     "i": 148,
+     "t": 18650,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 240,
+     "y": 72
+    },
+    {
+     "i": 149,
+     "t": 18848,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 3,
+     "y": 4932
+    },
+    {
+     "i": 150,
+     "t": 18907,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 352,
+     "y": 63
+    },
+    {
+     "i": 151,
+     "t": 19101,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 165,
+     "y": 152
+    },
+    {
+     "i": 152,
+     "t": 19168,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 376,
+     "y": 150
+    },
+    {
+     "i": 153,
+     "t": 19227,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "typer",
+     "action": "tangent \"¿\"",
+     "x": 276,
+     "y": 280
+    },
+    {
+     "i": 154,
+     "t": 19374,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2018
+    },
+    {
+     "i": 155,
+     "t": 19448,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 1459
+    },
+    {
+     "i": 156,
+     "t": 19505,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 4542
+    },
+    {
+     "i": 157,
+     "t": 19557,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 2,
+     "y": 29
+    },
+    {
+     "i": 158,
+     "t": 19654,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 17,
+     "y": 54
+    },
+    {
+     "i": 159,
+     "t": 19790,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 326,
+     "y": 574
+    },
+    {
+     "i": 160,
+     "t": 19913,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 155,
+     "y": 336
+    },
+    {
+     "i": 161,
+     "t": 19979,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "typer",
+     "action": "tangent \"P\"",
+     "x": 107,
+     "y": 398
+    },
+    {
+     "i": 162,
+     "t": 20031,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 165,
+     "y": 219
+    },
+    {
+     "i": 163,
+     "t": 20101,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 162,
+     "y": 497
+    },
+    {
+     "i": 164,
+     "t": 20151,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 94,
+     "y": 448
+    },
+    {
+     "i": 165,
+     "t": 20166,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 159,
+     "y": 342
+    },
+    {
+     "i": 166,
+     "t": 20281,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 145,
+     "y": 186
+    },
+    {
+     "i": 167,
+     "t": 20355,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 294,
+     "y": 436
+    },
+    {
+     "i": 168,
+     "t": 20413,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 461
+    },
+    {
+     "i": 169,
+     "t": 20540,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 5,
+     "y": 645
+    },
+    {
+     "i": 170,
+     "t": 20614,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 5562
+    },
+    {
+     "i": 171,
+     "t": 20669,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "typer",
+     "action": "tangent \"³\"",
+     "x": 157,
+     "y": 405
+    },
+    {
+     "i": 172,
+     "t": 20751,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 339,
+     "y": 276
+    },
+    {
+     "i": 173,
+     "t": 20801,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 47,
+     "y": 114
+    },
+    {
+     "i": 174,
+     "t": 20933,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "typer",
+     "action": "tangent \"\u001d\"",
+     "x": 136,
+     "y": 185
+    },
+    {
+     "i": 175,
+     "t": 20991,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "typer",
+     "action": "tangent \":\"",
+     "x": 347,
+     "y": 619
+    },
+    {
+     "i": 176,
+     "t": 21058,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "typer",
+     "action": "tangent \"9\"",
+     "x": 211,
+     "y": 419
+    },
+    {
+     "i": 177,
+     "t": 21246,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 125,
+     "y": 197
+    },
+    {
+     "i": 178,
+     "t": 21248,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 362,
+     "y": 174
+    },
+    {
+     "i": 179,
+     "t": 21369,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 46,
+     "y": 530
+    },
+    {
+     "i": 180,
+     "t": 21470,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 305,
+     "y": 215
+    },
+    {
+     "i": 181,
+     "t": 21593,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 224,
+     "y": 638
+    },
+    {
+     "i": 182,
+     "t": 21611,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 73,
+     "y": 114
+    },
+    {
+     "i": 183,
+     "t": 21654,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "typer",
+     "action": "tangent \"K\"",
+     "x": 328,
+     "y": 493
+    },
+    {
+     "i": 184,
+     "t": 21718,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 89,
+     "y": 498
+    },
+    {
+     "i": 185,
+     "t": 21775,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 3452
+    },
+    {
+     "i": 186,
+     "t": 21775,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 10,
+     "y": 11
+    },
+    {
+     "i": 187,
+     "t": 21810,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 330,
+     "y": 146
+    },
+    {
+     "i": 188,
+     "t": 21840,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 4864
+    },
+    {
+     "i": 189,
+     "t": 21966,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "typer",
+     "action": "tangent \"/\"",
+     "x": 355,
+     "y": 498
+    },
+    {
+     "i": 190,
+     "t": 22090,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 5,
+     "y": 1888
+    },
+    {
+     "i": 191,
+     "t": 22119,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 108,
+     "y": 504
+    },
+    {
+     "i": 192,
+     "t": 22120,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 277,
+     "y": 128
+    },
+    {
+     "i": 193,
+     "t": 22153,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 18,
+     "y": 494
+    },
+    {
+     "i": 194,
+     "t": 22219,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 140,
+     "y": 195
+    },
+    {
+     "i": 195,
+     "t": 22236,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 4,
+     "y": 194
+    },
+    {
+     "i": 196,
+     "t": 22282,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 68,
+     "y": 291
+    },
+    {
+     "i": 197,
+     "t": 22286,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 167,
+     "y": 7
+    },
+    {
+     "i": 198,
+     "t": 22407,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 109,
+     "y": 291
+    },
+    {
+     "i": 199,
+     "t": 22544,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 5,
+     "y": 1976
+    },
+    {
+     "i": 200,
+     "t": 22579,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 62,
+     "y": 313
+    },
+    {
+     "i": 201,
+     "t": 22599,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 32,
+     "y": 441
+    },
+    {
+     "i": 202,
+     "t": 22670,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 332,
+     "y": 497
+    },
+    {
+     "i": 203,
+     "t": 22868,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 338,
+     "y": 16
+    },
+    {
+     "i": 204,
+     "t": 22966,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 255,
+     "y": 131
+    },
+    {
+     "i": 205,
+     "t": 22996,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 299,
+     "y": 302
+    },
+    {
+     "i": 206,
+     "t": 23027,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 1568
+    },
+    {
+     "i": 207,
+     "t": 23087,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "typer",
+     "action": "tangent \"¹\"",
+     "x": 227,
+     "y": 177
+    },
+    {
+     "i": 208,
+     "t": 23215,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 205,
+     "y": 409
+    },
+    {
+     "i": 209,
+     "t": 23283,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2469
+    },
+    {
+     "i": 210,
+     "t": 23391,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2011
+    },
+    {
+     "i": 211,
+     "t": 23409,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 22,
+     "y": 54
+    },
+    {
+     "i": 212,
+     "t": 23442,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 11,
+     "y": 15
+    },
+    {
+     "i": 213,
+     "t": 23497,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 309,
+     "y": 316
+    },
+    {
+     "i": 214,
+     "t": 23715,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 196,
+     "y": 577
+    },
+    {
+     "i": 215,
+     "t": 23767,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "typer",
+     "action": "tangent \"Æ\"",
+     "x": 335,
+     "y": 608
+    },
+    {
+     "i": 216,
+     "t": 23832,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "typer",
+     "action": "tangent \"`\"",
+     "x": 136,
+     "y": 47
+    },
+    {
+     "i": 217,
+     "t": 23897,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 1001
+    },
+    {
+     "i": 218,
+     "t": 23960,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 1427
+    },
+    {
+     "i": 219,
+     "t": 23975,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 21,
+     "y": 594
+    },
+    {
+     "i": 220,
+     "t": 24107,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 156,
+     "y": 614
+    },
+    {
+     "i": 221,
+     "t": 24149,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 18,
+     "y": 318
+    },
+    {
+     "i": 222,
+     "t": 24162,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "typer",
+     "action": "tangent \"ý\"",
+     "x": 181,
+     "y": 62
+    },
+    {
+     "i": 223,
+     "t": 24176,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 79,
+     "y": 436
+    },
+    {
+     "i": 224,
+     "t": 24282,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 299,
+     "y": 597
+    },
+    {
+     "i": 225,
+     "t": 24331,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 370,
+     "y": 461
+    },
+    {
+     "i": 226,
+     "t": 24344,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 682
+    },
+    {
+     "i": 227,
+     "t": 24412,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "typer",
+     "action": "tangent \"®\"",
+     "x": 308,
+     "y": 407
+    },
+    {
+     "i": 228,
+     "t": 24480,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "typer",
+     "action": "tangent \"n\"",
+     "x": 172,
+     "y": 275
+    },
+    {
+     "i": 229,
+     "t": 24550,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 221,
+     "y": 612
+    },
+    {
+     "i": 230,
+     "t": 24758,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 78,
+     "y": 89
+    },
+    {
+     "i": 231,
+     "t": 24758,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 70,
+     "y": 364
+    },
+    {
+     "i": 232,
+     "t": 24815,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2305
+    },
+    {
+     "i": 233,
+     "t": 24883,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 91,
+     "y": 97
+    },
+    {
+     "i": 234,
+     "t": 24937,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 4377
+    },
+    {
+     "i": 235,
+     "t": 24984,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 52,
+     "y": 602
+    },
+    {
+     "i": 236,
+     "t": 24992,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 60,
+     "y": 308
+    },
+    {
+     "i": 237,
+     "t": 25056,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2175
+    },
+    {
+     "i": 238,
+     "t": 25189,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 382,
+     "y": 117
+    },
+    {
+     "i": 239,
+     "t": 25246,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 41,
+     "y": 345
+    },
+    {
+     "i": 240,
+     "t": 25249,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 94,
+     "y": 153
+    },
+    {
+     "i": 241,
+     "t": 25258,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 203,
+     "y": 531
+    },
+    {
+     "i": 242,
+     "t": 25320,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 1409
+    },
+    {
+     "i": 243,
+     "t": 25376,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 122,
+     "y": 261
+    },
+    {
+     "i": 244,
+     "t": 25760,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 4666
+    },
+    {
+     "i": 245,
+     "t": 25833,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 187,
+     "y": 426
+    },
+    {
+     "i": 246,
+     "t": 25895,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 144,
+     "y": 89
+    },
+    {
+     "i": 247,
+     "t": 26037,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 302,
+     "y": 470
+    },
+    {
+     "i": 248,
+     "t": 26079,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 5297
+    },
+    {
+     "i": 249,
+     "t": 26116,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 19,
+     "y": 39
+    },
+    {
+     "i": 250,
+     "t": 26200,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 22,
+     "y": 27
+    },
+    {
+     "i": 251,
+     "t": 26256,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 110,
+     "y": 441
+    },
+    {
+     "i": 252,
+     "t": 26271,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "clicker",
+     "action": "click",
+     "x": 165,
+     "y": 67
+    },
+    {
+     "i": 253,
+     "t": 26324,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 3231
+    },
+    {
+     "i": 254,
+     "t": 26500,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "navigering"
+    },
+    {
+     "i": 255,
+     "t": 27413,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "navigering"
+    },
+    {
+     "i": 256,
+     "t": 28425,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 11895
+    },
+    {
+     "i": 257,
+     "t": 28505,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 340,
+     "y": 94
+    },
+    {
+     "i": 258,
+     "t": 28560,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 4106
+    },
+    {
+     "i": 259,
+     "t": 28618,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 369,
+     "y": 431
+    },
+    {
+     "i": 260,
+     "t": 28680,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 79,
+     "y": 214
+    },
+    {
+     "i": 261,
+     "t": 28863,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "typer",
+     "action": "tangent \"£\"",
+     "x": 245,
+     "y": 166
+    },
+    {
+     "i": 262,
+     "t": 28868,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 181,
+     "y": 660
+    },
+    {
+     "i": 263,
+     "t": 28925,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 9728
+    },
+    {
+     "i": 264,
+     "t": 28985,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 12325
+    },
+    {
+     "i": 265,
+     "t": 29065,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/riksdagsbiblioteket/",
+     "type": "navigering"
+    },
+    {
+     "i": 266,
+     "t": 29116,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/riksdagsbiblioteket/",
+     "type": "clicker",
+     "action": "click",
+     "x": 376,
+     "y": 154
+    },
+    {
+     "i": 267,
+     "t": 29281,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/riksdagsbiblioteket/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 7873
+    },
+    {
+     "i": 268,
+     "t": 29470,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/riksdagsbiblioteket/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 345
+    },
+    {
+     "i": 269,
+     "t": 29597,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/riksdagsbiblioteket/",
+     "type": "typer",
+     "action": "tangent \"\"",
+     "x": 195,
+     "y": 175
+    },
+    {
+     "i": 270,
+     "t": 29663,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/riksdagsbiblioteket/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 9938
+    },
+    {
+     "i": 271,
+     "t": 29729,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/riksdagsbiblioteket/",
+     "type": "clicker",
+     "action": "click",
+     "x": 157,
+     "y": 72
+    },
+    {
+     "i": 272,
+     "t": 29790,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/riksdagsbiblioteket/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 67,
+     "y": 551
+    },
+    {
+     "i": 273,
+     "t": 29915,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/riksdagsbiblioteket/",
+     "type": "clicker",
+     "action": "click",
+     "x": 168,
+     "y": 224
+    },
+    {
+     "i": 274,
+     "t": 30157,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/riksdagsbiblioteket/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 132,
+     "y": 553
+    },
+    {
+     "i": 275,
+     "t": 30195,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/riksdagsbiblioteket/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 303,
+     "y": 105
+    },
+    {
+     "i": 276,
+     "t": 30267,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/riksdagsbiblioteket/#top",
+     "type": "navigering"
+    },
+    {
+     "i": 277,
+     "t": 30268,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/riksdagsbiblioteket/#top",
+     "type": "navigering"
+    },
+    {
+     "i": 278,
+     "t": 30275,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/riksdagsbiblioteket/#top",
+     "type": "clicker",
+     "action": "click",
+     "x": 387,
+     "y": 590
+    },
+    {
+     "i": 279,
+     "t": 30338,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/riksdagsbiblioteket/#top",
+     "type": "typer",
+     "action": "tangent \"z\"",
+     "x": 283,
+     "y": 152
+    },
+    {
+     "i": 280,
+     "t": 30402,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/riksdagsbiblioteket/#top",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 4893
+    },
+    {
+     "i": 281,
+     "t": 30468,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/riksdagsbiblioteket/#top",
+     "type": "clicker",
+     "action": "click",
+     "x": 284,
+     "y": 325
+    },
+    {
+     "i": 282,
+     "t": 30590,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/riksdagsbiblioteket/#top",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 6438
+    },
+    {
+     "i": 283,
+     "t": 30650,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/riksdagsbiblioteket/#top",
+     "type": "clicker",
+     "action": "click",
+     "x": 27,
+     "y": 613
+    },
+    {
+     "i": 284,
+     "t": 30699,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/riksdagsbiblioteket/#top",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 163,
+     "y": 541
+    },
+    {
+     "i": 285,
+     "t": 30717,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/riksdagsbiblioteket/#top",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 3033
+    },
+    {
+     "i": 286,
+     "t": 30773,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/riksdagsbiblioteket/#top",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 366,
+     "y": 433
+    },
+    {
+     "i": 287,
+     "t": 30896,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/riksdagsbiblioteket/#top",
+     "type": "typer",
+     "action": "tangent \"h\"",
+     "x": 312,
+     "y": 157
+    },
+    {
+     "i": 288,
+     "t": 30914,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/kakor/",
+     "type": "navigering"
+    },
+    {
+     "i": 289,
+     "t": 30970,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/kakor/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 8308
+    },
+    {
+     "i": 290,
+     "t": 31042,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/kakor/",
+     "type": "clicker",
+     "action": "click",
+     "x": 208,
+     "y": 524
+    },
+    {
+     "i": 291,
+     "t": 31096,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/kakor/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 68,
+     "y": 176
+    },
+    {
+     "i": 292,
+     "t": 31233,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/kakor/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 22184
+    },
+    {
+     "i": 293,
+     "t": 31289,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/kakor/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 145,
+     "y": 349
+    },
+    {
+     "i": 294,
+     "t": 31356,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/kakor/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 10,
+     "y": 283
+    },
+    {
+     "i": 295,
+     "t": 31357,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/kakor/",
+     "type": "typer",
+     "action": "tangent \"\u000b\"",
+     "x": 9,
+     "y": 305
+    },
+    {
+     "i": 296,
+     "t": 31425,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/kakor/",
+     "type": "typer",
+     "action": "tangent \"\"",
+     "x": 161,
+     "y": 3
+    },
+    {
+     "i": 297,
+     "t": 31480,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/kakor/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 35,
+     "y": 464
+    },
+    {
+     "i": 298,
+     "t": 31481,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/kakor/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 16893
+    },
+    {
+     "i": 299,
+     "t": 31544,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/kakor/",
+     "type": "typer",
+     "action": "tangent \"Y\"",
+     "x": 82,
+     "y": 606
+    },
+    {
+     "i": 300,
+     "t": 31737,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/kakor/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2640
+    },
+    {
+     "i": 301,
+     "t": 32277,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/kakor/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 268,
+     "y": 625
+    }
+   ],
+   "findings": [
+    {
+     "type": "react-hydrering",
+     "severity": "medel",
+     "message": "Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "t": 3878,
+     "stack": "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at reportError (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:39904)\n    at f (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:194574)\n    at iT (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:135075)\n    at i_ (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:132980)\n    at iu (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:118966)\n    at io (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:117412)\n    at iX (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:139205)\n    at R (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:3084)",
+     "shot": "shot-1.jpg"
+    },
+    {
+     "type": "react-hydrering",
+     "severity": "medel",
+     "message": "Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+     "step": 82,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "t": 12115,
+     "stack": "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at reportError (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:39904)\n    at f (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:194574)\n    at iT (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:135075)\n    at i_ (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:132980)\n    at iu (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:118966)\n    at io (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:117412)\n    at iX (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:139205)\n    at R (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:3084)",
+     "shot": "shot-4.jpg"
+    },
+    {
+     "type": "react-hydrering",
+     "severity": "medel",
+     "message": "Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+     "step": 255,
+     "url": "https://www.riksdagen.se/sv/",
+     "t": 27505,
+     "stack": "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at reportError (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:39904)\n    at f (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:194574)\n    at iT (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:135075)\n    at i_ (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:132980)\n    at iu (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:118966)\n    at io (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:117412)\n    at iX (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:139205)\n    at R (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:3084)",
+     "shot": "shot-7.jpg"
+    }
+   ],
+   "shots": [
+    {
+     "file": "shot-0.jpg",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "reason": "ny sida"
+    },
+    {
+     "file": "shot-1.jpg",
+     "step": 21,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "reason": "fynd"
+    },
+    {
+     "file": "shot-2.jpg",
+     "step": 39,
+     "url": "https://www.riksdagen.se/sv/om-webbplatsen/rattigheter-for-bild-film-och-webb-tv/",
+     "reason": "ny sida"
+    },
+    {
+     "file": "shot-3.jpg",
+     "step": 82,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "reason": "ny sida"
+    },
+    {
+     "file": "shot-4.jpg",
+     "step": 104,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "reason": "fynd"
+    },
+    {
+     "file": "shot-5.jpg",
+     "step": 104,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/bestall-och-ladda-ner/",
+     "reason": "ny sida"
+    },
+    {
+     "file": "shot-6.jpg",
+     "step": 255,
+     "url": "https://www.riksdagen.se/sv/",
+     "reason": "ny sida"
+    },
+    {
+     "file": "shot-7.jpg",
+     "step": 273,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/riksdagsbiblioteket/",
+     "reason": "fynd"
+    },
+    {
+     "file": "shot-8.jpg",
+     "step": 274,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/riksdagsbiblioteket/",
+     "reason": "ny sida"
+    }
+   ],
+   "video": "video.webm",
+   "trace": "sv-webb-tv__iphone-14__26112908.zip",
+   "replay": "node kaos.mjs --page \"/sv/webb-tv/\" --device \"iPhone 14\" --seed 26112908 --actions 300"
+  }
+ ],
+ "findings": 3,
+ "bySeverity": {
+  "medel": 3
+ }
+}
