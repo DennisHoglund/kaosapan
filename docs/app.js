@@ -57,14 +57,27 @@ function renderList() {
 
 function renderStats() {
   const count = {};
+  const worst = {};
   for (const s of state.run.sessions) for (const f of s.findings) {
     const p = safePath(f.url);
     count[p] = (count[p] || 0) + 1;
+    if (sevRank(f.severity) > sevRank(worst[p])) worst[p] = f.severity;
   }
   const rows = Object.entries(count).sort((a, b) => b[1] - a[1]).slice(0, 8);
   const max = rows[0]?.[1] || 1;
+  const ext = {};
+  for (const s of state.run.sessions) for (const st of s.steps) {
+    if (st.type !== 'blockerad') continue;
+    const u = parseUrl(st.note);
+    if (!u || u.hostname.endsWith('www.riksdagen.se')) continue;
+    (ext[u.hostname] ||= new Set()).add(s.page);
+  }
+  const extRows = Object.entries(ext).sort((a, b) => b[1].size - a[1].size);
+  $('#external').innerHTML = extRows.length
+    ? extRows.map(([h, pages]) => `<li><span class="s-page">${esc(h)}</span><span class="dim">från ${pages.size} sid${pages.size === 1 ? 'a' : 'or'}</span></li>`).join('')
+    : '<li class="dim">apan hittade inga externa länkar</li>';
   $('#stats').innerHTML = rows.length
-    ? rows.map(([p, n]) => `<li><span class="s-page">${esc(p)}</span><span><span class="bar">${'▮'.repeat(Math.ceil((n / max) * 8))}</span> ${n}</span></li>`).join('')
+    ? rows.map(([p, n]) => `<li><span class="s-page">${esc(p)}</span><span class="nowrap"><span class="bar ${worst[p]}">${'▮'.repeat(Math.ceil((n / max) * 8))}</span> ${n}</span></li>`).join('')
     : '<li class="dim">inget att visa</li>';
 }
 
@@ -87,7 +100,17 @@ function openSession(s) {
   $('#scrub').max = s.steps.length;
   $('#scrub').oninput = (e) => { stop(); show(Number(e.target.value)); };
   $('#play').onclick = () => (state.timer ? stop() : play());
-  $('#log').innerHTML = s.steps.map((st) => `<span data-i="${st.i}" class="${stepClass(st)}">${fmtStep(st)}</span>`).join('\n');
+  // fynd flätas in i loggen direkt efter steget där de inträffade – bara de färgas rött/gult
+  const byStep = {};
+  for (const f of s.findings) (byStep[f.step] ||= []).push(f);
+  const findLine = (f) => `<span class="f-${f.severity}">    !! ${f.type}: ${esc(f.message.slice(0, 120))}</span>`;
+  $('#log').innerHTML = [
+    ...(byStep[0] || []).map(findLine),
+    ...s.steps.flatMap((st) => [
+      `<span data-i="${st.i}" class="${stepClass(st)}">${esc(fmtStep(st))}</span>`,
+      ...(byStep[st.i] || []).map(findLine),
+    ]),
+  ].join('\n');
   $('#findings').innerHTML = s.findings.length ? s.findings.map((f, i) => `<li class="${f.severity}" data-i="${i}">
       <span class="${f.severity}">● ${f.type}</span> ${esc(f.message.slice(0, 200))}
       <small>steg ${f.step} · ${esc(safePath(f.url))}${f.stack ? '\n' + esc(f.stack.split('\n').slice(1, 3).join(' ')) : ''}</small></li>`).join('')
@@ -162,12 +185,19 @@ function el(p, t, a) { const e = document.createElementNS(NS, t); for (const k i
 function fmtStep(st) {
   const n = String(st.i).padStart(3, '0');
   if (st.type === 'navigering') return `${n} → ${safePath(st.url)}`;
-  if (st.type === 'blockerad') return `${n} ⨯ blockerade ${st.note}`;
+  if (st.type === 'blockerad') {
+    const u = parseUrl(st.note);
+    const internal = u && /(^|\.)riksdagen\.se$/.test(u.hostname) && !u.hostname.includes('primo');
+    return internal
+      ? `${n} ↗ fil: ${decodeURIComponent(u.pathname.split('/').pop())} (öppnades inte)`
+      : `${n} ↗ extern länk: ${u ? u.hostname : st.note} (stannade kvar)`;
+  }
   if (st.type === 'tillbaka') return `${n} ← tillbaka (lämnade sajten)`;
   const where = Number.isFinite(st.x) && st.type !== 'scroller' ? ` @ ${st.x},${st.y}` : '';
   return `${n} ${st.type} ${st.action || ''}${where}`;
 }
-function stepClass(st) { return st.type === 'navigering' ? 'nav' : st.type === 'blockerad' ? 'bad' : ''; }
+function stepClass(st) { return st.type === 'navigering' ? 'nav' : st.type === 'blockerad' || st.type === 'tillbaka' ? 'ext' : ''; }
+function parseUrl(u) { try { return new URL(u); } catch { return null; } }
 function sevRank(s) { return { hög: 3, medel: 2, låg: 1 }[s] || 0; }
 function worstSev(f) { return f.reduce((w, x) => (sevRank(x.severity) > sevRank(w) ? x.severity : w), 'låg'); }
 function safePath(u) { try { const x = new URL(u); return x.pathname + x.search; } catch { return u; } }
