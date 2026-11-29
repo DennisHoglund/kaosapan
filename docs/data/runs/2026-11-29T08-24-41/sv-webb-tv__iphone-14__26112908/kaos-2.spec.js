@@ -20,5 +20,5 @@ test("kaosapan: cors-misstänkt på /sv/webb-tv/", { tag: '@kaosapan' }, async (
   await page.keyboard.type("Þ");
   await page.waitForTimeout(1500);
 
-  expect(fel.filter((m) => m.includes("/socket.riksdagen.se/socket.io/?EIO=4&transport=polling&t=Q8cQzLR&sid="))).toEqual([]);
+  expect(fel.filter((m) => m.includes("/socket.riksdagen.se/socket.io/"))).toEqual([]);
 });

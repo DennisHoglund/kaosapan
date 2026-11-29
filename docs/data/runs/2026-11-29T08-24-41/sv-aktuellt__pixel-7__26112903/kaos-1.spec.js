@@ -12,7 +12,9 @@ test("kaosapan: http-404 på /sv/aktuellt/?newssourceindex=3", { tag: '@kaosapan
   test.fail(true, 'Känd bugg hittad av Kaosapan');
   const svar = [];
   page.on('response', (r) => {
-    if (r.status() === 404 && new URL(r.url()).pathname === "/_next/data/hso9cU0Re0ejyBlyxpmPV/sv/dokument-och-lagar/dokument.json") svar.push(r.url());
+    // _next/data/<build-id> byts vid varje deploy – jämför utan det
+    const p = new URL(r.url()).pathname.replace(/^\/_next\/data\/[^/]+/, '/_next/data');
+    if (r.status() === 404 && p === "/_next/data/sv/dokument-och-lagar/dokument.json") svar.push(r.url());
   });
 
   await page.goto("/sv/aktuellt/?newssourceindex=3");
