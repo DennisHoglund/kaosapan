@@ -113,6 +113,7 @@ function openSession(s) {
   ].join('\n');
   $('#findings').innerHTML = s.findings.length ? s.findings.map((f, i) => `<li class="${f.severity}" data-i="${i}">
       <span class="${f.severity}">● ${f.type}</span> ${esc(f.message.slice(0, 200))}
+      ${f.note ? `<small>${esc(f.note)}</small>` : ''}
       <small>steg ${f.step} · ${esc(safePath(f.url))}${f.stack ? '\n' + esc(f.stack.split('\n').slice(1, 3).join(' ')) : ''}</small></li>`).join('')
     : '<li class="dim">inga fynd</li>';
   document.querySelectorAll('#findings li[data-i]').forEach((li) => (li.onclick = () => {

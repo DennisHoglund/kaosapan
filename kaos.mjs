@@ -88,9 +88,11 @@ async function runSession({ pagePath, deviceName, seed }) {
   };
   const addFinding = (type, severity, message, extra = {}) => {
     const key = `${type}|${message}|${pathOf(page.url())}`;
-    if (seenFindings.has(key)) return;
+    if (seenFindings.has(key)) return null;
     seenFindings.add(key);
-    findings.push({ type, severity, message: String(message).slice(0, 500), step: steps.length, url: page.url(), t: Date.now() - t0, ...extra });
+    const f = { type, severity, message: String(message).slice(0, 500), step: steps.length, url: page.url(), t: Date.now() - t0, ...extra };
+    findings.push(f);
+    return f;
   };
 
   await page.exposeBinding('__kaosLog', (_src, e) => {
@@ -108,9 +110,23 @@ async function runSession({ pagePath, deviceName, seed }) {
     return route.continue();
   });
 
+  const checks = [];
   page.on('pageerror', (e) => {
-    const hydration = /Minified React error #(418|423|425)|Hydration failed/.test(e.message);
-    addFinding(hydration ? 'react-hydrering' : 'js-error', hydration ? 'medel' : 'hög', e.message, { stack: (e.stack || '').slice(0, 1500) });
+    const stack = (e.stack || '').slice(0, 1500);
+    if (/Minified React error #(418|423|425)|Hydration failed/.test(e.message)) {
+      return addFinding('react-hydrering', 'medel', e.message, { stack });
+    }
+    // WebKit kallar avbrutna XHR "access control checks". Verifiera CORS själv innan vi larmar.
+    const cors = /cannot load (\S+) due to access control checks/.exec(stack + ' ' + e.message);
+    if (cors) {
+      const f = addFinding('cors-misstänkt', 'hög', e.message, { stack });
+      if (f) checks.push(verifyCors(cors[1], new URL(cfg.baseUrl).origin).then((ok) => {
+        if (ok) Object.assign(f, { type: 'avbruten-hämtning', severity: 'låg', note: `CORS ok (${ok}) – hämtningen avbröts, troligen vid navigering` });
+        else f.note = 'Servern svarade utan Access-Control-Allow-Origin – riktigt CORS-fel';
+      }));
+      return;
+    }
+    addFinding('js-error', 'hög', e.message, { stack });
   });
   page.on('crash', () => addFinding('crash', 'hög', 'Sidan kraschade'));
   page.on('console', (m) => {
@@ -176,6 +192,7 @@ async function runSession({ pagePath, deviceName, seed }) {
     }
   }
 
+  await Promise.all(checks);
   const hasFindings = findings.length > 0;
   const tracePath = path.join(traceRoot, `${id}.zip`);
   if (hasFindings) fs.mkdirSync(traceRoot, { recursive: true });
@@ -265,3 +282,12 @@ function todaySeed() { const d = new Date(); return Number(`${d.getUTCFullYear()
 function slug(s) { return s.replace(/[^a-z0-9]+/gi, '-').replace(/^-|-$/g, '').toLowerCase() || 'start'; }
 function pathOf(u) { try { const x = new URL(u); return x.pathname + x.search; } catch { return u; } }
 function countBy(arr, k) { return arr.reduce((o, x) => ((o[x[k]] = (o[x[k]] || 0) + 1), o), {}); }
+
+async function verifyCors(url, origin) {
+  try {
+    const r = await fetch(url, { headers: { Origin: origin }, signal: AbortSignal.timeout(8000) });
+    return r.headers.get('access-control-allow-origin');
+  } catch {
+    return null;
+  }
+}
