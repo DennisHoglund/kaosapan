@@ -154,12 +154,22 @@
 
   let raf = requestAnimationFrame(frame);
   let closing = false;
+  // Första trycket startar ljudet (iOS kräver en gest) och spelar jingeln innan splashen stängs
+  let started = false;
+  function begin() {
+    if (started) return close();
+    started = true;
+    const ms = window.KaosSound ? window.KaosSound.intro() : 0;
+    if (!ms) return close();
+    shake = S * 2; spawnBugs(W / 2, H * 0.4, 8);
+    setTimeout(close, ms);
+  }
   function close() {
     if (closing) return;
     closing = true;
     wrap.classList.add('out');
     setTimeout(() => { cancelAnimationFrame(raf); wrap.remove(); removeEventListener('resize', resize); }, 380);
   }
-  wrap.addEventListener('pointerdown', close);
-  addEventListener('keydown', close, { once: true });
+  wrap.addEventListener('pointerdown', begin);
+  addEventListener('keydown', begin, { once: true });
 })();

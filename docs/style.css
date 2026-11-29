@@ -56,3 +56,4 @@ video { width: min(100%, 320px); display: block; margin: 10px auto; border: 1px 
 #splash { position: fixed; inset: 0; z-index: 100; background: #050805; transition: opacity .35s, transform .35s; cursor: pointer; }
 #splash.out { opacity: 0; transform: scale(1.04); }
 #splash canvas { display: block; image-rendering: pixelated; }
+#mute { font-size: 16px; padding: 0 4px; }

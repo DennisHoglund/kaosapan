@@ -5,6 +5,11 @@ const state = { runs: [], run: null, filter: 'fynd', session: null, step: 0, tim
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 setInterval(() => ($('#clock').textContent = new Date().toLocaleTimeString('sv-SE')), 1000);
 
+const muteBtn = $('#mute');
+const paintMute = () => (muteBtn.textContent = window.KaosSound?.muted() ? '🔇' : '🔊');
+muteBtn.onclick = () => { KaosSound.setMuted(!KaosSound.muted()); paintMute(); };
+paintMute();
+
 init();
 
 async function init() {

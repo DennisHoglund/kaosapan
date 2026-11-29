@@ -14,7 +14,7 @@
 </head>
 <body>
 <header>
-  <div class="row"><span class="prompt">&gt; kaosapan</span><span id="clock" class="dim"></span></div>
+  <div class="row"><span class="prompt">&gt; kaosapan</span><span><button id="mute" class="link" aria-label="Ljud av/på">🔊</button> <span id="clock" class="dim"></span></span></div>
   <div id="summary" class="dim">laddar…</div>
   <label class="dim">körning <select id="runSel"></select></label>
 </header>
@@ -55,6 +55,7 @@
     <button id="copy">kopiera kommando</button>
   </section>
 </main>
+<script src="sound.js"></script>
 <script src="splash.js"></script>
 <script src="app.js"></script>
 </body>
