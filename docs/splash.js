@@ -67,7 +67,8 @@
   let shake = 0;
   let lastPound = -1;
   const start = performance.now();
-  const T = reduce ? { win: 0, ape: 0, pound: 0, title: 0, prompt: 0, end: 1600 } : { win: 0, ape: 650, pound: 1150, title: 1850, prompt: 2650, end: 3900 };
+  // Splashen väntar på ett tryck. end är bara en säkerhetsspärr om ingen trycker.
+  const T = reduce ? { win: 0, ape: 0, pound: 0, title: 0, prompt: 0, end: 20000 } : { win: 0, ape: 650, pound: 1150, title: 1900, prompt: 3300, end: 20000 };
 
   function frame(now) {
     const t = now - start;
@@ -95,18 +96,24 @@
     const ap = bounce((t - T.ape) / 500);
     let ay = topY - apeH + S - (1 - ap) * H * 0.9;
     let pose = 0;
-    if (t > T.pound) {
-      const k = Math.floor((t - T.pound) / 140);
-      pose = k % 2;
-      if (k !== lastPound && k < 6) {
-        lastPound = k;
-        if (pose === 0) { shake = S * 1.6; spawnBugs(cx, topY, 4); }
+    if (t > T.pound && !reduce) {
+      // Trummar på bröstet var tredje sekund medan den väntar
+      const cycle = Math.floor((t - T.pound) / 3000);
+      const k = Math.floor(((t - T.pound) % 3000) / 140);
+      if (k < 6) {
+        pose = k % 2;
+        const id = cycle * 10 + k;
+        if (id !== lastPound) {
+          lastPound = id;
+          if (pose === 0) { shake = S * 1.6; spawnBugs(cx, topY, cycle ? 2 : 4); }
+        }
+        if (pose === 1) ay -= S;
       }
-      if (pose === 1) ay -= S;
     }
     if (t > T.ape) sprite(APE[pose], cx - apeW / 2, ay);
 
     // Buggar som sprätter
+    for (let i = bugs.length - 1; i >= 0; i--) if (bugs[i].y > H + 50) bugs.splice(i, 1);
     for (const b of bugs) {
       b.vy += S * 0.18; b.x += b.vx; b.y += b.vy;
       sprite(BUG, b.x, b.y, Math.max(2, S * 0.8));
@@ -116,7 +123,7 @@
     // Titel med glitch
     if (t > T.title) {
       const txt = 'KAOSAPAN';
-      const n = Math.min(txt.length, Math.floor((t - T.title) / 70));
+      const n = Math.min(txt.length, Math.floor((t - T.title) / 110));
       const size = Math.min(S * 6, W / 9);
       ctx.font = `bold ${size}px ui-monospace, Menlo, monospace`;
       ctx.textAlign = 'center';
