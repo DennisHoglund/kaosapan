@@ -4497,7 +4497,19 @@
      "url": "https://www.riksdagen.se/sv/",
      "t": 3428,
      "stack": "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at reportError (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:39904)\n    at f (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:194574)\n    at iT (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:135075)\n    at i_ (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:132980)\n    at iu (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:118966)\n    at io (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:117412)\n    at iX (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:139205)\n    at R (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:3084)",
-     "shot": "shot-1.jpg"
+     "shot": "shot-1.jpg",
+     "minimal": {
+      "status": "krympt",
+      "from": 0,
+      "steps": 0,
+      "startPath": "/sv/",
+      "verified": "2/2",
+      "pause": 0,
+      "runs": 3,
+      "seconds": 12,
+      "file": "kaos-0.spec.js",
+      "actions": []
+     }
     },
     {
      "type": "react-hydrering",
@@ -18491,7 +18503,21 @@
      "url": "https://www.riksdagen.se/sv/aktuellt/?newssourceindex=3",
      "t": 6658,
      "resource": "fetch",
-     "shot": "shot-3.jpg"
+     "shot": "shot-3.jpg",
+     "minimal": {
+      "status": "krympt",
+      "from": 64,
+      "steps": 1,
+      "startPath": "/sv/aktuellt/?newssourceindex=3",
+      "verified": "2/2",
+      "pause": 0,
+      "runs": 15,
+      "seconds": 81,
+      "file": "kaos-1.spec.js",
+      "actions": [
+       "scroll 0,1472"
+      ]
+     }
     },
     {
      "type": "react-hydrering",
@@ -41681,7 +41707,23 @@
      "t": 12306,
      "stack": "XMLHttpRequest cannot load https://socket.riksdagen.se/socket.io/?EIO=4&transport=polling&t=Q8cQzLR&sid=_6dpmVx3bsu2n2vbcjRY due to access control checks.\n    at create (https://www.riksdagen.se/_next/static/chunks/1c365203f4ea09b5.js:1:7050)\n    at Y (https://www.riksdagen.se/_next/static/chunks/1c365203f4ea09b5.js:1:6041)\n    at request (https://www.riksdagen.se/_next/static/chunks/1c365203f4ea09b5.js:1:13465)\n    at doWrite (https://www.riksdagen.se/_next/static/chunks/1c365203f4ea09b5.js:1:13511)\n    at e (https://www.riksdagen.se/_next/static/chunks/1c365203f4ea09b5.js:1:13035)\n    at unknown (https://www.riksdagen.se/_next/static/chunks/1c365203f4ea09b5.js:1:13160)\n    at unknown (https://www.riksdagen.se/_next/static/chunks/1c365203f4ea09b5.js:1:13133)\n    at forEach (:2645:11)\n    at write (https://www.riksdagen.se/_next/static/chunks/1c365203f4ea09b5.js:1:13123)\n    at t (https://www.riksdagen.se/_next/static/chunks/1c365203f4ea09b5.js:1:12906)\n    at doClose (https://www.riksdagen.se/_next/static/chunks/1c365203f4ea09b5.js:1:12952)\n    at close (https://www.riksdagen.se/_next/static/chunks/1c365203f4ea09b5.js:1:4428)\n    at onClose (https://www.riksdagen.se/_next/static/chunks/1c365203f4ea09b5.js:1:22034)\n    at onError (https://www.riksdagen.se/_next/static/chunks/1c365203f4ea09b5.js:1:21806)\n    at unknown (https://www.riksdagen.se/_next/static/chunks/1c365203f4ea09b5.js:1:3382)\n    at onError (https://www.riksdagen.se/_next/static/chunks/1c365203f4ea09b5.js:1:425",
      "shot": "shot-6.jpg",
-     "note": "Kunde inte verifiera CORS (inget svar från servern)"
+     "note": "Kunde inte verifiera CORS (inget svar från servern)",
+     "minimal": {
+      "status": "krympt",
+      "from": 113,
+      "steps": 3,
+      "startPath": "/sv/webb-tv/",
+      "verified": "1/2",
+      "pause": 0,
+      "runs": 12,
+      "seconds": 64,
+      "file": "kaos-2.spec.js",
+      "actions": [
+       "click link \"Start\"",
+       "dblclick 141,584",
+       "type Þ"
+      ]
+     }
     },
     {
      "type": "console-error",
