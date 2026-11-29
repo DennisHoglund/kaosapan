@@ -1,0 +1,6596 @@
+{
+ "runId": "2026-11-29T14-29-07",
+ "date": "2026-11-29T14:30:50.568Z",
+ "baseUrl": "https://www.riksdagen.se",
+ "baseSeed": 26112900,
+ "sessions": [
+  {
+   "id": "sv__iphone-14__26112900",
+   "page": "/sv/",
+   "startUrl": "https://www.riksdagen.se/sv/",
+   "device": "iPhone 14",
+   "browser": "webkit",
+   "viewport": {
+    "width": 390,
+    "height": 664
+   },
+   "seed": 26112900,
+   "durationMs": 8711,
+   "steps": [
+    {
+     "i": 1,
+     "t": 6379,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 3767
+    },
+    {
+     "i": 2,
+     "t": 6626,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 117,
+     "y": 58,
+     "target": {
+      "tag": "a",
+      "role": "link",
+      "name": "Visning av Riksdagshuset",
+      "id": null,
+      "href": "https://www.riksdagen.se/sv/aktuellt/kalendersida/kalenderhandelse/visning/2026/nov/29/visning-av-riksdagshuset_rdhec420261003vi2-u26333/",
+      "interactive": true
+     }
+    },
+    {
+     "i": 3,
+     "t": 6842,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 47,
+     "y": 323,
+     "target": {
+      "tag": "img",
+      "role": null,
+      "name": "Illustration av ledamöter som sitter runt ett bord i ett utskott. Sett uppifrån.",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 4,
+     "t": 6932,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 4126
+    },
+    {
+     "i": 5,
+     "t": 7000,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 371,
+     "y": 150,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Start | Sveriges riksdag Valet och regeringsbildningen 2026 Samlad information o",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 6,
+     "t": 7097,
+     "url": "https://www.riksdagen.se/sv/aktuellt/kalendersida/kalenderhandelse/visning/2026/nov/29/visning-av-riksdagshuset_rdhec420261003vi2-u26333/",
+     "type": "navigering"
+    },
+    {
+     "i": 7,
+     "t": 7115,
+     "url": "https://www.riksdagen.se/sv/aktuellt/kalendersida/kalenderhandelse/visning/2026/nov/29/visning-av-riksdagshuset_rdhec420261003vi2-u26333/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 321,
+     "y": 58,
+     "target": {
+      "tag": "html",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 8,
+     "t": 7124,
+     "url": "https://www.riksdagen.se/sv/aktuellt/kalendersida/kalenderhandelse/visning/2026/nov/29/visning-av-riksdagshuset_rdhec420261003vi2-u26333/",
+     "type": "clicker",
+     "action": "click",
+     "x": 2,
+     "y": 496,
+     "target": {
+      "tag": "html",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 9,
+     "t": 7160,
+     "url": "https://www.riksdagen.se/sv/aktuellt/kalendersida/kalenderhandelse/visning/2026/nov/29/visning-av-riksdagshuset_rdhec420261003vi2-u26333/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 44,
+     "y": 61,
+     "target": {
+      "tag": "html",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 10,
+     "t": 7175,
+     "url": "https://www.riksdagen.se/sv/aktuellt/kalendersida/kalenderhandelse/visning/2026/nov/29/visning-av-riksdagshuset_rdhec420261003vi2-u26333/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 354,
+     "y": 421,
+     "target": {
+      "tag": "html",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 11,
+     "t": 7253,
+     "url": "https://www.riksdagen.se/sv/aktuellt/kalendersida/kalenderhandelse/visning/2026/nov/29/visning-av-riksdagshuset_rdhec420261003vi2-u26333/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 1289
+    },
+    {
+     "i": 12,
+     "t": 7319,
+     "url": "https://www.riksdagen.se/sv/aktuellt/kalendersida/kalenderhandelse/visning/2026/nov/29/visning-av-riksdagshuset_rdhec420261003vi2-u26333/",
+     "type": "clicker",
+     "action": "click",
+     "x": 240,
+     "y": 654,
+     "target": {
+      "tag": "li",
+      "role": null,
+      "name": "Beställ och ladda ner",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 13,
+     "t": 7444,
+     "url": "https://www.riksdagen.se/sv/aktuellt/kalendersida/kalenderhandelse/visning/2026/nov/29/visning-av-riksdagshuset_rdhec420261003vi2-u26333/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 1002
+    },
+    {
+     "i": 14,
+     "t": 7516,
+     "url": "https://www.riksdagen.se/sv/aktuellt/kalendersida/kalenderhandelse/visning/2026/nov/29/visning-av-riksdagshuset_rdhec420261003vi2-u26333/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 88,
+     "y": 132,
+     "target": {
+      "tag": "li",
+      "role": null,
+      "name": "13.45",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 15,
+     "t": 7534,
+     "url": "https://www.riksdagen.se/sv/aktuellt/kalendersida/kalenderhandelse/visning/2026/nov/29/visning-av-riksdagshuset_rdhec420261003vi2-u26333/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 153,
+     "y": 95,
+     "target": {
+      "tag": "li",
+      "role": null,
+      "name": "12",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 16,
+     "t": 7757,
+     "url": "https://www.riksdagen.se/sv/aktuellt/kalendersida/kalenderhandelse/visning/2026/nov/29/visning-av-riksdagshuset_rdhec420261003vi2-u26333/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 182,
+     "y": 15,
+     "target": {
+      "tag": "li",
+      "role": null,
+      "name": "Entrén stänger fem minuter innan visningen startar.",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 17,
+     "t": 7767,
+     "url": "https://www.riksdagen.se/sv/aktuellt/kalendersida/kalenderhandelse/visning/2026/nov/29/visning-av-riksdagshuset_rdhec420261003vi2-u26333/",
+     "type": "clicker",
+     "action": "click",
+     "x": 331,
+     "y": 38,
+     "target": {
+      "tag": "li",
+      "role": null,
+      "name": "Entrén stänger fem minuter innan visningen startar.",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 18,
+     "t": 7841,
+     "url": "https://www.riksdagen.se/sv/aktuellt/kalendersida/kalenderhandelse/visning/2026/nov/29/visning-av-riksdagshuset_rdhec420261003vi2-u26333/",
+     "type": "clicker",
+     "action": "click",
+     "x": 227,
+     "y": 572,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Kontakt Växel 08-786 40 00 Faktafrågor om riksdagen och EU Riksdagsinformation 0",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 19,
+     "t": 7842,
+     "url": "https://www.riksdagen.se/sv/aktuellt/kalendersida/kalenderhandelse/visning/2026/nov/29/visning-av-riksdagshuset_rdhec420261003vi2-u26333/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 249,
+     "y": 2,
+     "target": {
+      "tag": "li",
+      "role": null,
+      "name": "Entrén stänger fem minuter innan visningen startar.",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 20,
+     "t": 7842,
+     "url": "https://www.riksdagen.se/sv/aktuellt/kalendersida/kalenderhandelse/visning/2026/nov/29/visning-av-riksdagshuset_rdhec420261003vi2-u26333/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 251,
+     "y": 432,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "All offentlig makt i Sverige utgår från folket och riksdagen är folkets främsta ",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 21,
+     "t": 7954,
+     "url": "https://www.riksdagen.se/sv/aktuellt/kalendersida/kalenderhandelse/visning/2026/nov/29/visning-av-riksdagshuset_rdhec420261003vi2-u26333/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 777
+    },
+    {
+     "i": 22,
+     "t": 8013,
+     "url": "https://www.riksdagen.se/sv/aktuellt/kalendersida/kalenderhandelse/visning/2026/nov/29/visning-av-riksdagshuset_rdhec420261003vi2-u26333/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 85
+    }
+   ],
+   "findings": [
+    {
+     "type": "react-hydrering",
+     "severity": "medel",
+     "message": "Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/",
+     "t": 4632,
+     "stack": "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at reportError (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:39904)\n    at f (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:194574)\n    at iT (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:135075)\n    at i_ (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:132980)\n    at iu (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:118966)\n    at io (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:117412)\n    at iX (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:139205)\n    at R (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:3084)",
+     "shot": "shot-1.jpg"
+    }
+   ],
+   "shots": [
+    {
+     "file": "shot-0.jpg",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/",
+     "reason": "ny sida"
+    },
+    {
+     "file": "shot-1.jpg",
+     "step": 15,
+     "url": "https://www.riksdagen.se/sv/aktuellt/kalendersida/kalenderhandelse/visning/2026/nov/29/visning-av-riksdagshuset_rdhec420261003vi2-u26333/",
+     "reason": "fynd"
+    },
+    {
+     "file": "shot-2.jpg",
+     "step": 15,
+     "url": "https://www.riksdagen.se/sv/aktuellt/kalendersida/kalenderhandelse/visning/2026/nov/29/visning-av-riksdagshuset_rdhec420261003vi2-u26333/",
+     "reason": "ny sida"
+    }
+   ],
+   "video": "video.mp4",
+   "trace": "sv__iphone-14__26112900.zip",
+   "replay": "node kaos.mjs --page \"/sv/\" --device \"iPhone 14\" --seed 26112900 --actions 20",
+   "kind": "fast"
+  },
+  {
+   "id": "sv__pixel-7__26112901",
+   "page": "/sv/",
+   "startUrl": "https://www.riksdagen.se/sv/",
+   "device": "Pixel 7",
+   "browser": "chromium",
+   "viewport": {
+    "width": 412,
+    "height": 839
+   },
+   "seed": 26112901,
+   "durationMs": 4442,
+   "steps": [
+    {
+     "i": 1,
+     "t": 2006,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 173,
+     "y": 376,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 2,
+     "t": 2067,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 226,
+     "y": 713,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 3,
+     "t": 2127,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 36,
+     "y": 831,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 4,
+     "t": 2309,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 1449
+    },
+    {
+     "i": 5,
+     "t": 2370,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 364,
+     "y": 215,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 6,
+     "t": 2458,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "typer",
+     "action": "tangent \"\"",
+     "key": "",
+     "x": 275,
+     "y": 761,
+     "target": {
+      "tag": "h2",
+      "role": null,
+      "name": "Riksdagens arbete med statens budget",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 7,
+     "t": 2477,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 90,
+     "y": 5,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Valet och regeringsbildningen 2026 Samlad information om händelserna kring valet",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 8,
+     "t": 2517,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 153,
+     "y": 171,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Den 12 november överlämnade övergångsregeringen sin budgetproposition. Detta mar",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 9,
+     "t": 2546,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 41,
+     "y": 188,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Lagar Hitta svenska grundlagar, lagar och föreskrifter. Gällande lagar och föror",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 10,
+     "t": 2649,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 184,
+     "y": 595,
+     "target": {
+      "tag": "h2",
+      "role": null,
+      "name": "Sök bland dokument",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 11,
+     "t": 2711,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 303,
+     "y": 56,
+     "target": {
+      "tag": "a",
+      "role": "link",
+      "name": "Sveriges grundlagar och riksdagsordningen",
+      "id": null,
+      "href": "https://www.riksdagen.se/sv/sa-fungerar-riksdagen/demokrati/sveriges-grundlagar-och-riksdagsordningen/",
+      "interactive": true
+     }
+    },
+    {
+     "i": 12,
+     "t": 2771,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 374,
+     "y": 756,
+     "target": {
+      "tag": "h3",
+      "role": null,
+      "name": "2 937 riksdagsmotioner inlämnade",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 13,
+     "t": 2832,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 8260
+    },
+    {
+     "i": 14,
+     "t": 2896,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 89,
+     "y": 490,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Hitta riksdagens dokument via sökfunktionen.",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 15,
+     "t": 3017,
+     "url": "https://www.riksdagen.se/sv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 353,
+     "y": 430,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "2 937 riksdagsmotioner inlämnade Fredag 27 november PRESSRiksdagens ledamöter ha",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 16,
+     "t": 3061,
+     "url": "https://www.riksdagen.se/sv/sa-fungerar-riksdagen/demokrati/sveriges-grundlagar-och-riksdagsordningen/",
+     "type": "navigering"
+    },
+    {
+     "i": 17,
+     "t": 3079,
+     "url": "https://www.riksdagen.se/sv/sa-fungerar-riksdagen/demokrati/sveriges-grundlagar-och-riksdagsordningen/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2733
+    },
+    {
+     "i": 18,
+     "t": 3138,
+     "url": "https://www.riksdagen.se/sv/sa-fungerar-riksdagen/demokrati/sveriges-grundlagar-och-riksdagsordningen/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 5964
+    },
+    {
+     "i": 19,
+     "t": 3198,
+     "url": "https://www.riksdagen.se/sv/sa-fungerar-riksdagen/demokrati/sveriges-grundlagar-och-riksdagsordningen/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 4766
+    },
+    {
+     "i": 20,
+     "t": 3447,
+     "url": "https://www.riksdagen.se/sv/sa-fungerar-riksdagen/demokrati/sveriges-grundlagar-och-riksdagsordningen/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 172,
+     "y": 469,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Regeringsformen börjar med grunderna för statsskicket och slår fast att all offe",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 21,
+     "t": 3652,
+     "url": "https://www.riksdagen.se/sv/sa-fungerar-riksdagen/demokrati/sveriges-grundlagar-och-riksdagsordningen/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 406,
+     "y": 445,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Sveriges grundlagar och riksdagsordningen Sveriges grundlagar och riksdagsordnin",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    }
+   ],
+   "findings": [
+    {
+     "type": "react-hydrering",
+     "severity": "medel",
+     "message": "Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/",
+     "t": 1997,
+     "stack": "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at rR (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:39899)\n    at rO (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:41267)\n    at https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:124237\n    at ik (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:129114)\n    at ib (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:120904)\n    at https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:120688\n    at iv (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:120696)\n    at io (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:116071)\n    at iX (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:139203)\n    at MessagePort.R (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:3083)",
+     "shot": "shot-1.jpg"
+    }
+   ],
+   "shots": [
+    {
+     "file": "shot-0.jpg",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/",
+     "reason": "ny sida"
+    },
+    {
+     "file": "shot-1.jpg",
+     "step": 19,
+     "url": "https://www.riksdagen.se/sv/sa-fungerar-riksdagen/demokrati/sveriges-grundlagar-och-riksdagsordningen/",
+     "reason": "fynd"
+    },
+    {
+     "file": "shot-2.jpg",
+     "step": 20,
+     "url": "https://www.riksdagen.se/sv/sa-fungerar-riksdagen/demokrati/sveriges-grundlagar-och-riksdagsordningen/",
+     "reason": "ny sida"
+    }
+   ],
+   "video": "video.mp4",
+   "trace": "sv__pixel-7__26112901.zip",
+   "replay": "node kaos.mjs --page \"/sv/\" --device \"Pixel 7\" --seed 26112901 --actions 20",
+   "kind": "fast"
+  },
+  {
+   "id": "sv-aktuellt__iphone-14__26112902",
+   "page": "/sv/aktuellt/",
+   "startUrl": "https://www.riksdagen.se/sv/aktuellt/",
+   "device": "iPhone 14",
+   "browser": "webkit",
+   "viewport": {
+    "width": 390,
+    "height": 664
+   },
+   "seed": 26112902,
+   "durationMs": 6470,
+   "steps": [
+    {
+     "i": 1,
+     "t": 3024,
+     "url": "https://www.riksdagen.se/sv/aktuellt/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 340,
+     "y": 293,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 2,
+     "t": 3194,
+     "url": "https://www.riksdagen.se/sv/aktuellt/",
+     "type": "clicker",
+     "action": "click",
+     "x": 108,
+     "y": 375,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 3,
+     "t": 3241,
+     "url": "https://www.riksdagen.se/sv/aktuellt/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 311,
+     "y": 200,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 4,
+     "t": 3469,
+     "url": "https://www.riksdagen.se/sv/aktuellt/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 3862
+    },
+    {
+     "i": 5,
+     "t": 3683,
+     "url": "https://www.riksdagen.se/sv/aktuellt/",
+     "type": "clicker",
+     "action": "click",
+     "x": 119,
+     "y": 506,
+     "target": {
+      "tag": "time",
+      "role": null,
+      "name": "Måndag 23 november",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 6,
+     "t": 3743,
+     "url": "https://www.riksdagen.se/sv/aktuellt/",
+     "type": "typer",
+     "action": "tangent \"Ù\"",
+     "key": "Ù",
+     "x": 318,
+     "y": 581,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "EUEU-nämnden håller ett öppet sammanträde onsdagen den 25 november. Under samman",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 7,
+     "t": 3905,
+     "url": "https://www.riksdagen.se/sv/aktuellt/",
+     "type": "clicker",
+     "action": "click",
+     "x": 81,
+     "y": 358,
+     "target": {
+      "tag": "a",
+      "role": "link",
+      "name": "Kommenterad dagordning - rådet för transport, telekommunikation och energi (tran",
+      "id": null,
+      "href": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/bilaga-till-dokument-fran-eu-namnden/tte-transport-kommenterad-dagordning_he0n50e4ba/",
+      "interactive": true
+     }
+    },
+    {
+     "i": 8,
+     "t": 3962,
+     "url": "https://www.riksdagen.se/sv/aktuellt/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 8278
+    },
+    {
+     "i": 9,
+     "t": 4067,
+     "url": "https://www.riksdagen.se/sv/aktuellt/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 161,
+     "y": 116,
+     "target": {
+      "tag": "img",
+      "role": null,
+      "name": "Talman Andreas Norlen står i presscentret. Han håller upp en hand och pekar. I f",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 10,
+     "t": 4408,
+     "url": "https://www.riksdagen.se/sv/aktuellt/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 107,
+     "y": 546,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Valet och regeringsbildningen 2026 Den 13 september var det val till riksdagen. ",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 11,
+     "t": 4442,
+     "url": "https://www.riksdagen.se/sv/aktuellt/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 1227
+    },
+    {
+     "i": 12,
+     "t": 4522,
+     "url": "https://www.riksdagen.se/sv/aktuellt/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 57,
+     "y": 506,
+     "target": {
+      "tag": "img",
+      "role": null,
+      "name": "Illustration där en del av kammaren syns intill siffran 26. Framför siffran finn",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 13,
+     "t": 4572,
+     "url": "https://www.riksdagen.se/sv/aktuellt/",
+     "type": "typer",
+     "action": "tangent \"\u000f\"",
+     "key": "\u000f",
+     "x": 189,
+     "y": 594,
+     "target": {
+      "tag": "h2",
+      "role": null,
+      "name": "Valet och regeringsbildningen 2026",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 14,
+     "t": 4815,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/bilaga-till-dokument-fran-eu-namnden/tte-transport-kommenterad-dagordning_he0n50e4ba/",
+     "type": "navigering"
+    },
+    {
+     "i": 15,
+     "t": 4974,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/bilaga-till-dokument-fran-eu-namnden/tte-transport-kommenterad-dagordning_he0n50e4ba/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 382
+    },
+    {
+     "i": 16,
+     "t": 5067,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/bilaga-till-dokument-fran-eu-namnden/tte-transport-kommenterad-dagordning_he0n50e4ba/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2508
+    },
+    {
+     "i": 17,
+     "t": 5122,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/bilaga-till-dokument-fran-eu-namnden/tte-transport-kommenterad-dagordning_he0n50e4ba/",
+     "type": "clicker",
+     "action": "click",
+     "x": 160,
+     "y": 654,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Kommenterad dagordning Ministerrådsmöte i TTE-rådet med EU:s transportministrar ",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 18,
+     "t": 5192,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/bilaga-till-dokument-fran-eu-namnden/tte-transport-kommenterad-dagordning_he0n50e4ba/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 205,
+     "y": 495,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Förordningen ställer vidare krav på att multimodala tjänsteleverantörer varje år",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 19,
+     "t": 5513,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/bilaga-till-dokument-fran-eu-namnden/tte-transport-kommenterad-dagordning_he0n50e4ba/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 42,
+     "y": 236,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Regeringen delar kommissionens bedömning att det finns behov att göra det enklar",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 20,
+     "t": 5635,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/bilaga-till-dokument-fran-eu-namnden/tte-transport-kommenterad-dagordning_he0n50e4ba/",
+     "type": "clicker",
+     "action": "click",
+     "x": 314,
+     "y": 392,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Regeringen delar kommissionens bedömning att det finns behov att göra det enklar",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 21,
+     "t": 5664,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/bilaga-till-dokument-fran-eu-namnden/tte-transport-kommenterad-dagordning_he0n50e4ba/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 66,
+     "y": 70,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Förordningen ställer vidare krav på att multimodala tjänsteleverantörer varje år",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 22,
+     "t": 6017,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/bilaga-till-dokument-fran-eu-namnden/tte-transport-kommenterad-dagordning_he0n50e4ba/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 189,
+     "y": 583,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Regeringen delar kommissionens bedömning att det finns behov att göra det enklar",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    }
+   ],
+   "findings": [
+    {
+     "type": "react-hydrering",
+     "severity": "medel",
+     "message": "Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/aktuellt/",
+     "t": 2915,
+     "stack": "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at reportError (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:39904)\n    at f (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:194574)\n    at iT (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:135075)\n    at i_ (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:132980)\n    at iu (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:118966)\n    at io (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:117412)\n    at iX (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:139205)\n    at R (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:3084)",
+     "shot": "shot-1.jpg"
+    }
+   ],
+   "shots": [
+    {
+     "file": "shot-0.jpg",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/aktuellt/",
+     "reason": "ny sida"
+    },
+    {
+     "file": "shot-1.jpg",
+     "step": 14,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/bilaga-till-dokument-fran-eu-namnden/tte-transport-kommenterad-dagordning_he0n50e4ba/",
+     "reason": "fynd"
+    },
+    {
+     "file": "shot-2.jpg",
+     "step": 14,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/bilaga-till-dokument-fran-eu-namnden/tte-transport-kommenterad-dagordning_he0n50e4ba/",
+     "reason": "ny sida"
+    }
+   ],
+   "video": "video.mp4",
+   "trace": "sv-aktuellt__iphone-14__26112902.zip",
+   "replay": "node kaos.mjs --page \"/sv/aktuellt/\" --device \"iPhone 14\" --seed 26112902 --actions 20",
+   "kind": "fast"
+  },
+  {
+   "id": "sv-aktuellt__pixel-7__26112903",
+   "page": "/sv/aktuellt/",
+   "startUrl": "https://www.riksdagen.se/sv/aktuellt/",
+   "device": "Pixel 7",
+   "browser": "chromium",
+   "viewport": {
+    "width": 412,
+    "height": 839
+   },
+   "seed": 26112903,
+   "durationMs": 4766,
+   "steps": [
+    {
+     "i": 1,
+     "t": 1818,
+     "url": "https://www.riksdagen.se/sv/aktuellt/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "i": 2,
+     "t": 1941,
+     "url": "https://www.riksdagen.se/sv/aktuellt/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "i": 3,
+     "t": 2004,
+     "url": "https://www.riksdagen.se/sv/aktuellt/",
+     "type": "typer",
+     "action": "tangent \"ã\"",
+     "key": "ã",
+     "x": 322,
+     "y": 10,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 4,
+     "t": 2065,
+     "url": "https://www.riksdagen.se/sv/aktuellt/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "i": 5,
+     "t": 2126,
+     "url": "https://www.riksdagen.se/sv/aktuellt/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "i": 6,
+     "t": 2241,
+     "url": "https://www.riksdagen.se/sv/aktuellt/",
+     "type": "clicker",
+     "action": "click",
+     "x": 153,
+     "y": 632,
+     "target": {
+      "tag": "button",
+      "role": "button",
+      "name": "Frågor, anmälningar och interpellationer, undefined träffar",
+      "id": null,
+      "href": null,
+      "interactive": true
+     }
+    },
+    {
+     "i": 7,
+     "t": 2244,
+     "url": "https://www.riksdagen.se/sv/aktuellt/?newssourceindex=6",
+     "type": "navigering"
+    },
+    {
+     "i": 8,
+     "t": 2307,
+     "url": "https://www.riksdagen.se/sv/aktuellt/?newssourceindex=6",
+     "type": "clicker",
+     "action": "click",
+     "x": 232,
+     "y": 356,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Här hittar du den senaste informationen från riksdagen. Det går att sortera på a",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 9,
+     "t": 2434,
+     "url": "https://www.riksdagen.se/sv/aktuellt/?newssourceindex=6",
+     "type": "typer",
+     "action": "tangent \"©\"",
+     "key": "©",
+     "x": 111,
+     "y": 232,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Aktuellt Här hittar du den senaste informationen från riksdagen. Det går att sor",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 10,
+     "t": 2496,
+     "url": "https://www.riksdagen.se/sv/aktuellt/?newssourceindex=6",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2815
+    },
+    {
+     "i": 11,
+     "t": 2506,
+     "url": "https://www.riksdagen.se/sv/aktuellt/?newssourceindex=6",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 354,
+     "y": 431,
+     "target": {
+      "tag": "button",
+      "role": "button",
+      "name": "Förslag för debatt och beslut, undefined träffar",
+      "id": null,
+      "href": null,
+      "interactive": true
+     }
+    },
+    {
+     "i": 12,
+     "t": 2556,
+     "url": "https://www.riksdagen.se/sv/aktuellt/?newssourceindex=6",
+     "type": "clicker",
+     "action": "click",
+     "x": 4,
+     "y": 535,
+     "target": {
+      "tag": "main",
+      "role": null,
+      "name": "Aktuellt Här hittar du den senaste informationen från riksdagen. Det går att sor",
+      "id": "content",
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 13,
+     "t": 2799,
+     "url": "https://www.riksdagen.se/sv/aktuellt/?newssourceindex=6",
+     "type": "clicker",
+     "action": "click",
+     "x": 179,
+     "y": 490,
+     "target": {
+      "tag": "a",
+      "role": "link",
+      "name": "Moms på återlämnade dryckesförpackningar",
+      "id": null,
+      "href": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svar-pa-skriftlig-fraga/moms-pa-aterlamnade-dryckesforpackningar_he122/",
+      "interactive": true
+     }
+    },
+    {
+     "i": 14,
+     "t": 2807,
+     "url": "https://www.riksdagen.se/sv/aktuellt/?newssourceindex=6",
+     "type": "toucher",
+     "action": "tap",
+     "x": 177,
+     "y": 582,
+     "target": {
+      "tag": "li",
+      "role": null,
+      "name": "Moms på återlämnade dryckesförpackningar Svar på skriftlig fråga 2026/27:2 besva",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 15,
+     "t": 2861,
+     "url": "https://www.riksdagen.se/sv/aktuellt/?newssourceindex=6",
+     "type": "clicker",
+     "action": "click",
+     "x": 293,
+     "y": 513,
+     "target": {
+      "tag": "dd",
+      "role": null,
+      "name": "Utrikesminister Maria Malmer Stenergard (M)",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 16,
+     "t": 2922,
+     "url": "https://www.riksdagen.se/sv/aktuellt/?newssourceindex=6",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 11745
+    },
+    {
+     "i": 17,
+     "t": 2986,
+     "url": "https://www.riksdagen.se/sv/aktuellt/?newssourceindex=6",
+     "type": "clicker",
+     "action": "click",
+     "x": 17,
+     "y": 787,
+     "target": {
+      "tag": "main",
+      "role": null,
+      "name": "Aktuellt Här hittar du den senaste informationen från riksdagen. Det går att sor",
+      "id": "content",
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 18,
+     "t": 3291,
+     "url": "https://www.riksdagen.se/sv/aktuellt/?newssourceindex=6",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 168,
+     "y": 286,
+     "target": {
+      "tag": "dl",
+      "role": null,
+      "name": "Svarsdatum 2026-09-09Frågeställare Anne-Li Sjölund (C)",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 19,
+     "t": 3468,
+     "url": "https://www.riksdagen.se/sv/aktuellt/?newssourceindex=6",
+     "type": "typer",
+     "action": "tangent \"ö\"",
+     "key": "ö",
+     "x": 184,
+     "y": 20,
+     "target": {
+      "tag": "a",
+      "role": "link",
+      "name": "Gruvplanerna i Norra Kärr och skyddet av Vättern",
+      "id": null,
+      "href": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svar-pa-skriftlig-fraga/gruvplanerna-i-norra-karr-och-skyddet-av-vattern_hd12995/",
+      "interactive": true
+     }
+    },
+    {
+     "i": 20,
+     "t": 3540,
+     "url": "https://www.riksdagen.se/sv/aktuellt/?newssourceindex=6",
+     "type": "typer",
+     "action": "tangent \"\"",
+     "key": "",
+     "x": 33,
+     "y": 649,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Valet och regeringsbildningen 2026 Den 13 september var det val till riksdagen. ",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    }
+   ],
+   "findings": [
+    {
+     "type": "react-hydrering",
+     "severity": "medel",
+     "message": "Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/aktuellt/",
+     "t": 1811,
+     "stack": "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at rR (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:39899)\n    at rO (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:41267)\n    at https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:124237\n    at ik (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:129114)\n    at ib (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:120904)\n    at https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:120688\n    at iv (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:120696)\n    at io (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:116071)\n    at iX (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:139203)\n    at MessagePort.R (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:3083)",
+     "shot": "shot-1.jpg"
+    }
+   ],
+   "shots": [
+    {
+     "file": "shot-0.jpg",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/aktuellt/",
+     "reason": "ny sida"
+    },
+    {
+     "file": "shot-1.jpg",
+     "step": 17,
+     "url": "https://www.riksdagen.se/sv/aktuellt/?newssourceindex=6",
+     "reason": "fynd"
+    },
+    {
+     "file": "shot-2.jpg",
+     "step": 18,
+     "url": "https://www.riksdagen.se/sv/aktuellt/?newssourceindex=6",
+     "reason": "ny sida"
+    }
+   ],
+   "video": "video.mp4",
+   "trace": "sv-aktuellt__pixel-7__26112903.zip",
+   "replay": "node kaos.mjs --page \"/sv/aktuellt/\" --device \"Pixel 7\" --seed 26112903 --actions 20",
+   "kind": "fast"
+  },
+  {
+   "id": "sv-dokument-och-lagar__iphone-14__26112904",
+   "page": "/sv/dokument-och-lagar/",
+   "startUrl": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+   "device": "iPhone 14",
+   "browser": "webkit",
+   "viewport": {
+    "width": 390,
+    "height": 664
+   },
+   "seed": 26112904,
+   "durationMs": 5982,
+   "steps": [
+    {
+     "i": 1,
+     "t": 3254,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+     "type": "typer",
+     "action": "tangent \"­\"",
+     "key": "­",
+     "x": 125,
+     "y": 37,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 2,
+     "t": 3420,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 4025
+    },
+    {
+     "i": 3,
+     "t": 3471,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 43,
+     "y": 505,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Utskotten och EU-nämnden Riksdagens utskott förbereder förslag som kommer in til",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 4,
+     "t": 3534,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+     "type": "clicker",
+     "action": "click",
+     "x": 251,
+     "y": 597,
+     "target": {
+      "tag": "a",
+      "role": "link",
+      "name": "Sveriges grundlagar och riksdagsordningen",
+      "id": null,
+      "href": "https://www.riksdagen.se/sv/sa-fungerar-riksdagen/demokrati/sveriges-grundlagar-och-riksdagsordningen/",
+      "interactive": true
+     }
+    },
+    {
+     "i": 5,
+     "t": 3785,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 5464
+    },
+    {
+     "i": 6,
+     "t": 4013,
+     "url": "https://www.riksdagen.se/sv/sa-fungerar-riksdagen/demokrati/sveriges-grundlagar-och-riksdagsordningen/",
+     "type": "navigering"
+    },
+    {
+     "i": 7,
+     "t": 4071,
+     "url": "https://www.riksdagen.se/sv/sa-fungerar-riksdagen/demokrati/sveriges-grundlagar-och-riksdagsordningen/",
+     "type": "typer",
+     "action": "tangent \"\b\"",
+     "key": "\b",
+     "x": 243,
+     "y": 369,
+     "target": {
+      "tag": "html",
+      "role": null,
+      "name": "­\b",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 8,
+     "t": 4129,
+     "url": "https://www.riksdagen.se/sv/sa-fungerar-riksdagen/demokrati/sveriges-grundlagar-och-riksdagsordningen/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 16,
+     "y": 202,
+     "target": {
+      "tag": "html",
+      "role": null,
+      "name": "­\b",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 9,
+     "t": 4300,
+     "url": "https://www.riksdagen.se/sv/sa-fungerar-riksdagen/demokrati/sveriges-grundlagar-och-riksdagsordningen/",
+     "type": "typer",
+     "action": "tangent \"\"",
+     "key": "",
+     "x": 291,
+     "y": 414,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Sveriges grundlagar och riksdagsordningen är särskilda lagar som bestämmer hur S",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 10,
+     "t": 4349,
+     "url": "https://www.riksdagen.se/sv/sa-fungerar-riksdagen/demokrati/sveriges-grundlagar-och-riksdagsordningen/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 4,
+     "y": 578,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Sveriges grundlagar och riksdagsordningen Sveriges grundlagar och riksdagsordnin",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 11,
+     "t": 4364,
+     "url": "https://www.riksdagen.se/sv/sa-fungerar-riksdagen/demokrati/sveriges-grundlagar-och-riksdagsordningen/",
+     "type": "typer",
+     "action": "tangent \"±\"",
+     "key": "±",
+     "x": 378,
+     "y": 78,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Sök Meny",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 12,
+     "t": 4428,
+     "url": "https://www.riksdagen.se/sv/sa-fungerar-riksdagen/demokrati/sveriges-grundlagar-och-riksdagsordningen/",
+     "type": "typer",
+     "action": "tangent \")\"",
+     "key": ")",
+     "x": 53,
+     "y": 53,
+     "target": {
+      "tag": "a",
+      "role": "link",
+      "name": "",
+      "id": null,
+      "href": "https://www.riksdagen.se/sv/",
+      "interactive": true
+     }
+    },
+    {
+     "i": 13,
+     "t": 4466,
+     "url": "https://www.riksdagen.se/sv/sa-fungerar-riksdagen/demokrati/sveriges-grundlagar-och-riksdagsordningen/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 375,
+     "y": 23,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Sök Meny",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 14,
+     "t": 4483,
+     "url": "https://www.riksdagen.se/sv/sa-fungerar-riksdagen/demokrati/sveriges-grundlagar-och-riksdagsordningen/",
+     "type": "typer",
+     "action": "tangent \"&\"",
+     "key": "&",
+     "x": 217,
+     "y": 408,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Sveriges grundlagar och riksdagsordningen är särskilda lagar som bestämmer hur S",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 15,
+     "t": 4564,
+     "url": "https://www.riksdagen.se/sv/sa-fungerar-riksdagen/demokrati/sveriges-grundlagar-och-riksdagsordningen/",
+     "type": "clicker",
+     "action": "click",
+     "x": 287,
+     "y": 535,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Sveriges grundlagar och riksdagsordningen Sveriges grundlagar och riksdagsordnin",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 16,
+     "t": 4628,
+     "url": "https://www.riksdagen.se/sv/sa-fungerar-riksdagen/demokrati/sveriges-grundlagar-och-riksdagsordningen/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 245,
+     "y": 556,
+     "target": {
+      "tag": "nav",
+      "role": null,
+      "name": "Innehåll på sidan I korthet: Grundlagarna och riksdagsordningen Regeringsformen ",
+      "id": "skiplink-page-navigation",
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 17,
+     "t": 4685,
+     "url": "https://www.riksdagen.se/sv/sa-fungerar-riksdagen/demokrati/sveriges-grundlagar-och-riksdagsordningen/",
+     "type": "clicker",
+     "action": "click",
+     "x": 367,
+     "y": 417,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Sveriges grundlagar och riksdagsordningen är särskilda lagar som bestämmer hur S",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 18,
+     "t": 5003,
+     "url": "https://www.riksdagen.se/sv/sa-fungerar-riksdagen/demokrati/sveriges-grundlagar-och-riksdagsordningen/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 234,
+     "y": 361,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Sveriges grundlagar och riksdagsordningen är särskilda lagar som bestämmer hur S",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 19,
+     "t": 5113,
+     "url": "https://www.riksdagen.se/sv/sa-fungerar-riksdagen/demokrati/sveriges-grundlagar-och-riksdagsordningen/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 6,
+     "y": 6152
+    },
+    {
+     "i": 20,
+     "t": 5188,
+     "url": "https://www.riksdagen.se/sv/sa-fungerar-riksdagen/demokrati/sveriges-grundlagar-och-riksdagsordningen/",
+     "type": "clicker",
+     "action": "click",
+     "x": 81,
+     "y": 119,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "I korthet: Grundlagarna och riksdagsordningen Regeringsformen beskriver bland an",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    }
+   ],
+   "findings": [
+    {
+     "type": "react-hydrering",
+     "severity": "medel",
+     "message": "Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+     "t": 3106,
+     "stack": "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at reportError (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:39904)\n    at f (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:194574)\n    at iT (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:135075)\n    at i_ (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:132980)\n    at iu (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:118966)\n    at io (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:117412)\n    at iX (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:139205)\n    at R (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:3084)",
+     "shot": "shot-1.jpg"
+    }
+   ],
+   "shots": [
+    {
+     "file": "shot-0.jpg",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+     "reason": "ny sida"
+    },
+    {
+     "file": "shot-1.jpg",
+     "step": 17,
+     "url": "https://www.riksdagen.se/sv/sa-fungerar-riksdagen/demokrati/sveriges-grundlagar-och-riksdagsordningen/",
+     "reason": "fynd"
+    },
+    {
+     "file": "shot-2.jpg",
+     "step": 18,
+     "url": "https://www.riksdagen.se/sv/sa-fungerar-riksdagen/demokrati/sveriges-grundlagar-och-riksdagsordningen/",
+     "reason": "ny sida"
+    }
+   ],
+   "video": "video.mp4",
+   "trace": "sv-dokument-och-lagar__iphone-14__26112904.zip",
+   "replay": "node kaos.mjs --page \"/sv/dokument-och-lagar/\" --device \"iPhone 14\" --seed 26112904 --actions 20",
+   "kind": "fast"
+  },
+  {
+   "id": "sv-dokument-och-lagar__pixel-7__26112905",
+   "page": "/sv/dokument-och-lagar/",
+   "startUrl": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+   "device": "Pixel 7",
+   "browser": "chromium",
+   "viewport": {
+    "width": 412,
+    "height": 839
+   },
+   "seed": 26112905,
+   "durationMs": 4805,
+   "steps": [
+    {
+     "i": 1,
+     "t": 2100,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 164,
+     "y": 794,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 2,
+     "t": 2289,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 253
+    },
+    {
+     "i": 3,
+     "t": 2487,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 365,
+     "y": 415,
+     "target": {
+      "tag": "img",
+      "role": null,
+      "name": "Förstoringsglas, illustration",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 4,
+     "t": 2489,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 228,
+     "y": 431,
+     "target": {
+      "tag": "img",
+      "role": null,
+      "name": "Förstoringsglas, illustration",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 5,
+     "t": 2497,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 355,
+     "y": 500,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Sök dokument & lagar Hitta riksdagens dokument och lagar via sökfunktionen.",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 6,
+     "t": 2546,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 375,
+     "y": 734,
+     "target": {
+      "tag": "h2",
+      "role": null,
+      "name": "Hitta direkt",
+      "id": "links-block-4d8b64e7-0f99-445e-a121-52f4bfd942bd-heading",
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 7,
+     "t": 2549,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2967
+    },
+    {
+     "i": 8,
+     "t": 2669,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+     "type": "clicker",
+     "action": "click",
+     "x": 286,
+     "y": 94,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Det finns över en halv miljon dokument relaterade till riksdagens arbete publice",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 9,
+     "t": 2730,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 411
+    },
+    {
+     "i": 10,
+     "t": 2790,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 4606
+    },
+    {
+     "i": 11,
+     "t": 2851,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+     "type": "clicker",
+     "action": "click",
+     "x": 390,
+     "y": 579,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Lagar Hitta svenska grundlagar, lagar och föreskrifter. Gällande lagar och föror",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 12,
+     "t": 2912,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 6318
+    },
+    {
+     "i": 13,
+     "t": 3034,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+     "type": "clicker",
+     "action": "click",
+     "x": 256,
+     "y": 429,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Lagar Hitta svenska grundlagar, lagar och föreskrifter. Gällande lagar och föror",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 14,
+     "t": 3095,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+     "type": "clicker",
+     "action": "click",
+     "x": 320,
+     "y": 442,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Beslut Hitta ärenden och beslut. Planerade ärenden för kammaren Beslut i korthet",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 15,
+     "t": 3554,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 138,
+     "y": 519,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Relaterat innehåll Sveriges grundlagar och riksdagsordningen Grundlagarna är spe",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 16,
+     "t": 3665,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 5326
+    },
+    {
+     "i": 17,
+     "t": 3725,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 927
+    },
+    {
+     "i": 18,
+     "t": 3787,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 164,
+     "y": 93,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "I Riksdagsbiblioteket finns allt riksdagstryck, till exempel propositioner, moti",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 19,
+     "t": 3864,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 7487
+    },
+    {
+     "i": 20,
+     "t": 3999,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 341,
+     "y": 595,
+     "target": {
+      "tag": "a",
+      "role": "link",
+      "name": "Sveriges grundlagar och riksdagsordningen",
+      "id": null,
+      "href": "https://www.riksdagen.se/sv/sa-fungerar-riksdagen/demokrati/sveriges-grundlagar-och-riksdagsordningen/",
+      "interactive": true
+     }
+    },
+    {
+     "i": 21,
+     "t": 4123,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 100,
+     "y": 536,
+     "target": {
+      "tag": "a",
+      "role": "link",
+      "name": "Följ och prenumerera",
+      "id": null,
+      "href": "https://www.riksdagen.se/sv/aktuellt/folj-och-prenumerera/",
+      "interactive": true
+     }
+    },
+    {
+     "i": 22,
+     "t": 4160,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 66,
+     "y": 201,
+     "target": {
+      "tag": "a",
+      "role": "link",
+      "name": "Följ och prenumerera",
+      "id": null,
+      "href": "https://www.riksdagen.se/sv/aktuellt/folj-och-prenumerera/",
+      "interactive": true
+     }
+    }
+   ],
+   "findings": [
+    {
+     "type": "react-hydrering",
+     "severity": "medel",
+     "message": "Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+     "t": 1970,
+     "stack": "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at rR (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:39899)\n    at rO (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:41267)\n    at https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:124237\n    at ik (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:129114)\n    at ib (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:120904)\n    at https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:120688\n    at iv (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:120696)\n    at io (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:116071)\n    at iX (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:139203)\n    at MessagePort.R (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:3083)",
+     "shot": "shot-1.jpg"
+    }
+   ],
+   "shots": [
+    {
+     "file": "shot-0.jpg",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+     "reason": "ny sida"
+    },
+    {
+     "file": "shot-1.jpg",
+     "step": 14,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+     "reason": "fynd"
+    },
+    {
+     "file": "shot-2.jpg",
+     "step": 14,
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/",
+     "reason": "ny sida"
+    }
+   ],
+   "video": "video.mp4",
+   "trace": "sv-dokument-och-lagar__pixel-7__26112905.zip",
+   "replay": "node kaos.mjs --page \"/sv/dokument-och-lagar/\" --device \"Pixel 7\" --seed 26112905 --actions 20",
+   "kind": "fast"
+  },
+  {
+   "id": "sv-ledamoter-och-partier__iphone-14__26112906",
+   "page": "/sv/ledamoter-och-partier/",
+   "startUrl": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+   "device": "iPhone 14",
+   "browser": "webkit",
+   "viewport": {
+    "width": 390,
+    "height": 664
+   },
+   "seed": 26112906,
+   "durationMs": 5063,
+   "steps": [
+    {
+     "i": 1,
+     "t": 3110,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "clicker",
+     "action": "click",
+     "x": 302,
+     "y": 316,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Riksdagen har 349 ledamöter som väljs vart fjärde år. För att kunna bli ledamot ",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 2,
+     "t": 3166,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "clicker",
+     "action": "click",
+     "x": 8,
+     "y": 637,
+     "target": {
+      "tag": "main",
+      "role": null,
+      "name": "Ledamöter och partier Riksdagen har 349 ledamöter som väljs vart fjärde år. För ",
+      "id": "content",
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 3,
+     "t": 3170,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 336,
+     "y": 116,
+     "target": {
+      "tag": "ol",
+      "role": null,
+      "name": "Start Ledamöter & partier",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 4,
+     "t": 3230,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "typer",
+     "action": "tangent \"\u0015\"",
+     "key": "\u0015",
+     "x": 85,
+     "y": 182,
+     "target": {
+      "tag": "h1",
+      "role": null,
+      "name": "Ledamöter och partier",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 5,
+     "t": 3292,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "clicker",
+     "action": "click",
+     "x": 351,
+     "y": 333,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Riksdagen har 349 ledamöter som väljs vart fjärde år. För att kunna bli ledamot ",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 6,
+     "t": 3356,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "clicker",
+     "action": "click",
+     "x": 301,
+     "y": 9,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Sök Meny",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 7,
+     "t": 3432,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 331,
+     "y": 187,
+     "target": {
+      "tag": "h1",
+      "role": null,
+      "name": "Ledamöter och partier",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 8,
+     "t": 3554,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2808
+    },
+    {
+     "i": 9,
+     "t": 3620,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "clicker",
+     "action": "click",
+     "x": 168,
+     "y": 264,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Partierna i riksdagen Här hittar du kontaktuppgifter till de olika partierna i r",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 10,
+     "t": 3644,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 168,
+     "y": 257,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Partierna i riksdagen Här hittar du kontaktuppgifter till de olika partierna i r",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 11,
+     "t": 3684,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "clicker",
+     "action": "click",
+     "x": 140,
+     "y": 451,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "22",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 12,
+     "t": 3805,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "clicker",
+     "action": "click",
+     "x": 267,
+     "y": 615,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Skriver motioner, debatterar och arbetar i utskotten. En riksdagsledamots dagar ",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 13,
+     "t": 3871,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "clicker",
+     "action": "click",
+     "x": 133,
+     "y": 439,
+     "target": {
+      "tag": "main",
+      "role": null,
+      "name": "Ledamöter och partier Riksdagen har 349 ledamöter som väljs vart fjärde år. För ",
+      "id": "content",
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 14,
+     "t": 4001,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "clicker",
+     "action": "click",
+     "x": 126,
+     "y": 66,
+     "target": {
+      "tag": "ol",
+      "role": null,
+      "name": "Antal mandat förSocialdemokraterna 99 Antal mandat förModeraterna 70 Antal manda",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 15,
+     "t": 4051,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 328,
+     "y": 633,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Skriver motioner, debatterar och arbetar i utskotten. En riksdagsledamots dagar ",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 16,
+     "t": 4088,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 302,
+     "y": 18,
+     "target": {
+      "tag": "a",
+      "role": "link",
+      "name": "",
+      "id": null,
+      "href": "https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/miljopartiet/",
+      "interactive": true
+     }
+    },
+    {
+     "i": 17,
+     "t": 4140,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2876
+    },
+    {
+     "i": 18,
+     "t": 4349,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "clicker",
+     "action": "click",
+     "x": 197,
+     "y": 73,
+     "target": {
+      "tag": "main",
+      "role": null,
+      "name": "Ledamöter och partier Riksdagen har 349 ledamöter som väljs vart fjärde år. För ",
+      "id": "content",
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 19,
+     "t": 4464,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 92,
+     "y": 196,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Ledamöternas arvoden och villkor Arbetsvillkoren för en riksdagsledamot skiljer ",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 20,
+     "t": 4480,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "clicker",
+     "action": "click",
+     "x": 193,
+     "y": 173,
+     "target": {
+      "tag": "a",
+      "role": "link",
+      "name": "Ledamöternas arvoden och villkor",
+      "id": null,
+      "href": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamoternas-arvoden-och-villkor/",
+      "interactive": true
+     }
+    },
+    {
+     "i": 21,
+     "t": 4817,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamoternas-arvoden-och-villkor/",
+     "type": "navigering"
+    }
+   ],
+   "findings": [
+    {
+     "type": "console-error",
+     "severity": "låg",
+     "message": "<link rel=preload> has an invalid `imagesrcset` value",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "t": 1413,
+     "source": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "shot": "shot-1.jpg"
+    },
+    {
+     "type": "react-hydrering",
+     "severity": "medel",
+     "message": "Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "t": 2782,
+     "stack": "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at reportError (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:39904)\n    at f (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:194574)\n    at iT (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:135075)\n    at i_ (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:132980)\n    at iu (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:118966)\n    at io (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:117412)\n    at iX (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:139205)\n    at R (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:3084)",
+     "shot": "shot-1.jpg"
+    }
+   ],
+   "shots": [
+    {
+     "file": "shot-0.jpg",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "reason": "ny sida"
+    },
+    {
+     "file": "shot-1.jpg",
+     "step": 17,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "reason": "fynd"
+    }
+   ],
+   "video": "video.mp4",
+   "trace": "sv-ledamoter-och-partier__iphone-14__26112906.zip",
+   "replay": "node kaos.mjs --page \"/sv/ledamoter-och-partier/\" --device \"iPhone 14\" --seed 26112906 --actions 20",
+   "kind": "fast"
+  },
+  {
+   "id": "sv-ledamoter-och-partier__pixel-7__26112907",
+   "page": "/sv/ledamoter-och-partier/",
+   "startUrl": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+   "device": "Pixel 7",
+   "browser": "chromium",
+   "viewport": {
+    "width": 412,
+    "height": 839
+   },
+   "seed": 26112907,
+   "durationMs": 4064,
+   "steps": [
+    {
+     "i": 1,
+     "t": 1695,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "clicker",
+     "action": "click",
+     "x": 158,
+     "y": 650,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 2,
+     "t": 1755,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "clicker",
+     "action": "click",
+     "x": 377,
+     "y": 236,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 3,
+     "t": 1876,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "clicker",
+     "action": "click",
+     "x": 100,
+     "y": 80,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 4,
+     "t": 1933,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 222,
+     "y": 621,
+     "target": {
+      "tag": "main",
+      "role": null,
+      "name": "Ledamöter och partier Riksdagen har 349 ledamöter som väljs vart fjärde år. För ",
+      "id": "content",
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 5,
+     "t": 1938,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 877
+    },
+    {
+     "i": 6,
+     "t": 2000,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "typer",
+     "action": "tangent \"e\"",
+     "key": "e",
+     "x": 260,
+     "y": 436,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "e",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 7,
+     "t": 2061,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "clicker",
+     "action": "click",
+     "x": 377,
+     "y": 800,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "All offentlig makt i Sverige utgår från folket och riksdagen är folkets främsta ",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 8,
+     "t": 2130,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 470
+    },
+    {
+     "i": 9,
+     "t": 2205,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 327,
+     "y": 565,
+     "target": {
+      "tag": "main",
+      "role": null,
+      "name": "Ledamöter och partier Riksdagen har 349 ledamöter som väljs vart fjärde år. För ",
+      "id": "content",
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 10,
+     "t": 2534,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 1626
+    },
+    {
+     "i": 11,
+     "t": 2564,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 199,
+     "y": 312,
+     "target": {
+      "tag": "ul",
+      "role": null,
+      "name": "Ledamöterna Ledamöternas arvoden och villkor Så arbetar ledamöterna Så arbetar p",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 12,
+     "t": 2596,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 387,
+     "y": 166,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Hitta din ledamot Ledamöterna representerar sitt parti och sin valkrets. Här hit",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 13,
+     "t": 2655,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2431
+    },
+    {
+     "i": 14,
+     "t": 2715,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 1264
+    },
+    {
+     "i": 15,
+     "t": 2836,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 4556
+    },
+    {
+     "i": 16,
+     "t": 3124,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 0,
+     "y": 431,
+     "target": {
+      "tag": "main",
+      "role": null,
+      "name": "Ledamöter och partier Riksdagen har 349 ledamöter som väljs vart fjärde år. För ",
+      "id": "content",
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 17,
+     "t": 3193,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 13,
+     "y": 194,
+     "target": {
+      "tag": "main",
+      "role": null,
+      "name": "Ledamöter och partier Riksdagen har 349 ledamöter som väljs vart fjärde år. För ",
+      "id": "content",
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 18,
+     "t": 3199,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "clicker",
+     "action": "click",
+     "x": 145,
+     "y": 362,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "All offentlig makt i Sverige utgår från folket och riksdagen är folkets främsta ",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 19,
+     "t": 3320,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "typer",
+     "action": "tangent \"ª\"",
+     "key": "ª",
+     "x": 410,
+     "y": 318,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Kontakt Växel 08-786 40 00 Faktafrågor om riksdagen och EU Riksdagsinformation 0",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 20,
+     "t": 3382,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "type": "typer",
+     "action": "tangent \"º\"",
+     "key": "º",
+     "x": 372,
+     "y": 431,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Kontakt Växel 08-786 40 00 Faktafrågor om riksdagen och EU Riksdagsinformation 0",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    }
+   ],
+   "findings": [
+    {
+     "type": "react-hydrering",
+     "severity": "medel",
+     "message": "Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "t": 1687,
+     "stack": "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at rR (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:39899)\n    at rO (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:41267)\n    at https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:124237\n    at ik (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:129114)\n    at ib (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:120904)\n    at https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:120688\n    at iv (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:120696)\n    at io (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:116071)\n    at iX (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:139203)\n    at MessagePort.R (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:3083)",
+     "shot": "shot-1.jpg"
+    }
+   ],
+   "shots": [
+    {
+     "file": "shot-0.jpg",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "reason": "ny sida"
+    },
+    {
+     "file": "shot-1.jpg",
+     "step": 15,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "reason": "fynd"
+    },
+    {
+     "file": "shot-2.jpg",
+     "step": 16,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/",
+     "reason": "ny sida"
+    }
+   ],
+   "video": "video.mp4",
+   "trace": "sv-ledamoter-och-partier__pixel-7__26112907.zip",
+   "replay": "node kaos.mjs --page \"/sv/ledamoter-och-partier/\" --device \"Pixel 7\" --seed 26112907 --actions 20",
+   "kind": "fast"
+  },
+  {
+   "id": "sv-webb-tv__iphone-14__26112908",
+   "page": "/sv/webb-tv/",
+   "startUrl": "https://www.riksdagen.se/sv/webb-tv/",
+   "device": "iPhone 14",
+   "browser": "webkit",
+   "viewport": {
+    "width": 390,
+    "height": 664
+   },
+   "seed": 26112908,
+   "durationMs": 6005,
+   "steps": [
+    {
+     "i": 1,
+     "t": 3943,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2108
+    },
+    {
+     "i": 2,
+     "t": 4009,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "typer",
+     "action": "tangent \"(\"",
+     "key": "(",
+     "x": 366,
+     "y": 98,
+     "target": {
+      "tag": "a",
+      "role": "link",
+      "name": "Bordläggning, Bordläggning av talmannens förslag till statsminister, 26 november",
+      "id": null,
+      "href": "https://www.riksdagen.se/sv/webb-tv/video/bordlaggning/bordlaggning-av-talmannens-forslag-till_hec120261126bp1/",
+      "interactive": true
+     }
+    },
+    {
+     "i": 3,
+     "t": 4136,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 265,
+     "y": 277,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Här publiceras video från alla riksdagens öppna sammanträden och seminarier. Rik",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 4,
+     "t": 4203,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 163,
+     "y": 413,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Sök i riksdagens webb-tv-arkiv Här publiceras video från alla riksdagens öppna s",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 5,
+     "t": 4254,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 270,
+     "y": 70,
+     "target": {
+      "tag": "img",
+      "role": null,
+      "name": "Ledamöterna sitter i kammaren och besökare på åhörarläktaren.",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 6,
+     "t": 4327,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 16,
+     "y": 4276
+    },
+    {
+     "i": 7,
+     "t": 4376,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 9,
+     "y": 1932
+    },
+    {
+     "i": 8,
+     "t": 4437,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 134,
+     "y": 425,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Sök i riksdagens webb-tv-arkiv Här publiceras video från alla riksdagens öppna s",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 9,
+     "t": 4499,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "typer",
+     "action": "tangent \"\"",
+     "key": "",
+     "x": 351,
+     "y": 164,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Sök i riksdagens webb-tv-arkiv Här publiceras video från alla riksdagens öppna s",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 10,
+     "t": 4564,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "typer",
+     "action": "tangent \"¦\"",
+     "key": "¦",
+     "x": 125,
+     "y": 455,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Webb-tv Här publiceras video från alla riksdagens öppna sammanträden och seminar",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 11,
+     "t": 4627,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 60,
+     "y": 488,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Debatt med anledning av budgetpropositionen Torsdag 12 november hölls en debatt ",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 12,
+     "t": 4692,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 14,
+     "y": 3325
+    },
+    {
+     "i": 13,
+     "t": 4818,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 13,
+     "y": 3617
+    },
+    {
+     "i": 14,
+     "t": 4947,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "typer",
+     "action": "tangent \"\u0016\"",
+     "key": "\u0016",
+     "x": 327,
+     "y": 270,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Webb-tv Här publiceras video från alla riksdagens öppna sammanträden och seminar",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 15,
+     "t": 5011,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 69,
+     "y": 364,
+     "target": {
+      "tag": "img",
+      "role": null,
+      "name": "Illustration av två personer som står i talarstolar i riksdagens plenisal. Tomma",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 16,
+     "t": 5074,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 3809
+    },
+    {
+     "i": 17,
+     "t": 5141,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "typer",
+     "action": "tangent \"n\"",
+     "key": "n",
+     "x": 233,
+     "y": 78,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "På riksdagens Youtube-kanal kan du se fler filmer om riksdagen och riksdagens ar",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 18,
+     "t": 5334,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 125,
+     "y": 463,
+     "target": {
+      "tag": "img",
+      "role": null,
+      "name": "Illustration av en person som står i en talarstol. Bredvid syns talmannen med en",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 19,
+     "t": 5395,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 194,
+     "y": 481,
+     "target": {
+      "tag": "img",
+      "role": null,
+      "name": "Illustration av en person som står i en talarstol. Bredvid syns talmannen med en",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 20,
+     "t": 5414,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 318,
+     "y": 661,
+     "target": {
+      "tag": "figcaption",
+      "role": null,
+      "name": "Illustration: Riksdagsförvaltningen",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    }
+   ],
+   "findings": [
+    {
+     "type": "react-hydrering",
+     "severity": "medel",
+     "message": "Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "t": 2933,
+     "stack": "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at reportError (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:39904)\n    at f (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:194574)\n    at iT (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:135075)\n    at i_ (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:132980)\n    at iu (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:118966)\n    at io (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:117412)\n    at iX (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:139205)\n    at R (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:3084)",
+     "shot": "shot-1.jpg"
+    }
+   ],
+   "shots": [
+    {
+     "file": "shot-0.jpg",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "reason": "ny sida"
+    },
+    {
+     "file": "shot-1.jpg",
+     "step": 17,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "reason": "fynd"
+    }
+   ],
+   "video": "video.mp4",
+   "trace": "sv-webb-tv__iphone-14__26112908.zip",
+   "replay": "node kaos.mjs --page \"/sv/webb-tv/\" --device \"iPhone 14\" --seed 26112908 --actions 20",
+   "kind": "fast"
+  },
+  {
+   "id": "sv-webb-tv__pixel-7__26112909",
+   "page": "/sv/webb-tv/",
+   "startUrl": "https://www.riksdagen.se/sv/webb-tv/",
+   "device": "Pixel 7",
+   "browser": "chromium",
+   "viewport": {
+    "width": 412,
+    "height": 839
+   },
+   "seed": 26112909,
+   "durationMs": 3895,
+   "steps": [
+    {
+     "i": 1,
+     "t": 1971,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 398,
+     "y": 459,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 2,
+     "t": 2003,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 24,
+     "y": 543,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 3,
+     "t": 2031,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 354,
+     "y": 84,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 4,
+     "t": 2274,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 1361
+    },
+    {
+     "i": 5,
+     "t": 2373,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 1138
+    },
+    {
+     "i": 6,
+     "t": 2449,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 380,
+     "y": 162,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Här publiceras video från alla riksdagens öppna sammanträden och seminarier. Rik",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 7,
+     "t": 2491,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 212,
+     "y": 294,
+     "target": {
+      "tag": "a",
+      "role": "link",
+      "name": "Bordläggning, Bordläggning av talmannens förslag till statsminister, 26 november",
+      "id": null,
+      "href": "https://www.riksdagen.se/sv/webb-tv/video/bordlaggning/bordlaggning-av-talmannens-forslag-till_hec120261126bp1/",
+      "interactive": true
+     }
+    },
+    {
+     "i": 8,
+     "t": 2552,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 158,
+     "y": 692,
+     "target": {
+      "tag": "a",
+      "role": "link",
+      "name": "Beslut, Beslut: Riksrevisionens rapport om tandvårdsstödet, 25 november 2026, 9 ",
+      "id": null,
+      "href": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-riksrevisionens-rapport-om-tandvardsstodet_hec320261125sou2/",
+      "interactive": true
+     }
+    },
+    {
+     "i": 9,
+     "t": 2612,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 5601
+    },
+    {
+     "i": 10,
+     "t": 2662,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 179,
+     "y": 83,
+     "target": {
+      "tag": "a",
+      "role": "link",
+      "name": "Beslut, Beslut: Redovisning av fördelning av medel från Allmänna arvsfonden unde",
+      "id": null,
+      "href": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-redovisning-av-fordelning-av-medel-fran_hec320261125sou6/",
+      "interactive": true
+     }
+    },
+    {
+     "i": 11,
+     "t": 2673,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 181,
+     "y": 631,
+     "target": {
+      "tag": "a",
+      "role": "link",
+      "name": "Beslut, Beslut: Kommuners och regioners grundläggande beredskap inför kris och k",
+      "id": null,
+      "href": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-kommuners-och-regioners-grundlaggande_hec320261125f%C3%B6u5/",
+      "interactive": true
+     }
+    },
+    {
+     "i": 12,
+     "t": 2733,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 73,
+     "y": 39,
+     "target": {
+      "tag": "a",
+      "role": "link",
+      "name": "Beslut, Beslut: Redovisning av fördelning av medel från Allmänna arvsfonden unde",
+      "id": null,
+      "href": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-redovisning-av-fordelning-av-medel-fran_hec320261125sou6/",
+      "interactive": true
+     }
+    },
+    {
+     "i": 13,
+     "t": 2795,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 400,
+     "y": 500,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Webb-tv Här publiceras video från alla riksdagens öppna sammanträden och seminar",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 14,
+     "t": 2858,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 235,
+     "y": 567,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Webb-tv Här publiceras video från alla riksdagens öppna sammanträden och seminar",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 15,
+     "t": 2917,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 275,
+     "y": 268,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Onsdagen den 13 januari klockan 9 hålls en partiledardebatt i riksdagen. Debatte",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 16,
+     "t": 2978,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "clicker",
+     "action": "click",
+     "x": 365,
+     "y": 495,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Rättigheter för bild, film och webb-tv Här finns information om vad du bör tänka",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 17,
+     "t": 3070,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "type": "typer",
+     "action": "tangent \"\u0014\"",
+     "key": "\u0014",
+     "x": 66,
+     "y": 134,
+     "target": {
+      "tag": "img",
+      "role": null,
+      "name": "Illustration av en person som står i en talarstol. Bredvid syns talmannen med en",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 18,
+     "t": 3077,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-kommuners-och-regioners-grundlaggande_hec320261125f%C3%B6u5/",
+     "type": "navigering"
+    },
+    {
+     "i": 19,
+     "t": 3131,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-kommuners-och-regioners-grundlaggande_hec320261125f%C3%B6u5/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 1334
+    },
+    {
+     "i": 20,
+     "t": 3246,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-kommuners-och-regioners-grundlaggande_hec320261125f%C3%B6u5/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 387,
+     "y": 33,
+     "target": {
+      "tag": "html",
+      "role": null,
+      "name": "\u0014",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    }
+   ],
+   "findings": [
+    {
+     "type": "react-hydrering",
+     "severity": "medel",
+     "message": "Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "t": 1902,
+     "stack": "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at rR (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:39899)\n    at rO (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:41267)\n    at https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:124237\n    at ik (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:129114)\n    at ib (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:120904)\n    at https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:120688\n    at iv (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:120696)\n    at io (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:116071)\n    at iX (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:139203)\n    at MessagePort.R (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:3083)",
+     "shot": "shot-1.jpg"
+    }
+   ],
+   "shots": [
+    {
+     "file": "shot-0.jpg",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/webb-tv/",
+     "reason": "ny sida"
+    },
+    {
+     "file": "shot-1.jpg",
+     "step": 19,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-kommuners-och-regioners-grundlaggande_hec320261125f%C3%B6u5/",
+     "reason": "fynd"
+    },
+    {
+     "file": "shot-2.jpg",
+     "step": 20,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-kommuners-och-regioners-grundlaggande_hec320261125f%C3%B6u5/",
+     "reason": "ny sida"
+    }
+   ],
+   "video": "video.mp4",
+   "trace": "sv-webb-tv__pixel-7__26112909.zip",
+   "replay": "node kaos.mjs --page \"/sv/webb-tv/\" --device \"Pixel 7\" --seed 26112909 --actions 20",
+   "kind": "fast"
+  },
+  {
+   "id": "sv-sa-funkar-riksdagen-ordbok__iphone-14__26112910",
+   "page": "/sv/sa-funkar-riksdagen/ordbok/",
+   "startUrl": "https://www.riksdagen.se/sv/sa-funkar-riksdagen/ordbok/",
+   "device": "iPhone 14",
+   "browser": "webkit",
+   "viewport": {
+    "width": 390,
+    "height": 664
+   },
+   "seed": 26112910,
+   "durationMs": 6598,
+   "steps": [
+    {
+     "i": 1,
+     "t": 3822,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "clicker",
+     "action": "click",
+     "x": 194,
+     "y": 491,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 2,
+     "t": 3975,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 21882
+    },
+    {
+     "i": 3,
+     "t": 4110,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 43,
+     "y": 367,
+     "target": {
+      "tag": "h3",
+      "role": null,
+      "name": "Följdmotion",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 4,
+     "t": 4166,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "typer",
+     "action": "tangent \"±\"",
+     "key": "±",
+     "x": 177,
+     "y": 545,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "A Acklamation När ett beslut fattas utan omröstning. När kammaren ska fatta besl",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 5,
+     "t": 4302,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 13,
+     "y": 531,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Ordbok I riksdagen används många svåra ord och förkortningar. Ordboken förklarar",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 6,
+     "t": 4312,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 276,
+     "y": 619,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "A Acklamation När ett beslut fattas utan omröstning. När kammaren ska fatta besl",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 7,
+     "t": 4355,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 55761
+    },
+    {
+     "i": 8,
+     "t": 4424,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "clicker",
+     "action": "click",
+     "x": 189,
+     "y": 316,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Grupp som vid behov kan ersätta riksdagen i krig eller vid fara för krig.",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 9,
+     "t": 4482,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 290,
+     "y": 159,
+     "target": {
+      "tag": "h3",
+      "role": null,
+      "name": "Riksdagsval",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 10,
+     "t": 4561,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 113,
+     "y": 371,
+     "target": {
+      "tag": "a",
+      "role": "link",
+      "name": "Riksdagens historia",
+      "id": null,
+      "href": "https://www.riksdagen.se/sv/sa-fungerar-riksdagen/riksdagens-historia/",
+      "interactive": true
+     }
+    },
+    {
+     "i": 11,
+     "t": 4676,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 56,
+     "y": 549,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Utskottens sammanträden hålls vanligen bakom stängda dörrar men kammarens samman",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 12,
+     "t": 4741,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 54910
+    },
+    {
+     "i": 13,
+     "t": 4796,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 74034
+    },
+    {
+     "i": 14,
+     "t": 4889,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 39,
+     "y": 121,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Varje år i februari debatterar riksdagen Sveriges förhållande till andra länder.",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 15,
+     "t": 4973,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 237,
+     "y": 475,
+     "target": {
+      "tag": "h4",
+      "role": null,
+      "name": "Se också:",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 16,
+     "t": 5021,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "clicker",
+     "action": "click",
+     "x": 218,
+     "y": 373,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "A Acklamation När ett beslut fattas utan omröstning. När kammaren ska fatta besl",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 17,
+     "t": 5024,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 53,
+     "y": 567,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Ibland blir det inte som regeringen och riksdagen planerat. En myndighet kanske ",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 18,
+     "t": 5077,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 11563
+    },
+    {
+     "i": 19,
+     "t": 5662,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "clicker",
+     "action": "click",
+     "x": 365,
+     "y": 266,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "A Acklamation När ett beslut fattas utan omröstning. När kammaren ska fatta besl",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 20,
+     "t": 5896,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "clicker",
+     "action": "click",
+     "x": 308,
+     "y": 535,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "A Acklamation När ett beslut fattas utan omröstning. När kammaren ska fatta besl",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    }
+   ],
+   "findings": [
+    {
+     "type": "react-hydrering",
+     "severity": "medel",
+     "message": "Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "t": 3644,
+     "stack": "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at reportError (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:39904)\n    at f (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:194574)\n    at iT (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:135075)\n    at i_ (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:132980)\n    at iu (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:118966)\n    at io (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:117412)\n    at iX (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:139205)\n    at R (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:3084)",
+     "shot": "shot-1.jpg"
+    }
+   ],
+   "shots": [
+    {
+     "file": "shot-0.jpg",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "reason": "ny sida"
+    },
+    {
+     "file": "shot-1.jpg",
+     "step": 18,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "reason": "fynd"
+    },
+    {
+     "file": "shot-2.jpg",
+     "step": 18,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "reason": "ny sida"
+    }
+   ],
+   "video": "video.mp4",
+   "trace": "sv-sa-funkar-riksdagen-ordbok__iphone-14__26112910.zip",
+   "replay": "node kaos.mjs --page \"/sv/sa-funkar-riksdagen/ordbok/\" --device \"iPhone 14\" --seed 26112910 --actions 20",
+   "kind": "fast"
+  },
+  {
+   "id": "sv-sa-funkar-riksdagen-ordbok__pixel-7__26112911",
+   "page": "/sv/sa-funkar-riksdagen/ordbok/",
+   "startUrl": "https://www.riksdagen.se/sv/sa-funkar-riksdagen/ordbok/",
+   "device": "Pixel 7",
+   "browser": "chromium",
+   "viewport": {
+    "width": 412,
+    "height": 839
+   },
+   "seed": 26112911,
+   "durationMs": 5093,
+   "steps": [
+    {
+     "i": 1,
+     "t": 2522,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "i": 2,
+     "t": 2645,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "i": 3,
+     "t": 2896,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 89,
+     "y": 581,
+     "target": {
+      "tag": "a",
+      "role": "link",
+      "name": "L",
+      "id": null,
+      "href": "#l-11",
+      "interactive": true
+     }
+    },
+    {
+     "i": 4,
+     "t": 2956,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "clicker",
+     "action": "click",
+     "x": 281,
+     "y": 684,
+     "target": {
+      "tag": "ul",
+      "role": null,
+      "name": "A B C D E F G H I J K L M N O P Q R S T U V X Y Z Å Ä Ö",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 5,
+     "t": 3017,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 3,
+     "y": 3,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Sök Meny",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 6,
+     "t": 3200,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 67,
+     "y": 675,
+     "target": {
+      "tag": "a",
+      "role": "link",
+      "name": "U",
+      "id": null,
+      "href": "#u-20",
+      "interactive": true
+     }
+    },
+    {
+     "i": 7,
+     "t": 3264,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "clicker",
+     "action": "click",
+     "x": 236,
+     "y": 716,
+     "target": {
+      "tag": "ul",
+      "role": null,
+      "name": "A B C D E F G H I J K L M N O P Q R S T U V X Y Z Å Ä Ö",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 8,
+     "t": 3322,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "clicker",
+     "action": "click",
+     "x": 363,
+     "y": 756,
+     "target": {
+      "tag": "nav",
+      "role": null,
+      "name": "Innehåll på sidan A B C D E F G H I J K L M N O P Q R S T U V X Y Z Å Ä Ö",
+      "id": "skiplink-page-navigation",
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 9,
+     "t": 3366,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 221,
+     "y": 320,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "I riksdagen används många svåra ord och förkortningar. Ordboken förklarar de van",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 10,
+     "t": 3415,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 75,
+     "y": 269,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "I riksdagen används många svåra ord och förkortningar. Ordboken förklarar de van",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 11,
+     "t": 3443,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 61379
+    },
+    {
+     "i": 12,
+     "t": 3512,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 16832
+    },
+    {
+     "i": 13,
+     "t": 3520,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 164,
+     "y": 384,
+     "target": {
+      "tag": "a",
+      "role": "link",
+      "name": "M",
+      "id": null,
+      "href": "#m-12",
+      "interactive": true
+     }
+    },
+    {
+     "i": 14,
+     "t": 3573,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "clicker",
+     "action": "click",
+     "x": 229,
+     "y": 300,
+     "target": {
+      "tag": "ul",
+      "role": null,
+      "name": "A B C D E F G H I J K L M N O P Q R S T U V X Y Z Å Ä Ö",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 15,
+     "t": 3633,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "clicker",
+     "action": "click",
+     "x": 363,
+     "y": 750,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "När kammaren ska fatta beslut i ett ärende frågar talmannen om kammaren säger ja",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 16,
+     "t": 3778,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 105,
+     "y": 245,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Val till riksdagen, landstingsfullmäktige och kommunfullmäktige hålls i hela lan",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 17,
+     "t": 3821,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "clicker",
+     "action": "click",
+     "x": 149,
+     "y": 318,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "En ledamot kan avstå från att rösta om ett förslag. Han eller hon röstar då vark",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 18,
+     "t": 3889,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 392,
+     "y": 109,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Ordbok I riksdagen används många svåra ord och förkortningar. Ordboken förklarar",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 19,
+     "t": 4139,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "clicker",
+     "action": "click",
+     "x": 325,
+     "y": 320,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Motion",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 20,
+     "t": 4296,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "clicker",
+     "action": "click",
+     "x": 159,
+     "y": 771,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "A Acklamation När ett beslut fattas utan omröstning. När kammaren ska fatta besl",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    }
+   ],
+   "findings": [
+    {
+     "type": "react-hydrering",
+     "severity": "medel",
+     "message": "Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "t": 2513,
+     "stack": "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at rR (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:39899)\n    at rO (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:41267)\n    at https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:124237\n    at ik (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:129114)\n    at ib (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:120904)\n    at https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:120688\n    at iv (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:120696)\n    at io (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:116071)\n    at iX (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:139203)\n    at MessagePort.R (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:3083)",
+     "shot": "shot-1.jpg"
+    }
+   ],
+   "shots": [
+    {
+     "file": "shot-0.jpg",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "reason": "ny sida"
+    },
+    {
+     "file": "shot-1.jpg",
+     "step": 18,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "reason": "fynd"
+    },
+    {
+     "file": "shot-2.jpg",
+     "step": 18,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "reason": "ny sida"
+    }
+   ],
+   "video": "video.mp4",
+   "trace": "sv-sa-funkar-riksdagen-ordbok__pixel-7__26112911.zip",
+   "replay": "node kaos.mjs --page \"/sv/sa-funkar-riksdagen/ordbok/\" --device \"Pixel 7\" --seed 26112911 --actions 20",
+   "kind": "fast"
+  },
+  {
+   "id": "sv-kontakt-och-besok-arbeta-hos-oss-lediga-jobb-annons-supporttekniker-till-riksdagsforvaltningens-992__iphone-14__26112912",
+   "page": "/sv/kontakt-och-besok/arbeta-hos-oss/lediga-jobb/annons/supporttekniker-till-riksdagsforvaltningens_992/",
+   "startUrl": "https://www.riksdagen.se/sv/kontakt-och-besok/arbeta-hos-oss/lediga-jobb/annons/supporttekniker-till-riksdagsforvaltningens_992/",
+   "device": "iPhone 14",
+   "browser": "webkit",
+   "viewport": {
+    "width": 390,
+    "height": 664
+   },
+   "seed": 26112912,
+   "durationMs": 5969,
+   "steps": [
+    {
+     "i": 1,
+     "t": 3301,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/arbeta-hos-oss/lediga-jobb/annons/supporttekniker-till-riksdagsforvaltningens_992/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 137,
+     "y": 655,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 2,
+     "t": 3438,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/arbeta-hos-oss/lediga-jobb/annons/supporttekniker-till-riksdagsforvaltningens_992/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 358,
+     "y": 468,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Riksdagsförvaltningen är en myndighet som har till uppgift att underlätta riksda",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 3,
+     "t": 3559,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/arbeta-hos-oss/lediga-jobb/annons/supporttekniker-till-riksdagsforvaltningens_992/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 325
+    },
+    {
+     "i": 4,
+     "t": 3757,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/arbeta-hos-oss/lediga-jobb/annons/supporttekniker-till-riksdagsforvaltningens_992/",
+     "type": "typer",
+     "action": "tangent \"-\"",
+     "key": "-",
+     "x": 241,
+     "y": 405,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Riksdagsförvaltningen är en myndighet som har till uppgift att underlätta riksda",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 5,
+     "t": 3954,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/arbeta-hos-oss/lediga-jobb/annons/supporttekniker-till-riksdagsforvaltningens_992/",
+     "type": "clicker",
+     "action": "click",
+     "x": 278,
+     "y": 291,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Riksdagsförvaltningen är en myndighet som har till uppgift att underlätta riksda",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 6,
+     "t": 4014,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/arbeta-hos-oss/lediga-jobb/annons/supporttekniker-till-riksdagsforvaltningens_992/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 62,
+     "y": 332,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Riksdagsförvaltningen är en myndighet som har till uppgift att underlätta riksda",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 7,
+     "t": 4096,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/arbeta-hos-oss/lediga-jobb/annons/supporttekniker-till-riksdagsforvaltningens_992/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 257,
+     "y": 141,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Riksdagsförvaltningen är en myndighet som har till uppgift att underlätta riksda",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 8,
+     "t": 4191,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/arbeta-hos-oss/lediga-jobb/annons/supporttekniker-till-riksdagsforvaltningens_992/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 335,
+     "y": 610,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Som supporttekniker är du it-avdelningens kontakt gentemot våra användare. Du mö",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 9,
+     "t": 4212,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/arbeta-hos-oss/lediga-jobb/annons/supporttekniker-till-riksdagsforvaltningens_992/",
+     "type": "clicker",
+     "action": "click",
+     "x": 284,
+     "y": 610,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Som supporttekniker är du it-avdelningens kontakt gentemot våra användare. Du mö",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 10,
+     "t": 4262,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/arbeta-hos-oss/lediga-jobb/annons/supporttekniker-till-riksdagsforvaltningens_992/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 4815
+    },
+    {
+     "i": 11,
+     "t": 4336,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/arbeta-hos-oss/lediga-jobb/annons/supporttekniker-till-riksdagsforvaltningens_992/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 1157
+    },
+    {
+     "i": 12,
+     "t": 4418,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/arbeta-hos-oss/lediga-jobb/annons/supporttekniker-till-riksdagsforvaltningens_992/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 201,
+     "y": 131,
+     "target": {
+      "tag": "ul",
+      "role": null,
+      "name": "gymnasieutbildning eller motsvarande flerårig erfarenhet av it-support/servicede",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 13,
+     "t": 4464,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/arbeta-hos-oss/lediga-jobb/annons/supporttekniker-till-riksdagsforvaltningens_992/",
+     "type": "clicker",
+     "action": "click",
+     "x": 147,
+     "y": 364,
+     "target": {
+      "tag": "li",
+      "role": null,
+      "name": "flerårig erfarenhet av it-support/servicedeskverksamhet",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 14,
+     "t": 4780,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/arbeta-hos-oss/lediga-jobb/annons/supporttekniker-till-riksdagsforvaltningens_992/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 361,
+     "y": 611,
+     "target": {
+      "tag": "a",
+      "role": "link",
+      "name": "Till toppen",
+      "id": null,
+      "href": "#top",
+      "interactive": true
+     }
+    },
+    {
+     "i": 15,
+     "t": 4801,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/arbeta-hos-oss/lediga-jobb/annons/supporttekniker-till-riksdagsforvaltningens_992/",
+     "type": "typer",
+     "action": "tangent \"R\"",
+     "key": "R",
+     "x": 58,
+     "y": 126,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Du registrerar och kategoriserar ärenden och hjälper till att lösa våra användar",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 16,
+     "t": 4851,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/arbeta-hos-oss/lediga-jobb/annons/supporttekniker-till-riksdagsforvaltningens_992/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 6567
+    },
+    {
+     "i": 17,
+     "t": 4873,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/arbeta-hos-oss/lediga-jobb/annons/supporttekniker-till-riksdagsforvaltningens_992/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 349,
+     "y": 134,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Riksdagsförvaltningen är en myndighet som har till uppgift att underlätta riksda",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 18,
+     "t": 4913,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/arbeta-hos-oss/lediga-jobb/annons/supporttekniker-till-riksdagsforvaltningens_992/",
+     "type": "typer",
+     "action": "tangent \"\u000e\"",
+     "key": "\u000e",
+     "x": 280,
+     "y": 535,
+     "target": {
+      "tag": "span",
+      "role": null,
+      "name": "Individuell lönesättning tillämpas i enlighet med de centrala kollektivavtalen R",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 19,
+     "t": 4928,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/arbeta-hos-oss/lediga-jobb/annons/supporttekniker-till-riksdagsforvaltningens_992/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 211,
+     "y": 82,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Vi jobbar kompetensbaserat i hela processen och är måna om en inkluderande, rätt",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 20,
+     "t": 5038,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/arbeta-hos-oss/lediga-jobb/annons/supporttekniker-till-riksdagsforvaltningens_992/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 82,
+     "y": 572,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Kontakt Växel 08-786 40 00 Faktafrågor om riksdagen och EU Riksdagsinformation 0",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 21,
+     "t": 5110,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/arbeta-hos-oss/lediga-jobb/annons/supporttekniker-till-riksdagsforvaltningens_992/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 260,
+     "y": 411,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "För dig som vill bevaka arbetet i kammaren och utskotten finns det flera olika s",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 22,
+     "t": 5113,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/arbeta-hos-oss/lediga-jobb/annons/supporttekniker-till-riksdagsforvaltningens_992/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 65,
+     "y": 488,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Kontakt Växel 08-786 40 00 Faktafrågor om riksdagen och EU Riksdagsinformation 0",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    }
+   ],
+   "findings": [
+    {
+     "type": "react-hydrering",
+     "severity": "medel",
+     "message": "Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/arbeta-hos-oss/lediga-jobb/annons/supporttekniker-till-riksdagsforvaltningens_992/",
+     "t": 3158,
+     "stack": "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at reportError (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:39904)\n    at f (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:194574)\n    at iT (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:135075)\n    at i_ (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:132980)\n    at iu (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:118966)\n    at io (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:117412)\n    at iX (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:139205)\n    at R (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:3084)",
+     "shot": "shot-1.jpg"
+    }
+   ],
+   "shots": [
+    {
+     "file": "shot-0.jpg",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/arbeta-hos-oss/lediga-jobb/annons/supporttekniker-till-riksdagsforvaltningens_992/",
+     "reason": "ny sida"
+    },
+    {
+     "file": "shot-1.jpg",
+     "step": 13,
+     "url": "https://www.riksdagen.se/sv/kontakt-och-besok/arbeta-hos-oss/lediga-jobb/annons/supporttekniker-till-riksdagsforvaltningens_992/",
+     "reason": "fynd"
+    }
+   ],
+   "video": "video.mp4",
+   "trace": "sv-kontakt-och-besok-arbeta-hos-oss-lediga-jobb-annons-supporttekniker-till-riksdagsforvaltningens-992__iphone-14__26112912.zip",
+   "replay": "node kaos.mjs --page \"/sv/kontakt-och-besok/arbeta-hos-oss/lediga-jobb/annons/supporttekniker-till-riksdagsforvaltningens_992/\" --device \"iPhone 14\" --seed 26112912 --actions 20",
+   "kind": "slump"
+  },
+  {
+   "id": "sv-webb-tv-video-debatt-om-forslag-svenskt-deltagande-i-europeiska-unionens-marina-h401uf-c3-b6u5__pixel-7__26112913",
+   "page": "/sv/webb-tv/video/debatt-om-forslag/svenskt-deltagande-i-europeiska-unionens-marina_h401uf%C3%B6u5/",
+   "startUrl": "https://www.riksdagen.se/sv/webb-tv/video/debatt-om-forslag/svenskt-deltagande-i-europeiska-unionens-marina_h401uf%C3%B6u5/",
+   "device": "Pixel 7",
+   "browser": "chromium",
+   "viewport": {
+    "width": 412,
+    "height": 839
+   },
+   "seed": 26112913,
+   "durationMs": 4553,
+   "steps": [
+    {
+     "i": 1,
+     "t": 2139,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/debatt-om-forslag/svenskt-deltagande-i-europeiska-unionens-marina_h401uf%C3%B6u5/",
+     "type": "typer",
+     "action": "tangent \"¹\"",
+     "key": "¹",
+     "x": 327,
+     "y": 492,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 2,
+     "t": 2260,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/debatt-om-forslag/svenskt-deltagande-i-europeiska-unionens-marina_h401uf%C3%B6u5/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "i": 3,
+     "t": 2321,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/debatt-om-forslag/svenskt-deltagande-i-europeiska-unionens-marina_h401uf%C3%B6u5/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 304,
+     "y": 365,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 4,
+     "t": 2380,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/debatt-om-forslag/svenskt-deltagande-i-europeiska-unionens-marina_h401uf%C3%B6u5/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 10,
+     "y": 589,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 5,
+     "t": 2382,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/debatt-om-forslag/svenskt-deltagande-i-europeiska-unionens-marina_h401uf%C3%B6u5/",
+     "type": "clicker",
+     "action": "click",
+     "x": 199,
+     "y": 450,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 6,
+     "t": 2494,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/debatt-om-forslag/svenskt-deltagande-i-europeiska-unionens-marina_h401uf%C3%B6u5/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 94,
+     "y": 24,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 7,
+     "t": 2503,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/debatt-om-forslag/svenskt-deltagande-i-europeiska-unionens-marina_h401uf%C3%B6u5/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 253,
+     "y": 271,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 8,
+     "t": 2564,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/debatt-om-forslag/svenskt-deltagande-i-europeiska-unionens-marina_h401uf%C3%B6u5/",
+     "type": "typer",
+     "action": "tangent \"¦\"",
+     "key": "¦",
+     "x": 10,
+     "y": 458,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 9,
+     "t": 2624,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/debatt-om-forslag/svenskt-deltagande-i-europeiska-unionens-marina_h401uf%C3%B6u5/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "i": 10,
+     "t": 2977,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/debatt-om-forslag/svenskt-deltagande-i-europeiska-unionens-marina_h401uf%C3%B6u5/",
+     "type": "typer",
+     "action": "tangent \"\"",
+     "key": "",
+     "x": 95,
+     "y": 174,
+     "target": {
+      "tag": "span",
+      "role": null,
+      "name": "Svenskt deltagande i Europeiska unionens marina operation (Atalanta) (Debatt om ",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 11,
+     "t": 3043,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/debatt-om-forslag/svenskt-deltagande-i-europeiska-unionens-marina_h401uf%C3%B6u5/",
+     "type": "clicker",
+     "action": "click",
+     "x": 27,
+     "y": 384,
+     "target": {
+      "tag": "h1",
+      "role": null,
+      "name": "Svenskt deltagande i Europeiska unionens marina operation (Atalanta)",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 12,
+     "t": 3104,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/debatt-om-forslag/svenskt-deltagande-i-europeiska-unionens-marina_h401uf%C3%B6u5/",
+     "type": "formFiller",
+     "action": "input # in",
+     "value": "#",
+     "target": {
+      "tag": "input",
+      "role": "textbox",
+      "name": "",
+      "id": "input-copy-code",
+      "href": null,
+      "interactive": true
+     },
+     "x": 206,
+     "y": 1425
+    },
+    {
+     "i": 13,
+     "t": 3168,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/debatt-om-forslag/svenskt-deltagande-i-europeiska-unionens-marina_h401uf%C3%B6u5/",
+     "type": "clicker",
+     "action": "click",
+     "x": 28,
+     "y": 263,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Debatt om förslag 8 juni 2017 24 minuter 56 sekunder",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 14,
+     "t": 3230,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/debatt-om-forslag/svenskt-deltagande-i-europeiska-unionens-marina_h401uf%C3%B6u5/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 169,
+     "y": 81,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 15,
+     "t": 3236,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/debatt-om-forslag/svenskt-deltagande-i-europeiska-unionens-marina_h401uf%C3%B6u5/",
+     "type": "clicker",
+     "action": "click",
+     "x": 8,
+     "y": 489,
+     "target": {
+      "tag": "img",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 16,
+     "t": 3444,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/debatt-om-forslag/svenskt-deltagande-i-europeiska-unionens-marina_h401uf%C3%B6u5/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 213,
+     "y": 582,
+     "target": {
+      "tag": "video",
+      "role": null,
+      "name": "",
+      "id": "vjs_video_3_html5_api",
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 17,
+     "t": 3477,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/debatt-om-forslag/svenskt-deltagande-i-europeiska-unionens-marina_h401uf%C3%B6u5/",
+     "type": "clicker",
+     "action": "click",
+     "x": 133,
+     "y": 659,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Laddad: 0%",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 18,
+     "t": 3538,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/debatt-om-forslag/svenskt-deltagande-i-europeiska-unionens-marina_h401uf%C3%B6u5/",
+     "type": "typer",
+     "action": "tangent \"¹\"",
+     "key": "¹",
+     "x": 342,
+     "y": 729,
+     "target": {
+      "tag": "h2",
+      "role": null,
+      "name": "Anförandelista",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 19,
+     "t": 3809,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/debatt-om-forslag/svenskt-deltagande-i-europeiska-unionens-marina_h401uf%C3%B6u5/",
+     "type": "formFiller",
+     "action": "input {\"width\":\"100%\",\"height\":\"100%\"} in",
+     "value": "{\"width\":\"100%\",\"height\":\"100%\"}",
+     "target": {
+      "tag": "select",
+      "role": "combobox",
+      "name": "Välj storlek",
+      "id": "embed-size-selection",
+      "href": null,
+      "interactive": true
+     },
+     "x": 206,
+     "y": 1331
+    },
+    {
+     "i": 20,
+     "t": 3870,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/debatt-om-forslag/svenskt-deltagande-i-europeiska-unionens-marina_h401uf%C3%B6u5/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 1633
+    },
+    {
+     "i": 21,
+     "t": 3912,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/debatt-om-forslag/svenskt-deltagande-i-europeiska-unionens-marina_h401uf%C3%B6u5/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 360,
+     "y": 590,
+     "target": {
+      "tag": "video",
+      "role": null,
+      "name": "",
+      "id": "vjs_video_3_html5_api",
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 22,
+     "t": 4012,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/debatt-om-forslag/svenskt-deltagande-i-europeiska-unionens-marina_h401uf%C3%B6u5/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 308,
+     "y": 69,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Svenskt deltagande i Europeiska unionens marina operation (Atalanta) Debatt om f",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    }
+   ],
+   "findings": [
+    {
+     "type": "react-hydrering",
+     "severity": "medel",
+     "message": "Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/debatt-om-forslag/svenskt-deltagande-i-europeiska-unionens-marina_h401uf%C3%B6u5/",
+     "t": 2133,
+     "stack": "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at rR (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:39899)\n    at rO (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:41267)\n    at https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:124237\n    at ik (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:129114)\n    at ib (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:120904)\n    at https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:120688\n    at iv (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:120696)\n    at io (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:116071)\n    at iX (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:139203)\n    at MessagePort.R (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:3083)",
+     "shot": "shot-1.jpg"
+    }
+   ],
+   "shots": [
+    {
+     "file": "shot-0.jpg",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/debatt-om-forslag/svenskt-deltagande-i-europeiska-unionens-marina_h401uf%C3%B6u5/",
+     "reason": "ny sida"
+    },
+    {
+     "file": "shot-1.jpg",
+     "step": 18,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/debatt-om-forslag/svenskt-deltagande-i-europeiska-unionens-marina_h401uf%C3%B6u5/",
+     "reason": "fynd"
+    },
+    {
+     "file": "shot-2.jpg",
+     "step": 18,
+     "url": "https://www.riksdagen.se/sv/webb-tv/video/debatt-om-forslag/svenskt-deltagande-i-europeiska-unionens-marina_h401uf%C3%B6u5/",
+     "reason": "ny sida"
+    }
+   ],
+   "video": "video.mp4",
+   "trace": "sv-webb-tv-video-debatt-om-forslag-svenskt-deltagande-i-europeiska-unionens-marina-h401uf-c3-b6u5__pixel-7__26112913.zip",
+   "replay": "node kaos.mjs --page \"/sv/webb-tv/video/debatt-om-forslag/svenskt-deltagande-i-europeiska-unionens-marina_h401uf%C3%B6u5/\" --device \"Pixel 7\" --seed 26112913 --actions 20",
+   "kind": "slump"
+  },
+  {
+   "id": "sv-ledamoter-och-partier-ledamot-greger-tidlund-949ae3d9-eec1-4804-a0da-5c2a3ada8097__iphone-14__26112914",
+   "page": "/sv/ledamoter-och-partier/ledamot/greger-tidlund_949ae3d9-eec1-4804-a0da-5c2a3ada8097/",
+   "startUrl": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/greger-tidlund_949ae3d9-eec1-4804-a0da-5c2a3ada8097/",
+   "device": "iPhone 14",
+   "browser": "webkit",
+   "viewport": {
+    "width": 390,
+    "height": 664
+   },
+   "seed": 26112914,
+   "durationMs": 5725,
+   "steps": [
+    {
+     "i": 1,
+     "t": 3299,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/greger-tidlund_949ae3d9-eec1-4804-a0da-5c2a3ada8097/",
+     "type": "clicker",
+     "action": "click",
+     "x": 375,
+     "y": 338,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 2,
+     "t": 3360,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/greger-tidlund_949ae3d9-eec1-4804-a0da-5c2a3ada8097/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 150,
+     "y": 609,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 3,
+     "t": 3746,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/greger-tidlund_949ae3d9-eec1-4804-a0da-5c2a3ada8097/",
+     "type": "clicker",
+     "action": "click",
+     "x": 67,
+     "y": 202,
+     "target": {
+      "tag": "img",
+      "role": null,
+      "name": "Greger Tidlund (S)",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 4,
+     "t": 3791,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/greger-tidlund_949ae3d9-eec1-4804-a0da-5c2a3ada8097/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 383,
+     "y": 240,
+     "target": {
+      "tag": "main",
+      "role": null,
+      "name": "Ladda ner högupplöst bild , Greger Tidlund (S) Greger Tidlund (S) Tidigare ersät",
+      "id": "content",
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 5,
+     "t": 3871,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/greger-tidlund_949ae3d9-eec1-4804-a0da-5c2a3ada8097/",
+     "type": "clicker",
+     "action": "click",
+     "x": 15,
+     "y": 654,
+     "target": {
+      "tag": "main",
+      "role": null,
+      "name": "Ladda ner högupplöst bild , Greger Tidlund (S) Greger Tidlund (S) Tidigare ersät",
+      "id": "content",
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 6,
+     "t": 4058,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/greger-tidlund_949ae3d9-eec1-4804-a0da-5c2a3ada8097/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 1219
+    },
+    {
+     "i": 7,
+     "t": 4251,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/greger-tidlund_949ae3d9-eec1-4804-a0da-5c2a3ada8097/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 10,
+     "y": 385,
+     "target": {
+      "tag": "main",
+      "role": null,
+      "name": "Ladda ner högupplöst bild , Greger Tidlund (S) Greger Tidlund (S) Tidigare ersät",
+      "id": "content",
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 8,
+     "t": 4259,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/greger-tidlund_949ae3d9-eec1-4804-a0da-5c2a3ada8097/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 106,
+     "y": 448,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "den 28 april Interpellation 2009/10:343 Kommunernas ekonomi av Greger Tidlund (s",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 9,
+     "t": 4322,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/greger-tidlund_949ae3d9-eec1-4804-a0da-5c2a3ada8097/",
+     "type": "clicker",
+     "action": "click",
+     "x": 136,
+     "y": 46,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Här hittar du det ledamoten har sagt och gjort i riksdagen. Det kan gälla motion",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 10,
+     "t": 4388,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/greger-tidlund_949ae3d9-eec1-4804-a0da-5c2a3ada8097/",
+     "type": "clicker",
+     "action": "click",
+     "x": 366,
+     "y": 539,
+     "target": {
+      "tag": "li",
+      "role": null,
+      "name": "Webb-tv interpellationsdebatt: Kommunernas ekonomi",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 11,
+     "t": 4451,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/greger-tidlund_949ae3d9-eec1-4804-a0da-5c2a3ada8097/",
+     "type": "clicker",
+     "action": "click",
+     "x": 323,
+     "y": 155,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Sagt och gjort Här hittar du det ledamoten har sagt och gjort i riksdagen. Det k",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 12,
+     "t": 4579,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/greger-tidlund_949ae3d9-eec1-4804-a0da-5c2a3ada8097/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 33,
+     "y": 416,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "den 28 april Interpellation 2009/10:343 Kommunernas ekonomi av Greger Tidlund (s",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 13,
+     "t": 4581,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/greger-tidlund_949ae3d9-eec1-4804-a0da-5c2a3ada8097/",
+     "type": "clicker",
+     "action": "click",
+     "x": 297,
+     "y": 629,
+     "target": {
+      "tag": "ul",
+      "role": null,
+      "name": "Kommunernas ekonomi Interpellation 2009/10:343 av Tidlund, Greger (s) den 28 apr",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 14,
+     "t": 4652,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/greger-tidlund_949ae3d9-eec1-4804-a0da-5c2a3ada8097/",
+     "type": "clicker",
+     "action": "click",
+     "x": 54,
+     "y": 653,
+     "target": {
+      "tag": "h3",
+      "role": null,
+      "name": "med anledning av skr. 2009/10:195 Redovisning av skatteutgifter 2010",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 15,
+     "t": 4712,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/greger-tidlund_949ae3d9-eec1-4804-a0da-5c2a3ada8097/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 1172
+    },
+    {
+     "i": 16,
+     "t": 4814,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/greger-tidlund_949ae3d9-eec1-4804-a0da-5c2a3ada8097/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 21,
+     "y": 406,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "den 28 april Interpellation 2009/10:343 Kommunernas ekonomi av Greger Tidlund (s",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 17,
+     "t": 4881,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/greger-tidlund_949ae3d9-eec1-4804-a0da-5c2a3ada8097/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 169,
+     "y": 488,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "den 28 april Interpellation 2009/10:343 Kommunernas ekonomi av Greger Tidlund (s",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 18,
+     "t": 4966,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/greger-tidlund_949ae3d9-eec1-4804-a0da-5c2a3ada8097/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 128,
+     "y": 487,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "den 28 april Interpellation 2009/10:343 Kommunernas ekonomi av Greger Tidlund (s",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 19,
+     "t": 5009,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/greger-tidlund_949ae3d9-eec1-4804-a0da-5c2a3ada8097/",
+     "type": "clicker",
+     "action": "click",
+     "x": 33,
+     "y": 146,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Här hittar du det ledamoten har sagt och gjort i riksdagen. Det kan gälla motion",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 20,
+     "t": 5063,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/greger-tidlund_949ae3d9-eec1-4804-a0da-5c2a3ada8097/",
+     "type": "typer",
+     "action": "tangent \"ü\"",
+     "key": "ü",
+     "x": 102,
+     "y": 178,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Sagt och gjort Här hittar du det ledamoten har sagt och gjort i riksdagen. Det k",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 21,
+     "t": 5098,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/greger-tidlund_949ae3d9-eec1-4804-a0da-5c2a3ada8097/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 284,
+     "y": 403,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "den 28 april Interpellation 2009/10:343 Kommunernas ekonomi av Greger Tidlund (s",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 22,
+     "t": 5131,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/greger-tidlund_949ae3d9-eec1-4804-a0da-5c2a3ada8097/",
+     "type": "clicker",
+     "action": "click",
+     "x": 200,
+     "y": 104,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Här hittar du det ledamoten har sagt och gjort i riksdagen. Det kan gälla motion",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    }
+   ],
+   "findings": [
+    {
+     "type": "react-hydrering",
+     "severity": "medel",
+     "message": "Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/greger-tidlund_949ae3d9-eec1-4804-a0da-5c2a3ada8097/",
+     "t": 3099,
+     "stack": "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at reportError (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:39904)\n    at f (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:194574)\n    at iT (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:135075)\n    at i_ (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:132980)\n    at iu (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:118966)\n    at io (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:117412)\n    at iX (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:139205)\n    at R (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:3084)",
+     "shot": "shot-1.jpg"
+    }
+   ],
+   "shots": [
+    {
+     "file": "shot-0.jpg",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/greger-tidlund_949ae3d9-eec1-4804-a0da-5c2a3ada8097/",
+     "reason": "ny sida"
+    },
+    {
+     "file": "shot-1.jpg",
+     "step": 17,
+     "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/greger-tidlund_949ae3d9-eec1-4804-a0da-5c2a3ada8097/",
+     "reason": "fynd"
+    }
+   ],
+   "video": "video.mp4",
+   "trace": "sv-ledamoter-och-partier-ledamot-greger-tidlund-949ae3d9-eec1-4804-a0da-5c2a3ada8097__iphone-14__26112914.zip",
+   "replay": "node kaos.mjs --page \"/sv/ledamoter-och-partier/ledamot/greger-tidlund_949ae3d9-eec1-4804-a0da-5c2a3ada8097/\" --device \"iPhone 14\" --seed 26112914 --actions 20",
+   "kind": "slump"
+  },
+  {
+   "id": "sv-lattlast-lattlast-om-eu-en-eu-lag-blir-till__pixel-7__26112915",
+   "page": "/sv/lattlast/lattlast-om-eu/en-eu-lag-blir-till/",
+   "startUrl": "https://www.riksdagen.se/sv/lattlast/lattlast-om-eu/en-eu-lag-blir-till/",
+   "device": "Pixel 7",
+   "browser": "chromium",
+   "viewport": {
+    "width": 412,
+    "height": 839
+   },
+   "seed": 26112915,
+   "durationMs": 4322,
+   "steps": [
+    {
+     "i": 1,
+     "t": 1900,
+     "url": "https://www.riksdagen.se/sv/lattlast/lattlast-om-eu/en-eu-lag-blir-till/",
+     "type": "typer",
+     "action": "tangent \"d\"",
+     "key": "d",
+     "x": 165,
+     "y": 448,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 2,
+     "t": 1961,
+     "url": "https://www.riksdagen.se/sv/lattlast/lattlast-om-eu/en-eu-lag-blir-till/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "i": 3,
+     "t": 2021,
+     "url": "https://www.riksdagen.se/sv/lattlast/lattlast-om-eu/en-eu-lag-blir-till/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "i": 4,
+     "t": 2082,
+     "url": "https://www.riksdagen.se/sv/lattlast/lattlast-om-eu/en-eu-lag-blir-till/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "i": 5,
+     "t": 2147,
+     "url": "https://www.riksdagen.se/sv/lattlast/lattlast-om-eu/en-eu-lag-blir-till/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2018
+    },
+    {
+     "i": 6,
+     "t": 2209,
+     "url": "https://www.riksdagen.se/sv/lattlast/lattlast-om-eu/en-eu-lag-blir-till/",
+     "type": "clicker",
+     "action": "click",
+     "x": 7,
+     "y": 833,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Lättläst: En EU-lag blir till Här kan du läsa om hur en EU-lag blir till. Du får",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 7,
+     "t": 2335,
+     "url": "https://www.riksdagen.se/sv/lattlast/lattlast-om-eu/en-eu-lag-blir-till/",
+     "type": "clicker",
+     "action": "click",
+     "x": 329,
+     "y": 466,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Lättläst: En EU-lag blir till Här kan du läsa om hur en EU-lag blir till. Du får",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 8,
+     "t": 2582,
+     "url": "https://www.riksdagen.se/sv/lattlast/lattlast-om-eu/en-eu-lag-blir-till/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 11
+    },
+    {
+     "i": 9,
+     "t": 2642,
+     "url": "https://www.riksdagen.se/sv/lattlast/lattlast-om-eu/en-eu-lag-blir-till/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 40,
+     "y": 377,
+     "target": {
+      "tag": "a",
+      "role": "link",
+      "name": "För lärare",
+      "id": null,
+      "href": "https://www.riksdagen.se/sv/kontakt-och-besok/for-larare/",
+      "interactive": true
+     }
+    },
+    {
+     "i": 10,
+     "t": 2643,
+     "url": "https://www.riksdagen.se/sv/lattlast/lattlast-om-eu/en-eu-lag-blir-till/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 875
+    },
+    {
+     "i": 11,
+     "t": 2704,
+     "url": "https://www.riksdagen.se/sv/lattlast/lattlast-om-eu/en-eu-lag-blir-till/",
+     "type": "clicker",
+     "action": "click",
+     "x": 14,
+     "y": 412,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Kontakt Växel 08-786 40 00 Faktafrågor om riksdagen och EU Riksdagsinformation 0",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 12,
+     "t": 2824,
+     "url": "https://www.riksdagen.se/sv/lattlast/lattlast-om-eu/en-eu-lag-blir-till/",
+     "type": "clicker",
+     "action": "click",
+     "x": 85,
+     "y": 194,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "All offentlig makt i Sverige utgår från folket och riksdagen är folkets främsta ",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 13,
+     "t": 2951,
+     "url": "https://www.riksdagen.se/sv/lattlast/lattlast-om-eu/en-eu-lag-blir-till/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 265,
+     "y": 162,
+     "target": {
+      "tag": "dd",
+      "role": null,
+      "name": "2 maj 2023",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 14,
+     "t": 2952,
+     "url": "https://www.riksdagen.se/sv/lattlast/lattlast-om-eu/en-eu-lag-blir-till/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 1642
+    },
+    {
+     "i": 15,
+     "t": 3003,
+     "url": "https://www.riksdagen.se/sv/lattlast/lattlast-om-eu/en-eu-lag-blir-till/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 222,
+     "y": 513,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Kontakt Växel 08-786 40 00 Faktafrågor om riksdagen och EU Riksdagsinformation 0",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 16,
+     "t": 3014,
+     "url": "https://www.riksdagen.se/sv/lattlast/lattlast-om-eu/en-eu-lag-blir-till/",
+     "type": "clicker",
+     "action": "click",
+     "x": 27,
+     "y": 506,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Kontakt Växel 08-786 40 00 Faktafrågor om riksdagen och EU Riksdagsinformation 0",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 17,
+     "t": 3074,
+     "url": "https://www.riksdagen.se/sv/lattlast/lattlast-om-eu/en-eu-lag-blir-till/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 110,
+     "y": 122,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "All offentlig makt i Sverige utgår från folket och riksdagen är folkets främsta ",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 18,
+     "t": 3491,
+     "url": "https://www.riksdagen.se/sv/lattlast/lattlast-om-eu/en-eu-lag-blir-till/",
+     "type": "clicker",
+     "action": "click",
+     "x": 325,
+     "y": 599,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Genvägar Arbeta hos oss Beställ och ladda ner För lärare Press Riksdagens öppna ",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 19,
+     "t": 3561,
+     "url": "https://www.riksdagen.se/sv/lattlast/lattlast-om-eu/en-eu-lag-blir-till/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2219
+    },
+    {
+     "i": 20,
+     "t": 3673,
+     "url": "https://www.riksdagen.se/sv/lattlast/lattlast-om-eu/en-eu-lag-blir-till/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 22,
+     "y": 500,
+     "target": {
+      "tag": "a",
+      "role": "link",
+      "name": "Riksdagens öppna data",
+      "id": null,
+      "href": "https://www.riksdagen.se/sv/dokument-och-lagar/riksdagens-oppna-data/",
+      "interactive": true
+     }
+    },
+    {
+     "i": 21,
+     "t": 3695,
+     "url": "https://www.riksdagen.se/sv/lattlast/lattlast-om-eu/en-eu-lag-blir-till/",
+     "type": "typer",
+     "action": "tangent \"ì\"",
+     "key": "ì",
+     "x": 332,
+     "y": 218,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Genvägar Arbeta hos oss Beställ och ladda ner För lärare Press Riksdagens öppna ",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 22,
+     "t": 3785,
+     "url": "https://www.riksdagen.se/sv/lattlast/lattlast-om-eu/en-eu-lag-blir-till/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 367,
+     "y": 659,
+     "target": {
+      "tag": "h1",
+      "role": null,
+      "name": "Prenumerera",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    }
+   ],
+   "findings": [
+    {
+     "type": "react-hydrering",
+     "severity": "medel",
+     "message": "Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/lattlast/lattlast-om-eu/en-eu-lag-blir-till/",
+     "t": 1892,
+     "stack": "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at rR (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:39899)\n    at rO (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:41267)\n    at https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:124237\n    at ik (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:129114)\n    at ib (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:120904)\n    at https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:120688\n    at iv (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:120696)\n    at io (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:116071)\n    at iX (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:139203)\n    at MessagePort.R (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:3083)",
+     "shot": "shot-1.jpg"
+    }
+   ],
+   "shots": [
+    {
+     "file": "shot-0.jpg",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/lattlast/lattlast-om-eu/en-eu-lag-blir-till/",
+     "reason": "ny sida"
+    },
+    {
+     "file": "shot-1.jpg",
+     "step": 17,
+     "url": "https://www.riksdagen.se/sv/lattlast/lattlast-om-eu/en-eu-lag-blir-till/",
+     "reason": "fynd"
+    },
+    {
+     "file": "shot-2.jpg",
+     "step": 17,
+     "url": "https://www.riksdagen.se/sv/lattlast/lattlast-om-eu/en-eu-lag-blir-till/",
+     "reason": "ny sida"
+    }
+   ],
+   "video": "video.mp4",
+   "trace": "sv-lattlast-lattlast-om-eu-en-eu-lag-blir-till__pixel-7__26112915.zip",
+   "replay": "node kaos.mjs --page \"/sv/lattlast/lattlast-om-eu/en-eu-lag-blir-till/\" --device \"Pixel 7\" --seed 26112915 --actions 20",
+   "kind": "slump"
+  },
+  {
+   "id": "sv-ordbok__iphone-14__26112916",
+   "page": "/sv/ordbok/",
+   "startUrl": "https://www.riksdagen.se/sv/ordbok/",
+   "device": "iPhone 14",
+   "browser": "webkit",
+   "viewport": {
+    "width": 390,
+    "height": 664
+   },
+   "seed": 26112916,
+   "durationMs": 6034,
+   "steps": [
+    {
+     "i": 1,
+     "t": 3155,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 233,
+     "y": 70,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 2,
+     "t": 3160,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 142,
+     "y": 132,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 3,
+     "t": 3419,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "typer",
+     "action": "tangent \"·\"",
+     "key": "·",
+     "x": 278,
+     "y": 264,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "I riksdagen används många svåra ord och förkortningar. Ordboken förklarar de van",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 4,
+     "t": 3483,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 37312
+    },
+    {
+     "i": 5,
+     "t": 3554,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "clicker",
+     "action": "click",
+     "x": 280,
+     "y": 208,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Kommittémotion",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 6,
+     "t": 3671,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 34,
+     "y": 4,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Ett parti eller ledamöter i riksdagen som inte ingår i regeringen anses traditio",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 7,
+     "t": 3993,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 63370
+    },
+    {
+     "i": 8,
+     "t": 4004,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 232,
+     "y": 47,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "A Acklamation När ett beslut fattas utan omröstning. När kammaren ska fatta besl",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 9,
+     "t": 4052,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 14852
+    },
+    {
+     "i": 10,
+     "t": 4185,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "typer",
+     "action": "tangent \"é\"",
+     "key": "é",
+     "x": 17,
+     "y": 455,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Ordbok I riksdagen används många svåra ord och förkortningar. Ordboken förklarar",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 11,
+     "t": 4249,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 225,
+     "y": 240,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Finansplanen är regeringens plan för den ekonomiska politiken och bedömningar av",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 12,
+     "t": 4251,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "clicker",
+     "action": "click",
+     "x": 249,
+     "y": 271,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Finansplanen är regeringens plan för den ekonomiska politiken och bedömningar av",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 13,
+     "t": 4283,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 66,
+     "y": 260,
+     "target": {
+      "tag": "a",
+      "role": "link",
+      "name": "Extra val på sidan Val till riksdagen",
+      "id": null,
+      "href": "https://www.riksdagen.se/sv/sa-fungerar-riksdagen/demokrati/val-till-riksdagen/#extra-val-6",
+      "interactive": true
+     }
+    },
+    {
+     "i": 14,
+     "t": 4322,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 4427
+    },
+    {
+     "i": 15,
+     "t": 4497,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 77,
+     "y": 643,
+     "target": {
+      "tag": "h3",
+      "role": null,
+      "name": "Behandlingstvång",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 16,
+     "t": 4748,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 205,
+     "y": 245,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "A Acklamation När ett beslut fattas utan omröstning. När kammaren ska fatta besl",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 17,
+     "t": 4938,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 50086
+    },
+    {
+     "i": 18,
+     "t": 4995,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 174,
+     "y": 186,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "Varje ledamot har rätt att ställa frågor till regeringen. Det är ett sätt för ri",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 19,
+     "t": 5232,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 83,
+     "y": 253,
+     "target": {
+      "tag": "h3",
+      "role": null,
+      "name": "Riksföreståndare",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 20,
+     "t": 5287,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "type": "typer",
+     "action": "tangent \"í\"",
+     "key": "í",
+     "x": 95,
+     "y": 271,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "A Acklamation När ett beslut fattas utan omröstning. När kammaren ska fatta besl",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    }
+   ],
+   "findings": [
+    {
+     "type": "react-hydrering",
+     "severity": "medel",
+     "message": "Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "t": 2983,
+     "stack": "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at reportError (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:39904)\n    at f (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:194574)\n    at iT (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:135075)\n    at i_ (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:132980)\n    at iu (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:118966)\n    at io (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:117412)\n    at iX (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:139205)\n    at R (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:3084)",
+     "shot": "shot-1.jpg"
+    }
+   ],
+   "shots": [
+    {
+     "file": "shot-0.jpg",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "reason": "ny sida"
+    },
+    {
+     "file": "shot-1.jpg",
+     "step": 15,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "reason": "fynd"
+    },
+    {
+     "file": "shot-2.jpg",
+     "step": 15,
+     "url": "https://www.riksdagen.se/sv/ordbok/",
+     "reason": "ny sida"
+    }
+   ],
+   "video": "video.mp4",
+   "trace": "sv-ordbok__iphone-14__26112916.zip",
+   "replay": "node kaos.mjs --page \"/sv/ordbok/\" --device \"iPhone 14\" --seed 26112916 --actions 20",
+   "kind": "slump"
+  },
+  {
+   "id": "sv-teckensprak-sa-fungerar-riksdagen-riksdagens-uppgifter__pixel-7__26112917",
+   "page": "/sv/teckensprak/sa-fungerar-riksdagen/riksdagens-uppgifter/",
+   "startUrl": "https://www.riksdagen.se/sv/teckensprak/sa-fungerar-riksdagen/riksdagens-uppgifter/",
+   "device": "Pixel 7",
+   "browser": "chromium",
+   "viewport": {
+    "width": 412,
+    "height": 839
+   },
+   "seed": 26112917,
+   "durationMs": 4308,
+   "steps": [
+    {
+     "i": 1,
+     "t": 2037,
+     "url": "https://www.riksdagen.se/sv/teckensprak/sa-fungerar-riksdagen/riksdagens-uppgifter/",
+     "type": "clicker",
+     "action": "click",
+     "x": 246,
+     "y": 91,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 2,
+     "t": 2098,
+     "url": "https://www.riksdagen.se/sv/teckensprak/sa-fungerar-riksdagen/riksdagens-uppgifter/",
+     "type": "typer",
+     "action": "tangent \"¤\"",
+     "key": "¤",
+     "x": 283,
+     "y": 523,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 3,
+     "t": 2159,
+     "url": "https://www.riksdagen.se/sv/teckensprak/sa-fungerar-riksdagen/riksdagens-uppgifter/",
+     "type": "clicker",
+     "action": "dblclick",
+     "x": 27,
+     "y": 16,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 4,
+     "t": 2220,
+     "url": "https://www.riksdagen.se/sv/teckensprak/sa-fungerar-riksdagen/riksdagens-uppgifter/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 617
+    },
+    {
+     "i": 5,
+     "t": 2280,
+     "url": "https://www.riksdagen.se/sv/teckensprak/sa-fungerar-riksdagen/riksdagens-uppgifter/",
+     "type": "clicker",
+     "action": "click",
+     "x": 405,
+     "y": 551,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Teckenspråk: Riksdagens uppgifter Riksdagen är den högsta beslutande församlinge",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 6,
+     "t": 2341,
+     "url": "https://www.riksdagen.se/sv/teckensprak/sa-fungerar-riksdagen/riksdagens-uppgifter/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 1106
+    },
+    {
+     "i": 7,
+     "t": 2402,
+     "url": "https://www.riksdagen.se/sv/teckensprak/sa-fungerar-riksdagen/riksdagens-uppgifter/",
+     "type": "clicker",
+     "action": "click",
+     "x": 158,
+     "y": 300,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "All offentlig makt i Sverige utgår från folket och riksdagen är folkets främsta ",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 8,
+     "t": 2751,
+     "url": "https://www.riksdagen.se/sv/teckensprak/sa-fungerar-riksdagen/riksdagens-uppgifter/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 65,
+     "y": 257,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "En annan uppgift riksdagen har är att kontrollera hur regeringen sköter sitt arb",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 9,
+     "t": 2753,
+     "url": "https://www.riksdagen.se/sv/teckensprak/sa-fungerar-riksdagen/riksdagens-uppgifter/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 383,
+     "y": 701,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "All offentlig makt i Sverige utgår från folket och riksdagen är folkets främsta ",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 10,
+     "t": 2811,
+     "url": "https://www.riksdagen.se/sv/teckensprak/sa-fungerar-riksdagen/riksdagens-uppgifter/",
+     "type": "typer",
+     "action": "tangent \"Ü\"",
+     "key": "Ü",
+     "x": 188,
+     "y": 543,
+     "target": {
+      "tag": "a",
+      "role": "link",
+      "name": "",
+      "id": null,
+      "href": "https://www.riksdagen.se/sv/",
+      "interactive": true
+     }
+    },
+    {
+     "i": 11,
+     "t": 2873,
+     "url": "https://www.riksdagen.se/sv/teckensprak/sa-fungerar-riksdagen/riksdagens-uppgifter/",
+     "type": "clicker",
+     "action": "click",
+     "x": 152,
+     "y": 19,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Riksdagen och dess ledamöter har flera olika uppgifter. En av de viktigaste uppg",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 12,
+     "t": 2938,
+     "url": "https://www.riksdagen.se/sv/teckensprak/sa-fungerar-riksdagen/riksdagens-uppgifter/",
+     "type": "typer",
+     "action": "tangent \"³\"",
+     "key": "³",
+     "x": 39,
+     "y": 368,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Teckenspråk: Riksdagens uppgifter Riksdagen är den högsta beslutande församlinge",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 13,
+     "t": 2998,
+     "url": "https://www.riksdagen.se/sv/teckensprak/sa-fungerar-riksdagen/riksdagens-uppgifter/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 2538
+    },
+    {
+     "i": 14,
+     "t": 3127,
+     "url": "https://www.riksdagen.se/sv/teckensprak/sa-fungerar-riksdagen/riksdagens-uppgifter/",
+     "type": "typer",
+     "action": "tangent \"\u0019\"",
+     "key": "\u0019",
+     "x": 265,
+     "y": 770,
+     "target": {
+      "tag": "h2",
+      "role": null,
+      "name": "Faktafrågor om riksdagen och EU",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 15,
+     "t": 3188,
+     "url": "https://www.riksdagen.se/sv/teckensprak/sa-fungerar-riksdagen/riksdagens-uppgifter/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 902
+    },
+    {
+     "i": 16,
+     "t": 3277,
+     "url": "https://www.riksdagen.se/sv/teckensprak/sa-fungerar-riksdagen/riksdagens-uppgifter/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 181,
+     "y": 663,
+     "target": {
+      "tag": "li",
+      "role": null,
+      "name": "För lärare",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 17,
+     "t": 3427,
+     "url": "https://www.riksdagen.se/sv/teckensprak/sa-fungerar-riksdagen/riksdagens-uppgifter/",
+     "type": "clicker",
+     "action": "click",
+     "x": 50,
+     "y": 651,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "All offentlig makt i Sverige utgår från folket och riksdagen är folkets främsta ",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 18,
+     "t": 3509,
+     "url": "https://www.riksdagen.se/sv/teckensprak/sa-fungerar-riksdagen/riksdagens-uppgifter/",
+     "type": "toucher",
+     "action": "tap",
+     "x": 284,
+     "y": 161,
+     "target": {
+      "tag": "div",
+      "role": null,
+      "name": "Riksdagen och dess ledamöter har flera olika uppgifter. En av de viktigaste uppg",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 19,
+     "t": 3580,
+     "url": "https://www.riksdagen.se/sv/teckensprak/sa-fungerar-riksdagen/riksdagens-uppgifter/",
+     "type": "toucher",
+     "action": "doubletap",
+     "x": 215,
+     "y": 415,
+     "target": {
+      "tag": "p",
+      "role": null,
+      "name": "En annan uppgift riksdagen har är att kontrollera hur regeringen sköter sitt arb",
+      "id": null,
+      "href": null,
+      "interactive": false
+     }
+    },
+    {
+     "i": 20,
+     "t": 3610,
+     "url": "https://www.riksdagen.se/sv/teckensprak/sa-fungerar-riksdagen/riksdagens-uppgifter/",
+     "type": "scroller",
+     "action": "scroll",
+     "x": 0,
+     "y": 840
+    },
+    {
+     "i": 21,
+     "t": 3864,
+     "url": "https://www.riksdagen.se/sv/teckensprak/sa-fungerar-riksdagen/riksdagens-uppgifter/",
+     "type": "toucher",
+     "action": "gesture",
+     "x": 323,
+     "y": 692,
+     "target": {
+      "tag": "a",
+      "role": "link",
+      "name": "Dela den här sidan via epost",
+      "id": null,
+      "href": "mailto:?body=https%3A%2F%2Fwww.riksdagen.se%2Fsv%2Fteckensprak%2Fsa-fungerar-riksdagen%2Friksdagens-uppgifter%2F",
+      "interactive": true
+     }
+    }
+   ],
+   "findings": [
+    {
+     "type": "react-hydrering",
+     "severity": "medel",
+     "message": "Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/teckensprak/sa-fungerar-riksdagen/riksdagens-uppgifter/",
+     "t": 1912,
+     "stack": "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at rR (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:39899)\n    at rO (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:41267)\n    at https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:124237\n    at ik (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:129114)\n    at ib (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:120904)\n    at https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:120688\n    at iv (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:120696)\n    at io (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:116071)\n    at iX (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:139203)\n    at MessagePort.R (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:3083)",
+     "shot": "shot-1.jpg"
+    }
+   ],
+   "shots": [
+    {
+     "file": "shot-0.jpg",
+     "step": 0,
+     "url": "https://www.riksdagen.se/sv/teckensprak/sa-fungerar-riksdagen/riksdagens-uppgifter/",
+     "reason": "ny sida"
+    },
+    {
+     "file": "shot-1.jpg",
+     "step": 16,
+     "url": "https://www.riksdagen.se/sv/teckensprak/sa-fungerar-riksdagen/riksdagens-uppgifter/",
+     "reason": "fynd"
+    },
+    {
+     "file": "shot-2.jpg",
+     "step": 16,
+     "url": "https://www.riksdagen.se/sv/teckensprak/sa-fungerar-riksdagen/riksdagens-uppgifter/",
+     "reason": "ny sida"
+    }
+   ],
+   "video": "video.mp4",
+   "trace": "sv-teckensprak-sa-fungerar-riksdagen-riksdagens-uppgifter__pixel-7__26112917.zip",
+   "replay": "node kaos.mjs --page \"/sv/teckensprak/sa-fungerar-riksdagen/riksdagens-uppgifter/\" --device \"Pixel 7\" --seed 26112917 --actions 20",
+   "kind": "slump"
+  }
+ ],
+ "findings": 19,
+ "bySeverity": {
+  "medel": 18,
+  "låg": 1
+ }
+}
