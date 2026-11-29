@@ -44,10 +44,10 @@ for (const { s, f, idx, key } of todo.slice(0, MAX_FINDINGS)) {
   const device = devices[s.device];
   const browser = (browsers[device.defaultBrowserType] ||= await launch(device.defaultBrowserType));
   let runs = 0;
-  const reproduces = async (startUrl, actions) => {
+  const reproduces = async (startUrl, actions, pause) => {
     runs++;
-    const keys = await replay(browser, device, startUrl, actions);
-    if (DEBUG) console.log(`    [${runs}] ${pathOf(startUrl)} + ${actions.length} steg → ${keys.has(key) ? 'JA' : 'nej'}  (såg: ${[...keys].map((k) => k.slice(0, 70)).join(' | ') || 'inget'})`);
+    const keys = await replay(browser, device, startUrl, actions, pause);
+    if (DEBUG) console.log(`    [${runs}] ${pathOf(startUrl)} + ${actions.length} steg, paus ${pause} ms → ${keys.has(key) ? 'JA' : 'nej'}  (såg: ${[...keys].map((k) => k.slice(0, 70)).join(' | ') || 'inget'})`);
     return keys.has(key);
   };
 
@@ -58,10 +58,13 @@ for (const { s, f, idx, key } of todo.slice(0, MAX_FINDINGS)) {
   // En trasig sida ska testas från sidan som länkar dit – inte genom att öppna den direkt
   const badPath = /^http-/.test(f.type) ? f.message.split(' ')[1] : null;
   const segs = segments(s, f.step).filter((g) => !badPath || pathOf(g.startUrl) !== badPath);
+  // Pauser mellan stegen: 0 = som apan (hittar race conditions), 300 = lugnt som en människa
   for (const seg of segs.slice(0, 3)) {
-    if (await reproduces(seg.startUrl, [])) { found = { startUrl: seg.startUrl, actions: [] }; break; }
-    if (seg.actions.length && (await reproduces(seg.startUrl, seg.actions))) { found = { startUrl: seg.startUrl, actions: seg.actions }; break; }
-    if (Date.now() - t0 > MAX_MS || runs >= MAX_RUNS) break;
+    if (await reproduces(seg.startUrl, [], 0)) { found = { startUrl: seg.startUrl, actions: [], pause: 0 }; break; }
+    for (const pause of seg.actions.length ? [0, 300] : []) {
+      if (await reproduces(seg.startUrl, seg.actions, pause)) { found = { startUrl: seg.startUrl, actions: seg.actions, pause }; break; }
+    }
+    if (found || Date.now() - t0 > MAX_MS || runs >= MAX_RUNS) break;
   }
 
   if (!found) {
@@ -72,19 +75,19 @@ for (const { s, f, idx, key } of todo.slice(0, MAX_FINDINGS)) {
 
   const minimal = await ddmin(found.actions, (acts) => {
     if (Date.now() - t0 > MAX_MS || runs >= MAX_RUNS) return Promise.resolve(false);
-    return reproduces(found.startUrl, acts);
+    return reproduces(found.startUrl, acts, found.pause);
   });
   let ok = 0;
-  for (let i = 0; i < 2; i++) if (await reproduces(found.startUrl, minimal)) ok++;
+  for (let i = 0; i < 2; i++) if (await reproduces(found.startUrl, minimal, found.pause)) ok++;
 
   const otherBrowser = result.sessions.some((o) => o.browser !== s.browser && o.findings.some((x) => findingKey(x) === key));
   const file = `kaos-${idx}.spec.js`;
-  const code = generateSpec({ s, f, startUrl: found.startUrl, actions: minimal, verified: `${ok}/2`, onlyBrowser: otherBrowser ? null : s.browser });
+  const code = generateSpec({ s, f, startUrl: found.startUrl, actions: minimal, pause: found.pause, verified: `${ok}/2`, onlyBrowser: otherBrowser ? null : s.browser });
   fs.writeFileSync(path.join(outRoot, 'runs', runId, s.id, file), code);
   f.minimal = {
     status: ok ? 'krympt' : 'instabil',
     from: f.step, steps: minimal.length, startPath: pathOf(found.startUrl),
-    verified: `${ok}/2`, runs, seconds: Math.round((Date.now() - t0) / 1000), file,
+    verified: `${ok}/2`, pause: found.pause, runs, seconds: Math.round((Date.now() - t0) / 1000), file,
     actions: minimal.map(describeAction),
   };
   console.log(`  ✓ ${f.step} → ${minimal.length} steg, återskapat ${ok}/2, ${runs} omkörningar, ${f.minimal.seconds} s`);
@@ -124,7 +127,7 @@ async function launch(type) {
   return bt.launch(bt !== chromium ? {} : executablePath ? { executablePath } : channel ? { channel } : {});
 }
 
-async function replay(browser, device, startUrl, actions) {
+async function replay(browser, device, startUrl, actions, pause = 0) {
   const ctx = await browser.newContext({ ...device, locale: 'sv-SE', timezoneId: 'Europe/Stockholm', acceptDownloads: false });
   const page = await ctx.newPage();
   const keys = new Set();
@@ -150,7 +153,7 @@ async function replay(browser, device, startUrl, actions) {
     await page.waitForTimeout(500);
     for (const a of actions) {
       await exec(page, a).catch(() => {});
-      await page.waitForTimeout(150);
+      if (pause) await page.waitForTimeout(pause);
     }
     await page.waitForTimeout(1500);
   } catch {}
@@ -201,7 +204,7 @@ async function ddmin(list, test) {
   return list;
 }
 
-function generateSpec({ s, f, startUrl, actions, verified, onlyBrowser }) {
+function generateSpec({ s, f, startUrl, actions, pause, verified, onlyBrowser }) {
   const q = (v) => JSON.stringify(v);
   const lines = actions.map((a) => {
     if (a.kind === 'type') return `  await page.keyboard.type(${q(a.key)});`;
@@ -232,7 +235,7 @@ function generateSpec({ s, f, startUrl, actions, verified, onlyBrowser }) {
   return `// Kaosapan – minimal reproduktion
 // Fynd:     ${f.type} – ${f.message.split('\n')[0].slice(0, 110)}
 // Hittades: ${s.device} (${s.browser}), seed ${s.seed}, ${new Date().toISOString().slice(0, 10)}
-// Krympt:   ${f.step} → ${actions.length} steg, återskapat ${verified}
+// Krympt:   ${f.step} → ${actions.length} steg, återskapat ${verified}${actions.length > 1 && !pause ? '\n// Obs:     Stegen körs direkt efter varandra – felet kräver snabba klick (trolig race condition).' : ''}
 //
 // test.fail() håller sviten grön så länge buggen finns. När buggen är rättad
 // rapporterar Playwright "expected to fail but passed" – ta då bort raden.
@@ -243,7 +246,7 @@ ${onlyBrowser ? `  test.skip(browserName !== ${q(onlyBrowser)}, 'Felet hittades 
 ${listen}
 
   await page.goto(${q(pathOf(startUrl))});
-${lines.join('\n')}${lines.length ? '\n' : ''}  await page.waitForTimeout(1500);
+${(pause ? lines.map((l) => `${l}\n  await page.waitForTimeout(${pause});`) : lines).join('\n')}${lines.length ? '\n' : ''}  await page.waitForTimeout(1500);
 
 ${assertion}
 });
