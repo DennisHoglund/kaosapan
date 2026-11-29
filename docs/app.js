@@ -114,6 +114,7 @@ function openSession(s) {
   $('#findings').innerHTML = s.findings.length ? s.findings.map((f, i) => `<li class="${f.severity}" data-i="${i}">
       <span class="${f.severity}">● ${f.type}</span> ${esc(f.message.slice(0, 200))}
       ${f.note ? `<small>${esc(f.note)}</small>` : ''}
+      ${f.minimal ? `<small class="krymp">${f.minimal.file ? `✂ krympt ${f.minimal.from} → ${f.minimal.steps} steg · återskapat ${f.minimal.verified}` : `✂ ${esc(f.minimal.status)}`}</small>` : ''}
       <small>steg ${f.step} · ${esc(safePath(f.url))}${f.stack ? '\n' + esc(f.stack.split('\n').slice(1, 3).join(' ')) : ''}</small></li>`).join('')
     : '<li class="dim">inga fynd</li>';
   document.querySelectorAll('#findings li[data-i]').forEach((li) => (li.onclick = () => {
@@ -121,6 +122,7 @@ function openSession(s) {
     show(s.findings[li.dataset.i].step);
     $('#screen').scrollIntoView({ behavior: 'smooth', block: 'center' });
   }));
+  renderTests(s);
   $('#videoBox').innerHTML = s.video ? `<h2>&gt; video</h2><video src="${state.run.dir}/${s.id}/${s.video}" controls playsinline muted></video>` : '';
   $('#cmd').textContent = s.replay;
   $('#copy').onclick = () => navigator.clipboard?.writeText(s.replay).then(() => ($('#copy').textContent = 'kopierat ✓'));
@@ -163,6 +165,25 @@ function show(k) {
   document.querySelectorAll('#log .cur').forEach((x) => x.classList.remove('cur'));
   const cur = document.querySelector(`#log [data-i="${k}"]`);
   if (cur) { cur.classList.add('cur'); cur.scrollIntoView({ block: 'nearest' }); }
+}
+
+async function renderTests(s) {
+  const withTest = s.findings.filter((f) => f.minimal?.file);
+  const box = $('#tests');
+  box.innerHTML = withTest.length ? '<h2>&gt; krympapans tester</h2>' : '';
+  for (const f of withTest) {
+    const url = `${state.run.dir}/${s.id}/${f.minimal.file}`;
+    const code = await fetch(url).then((r) => r.text()).catch(() => '// kunde inte ladda testet');
+    const div = document.createElement('div');
+    div.className = 'testcard';
+    div.innerHTML = `<div class="${f.severity}">● ${f.type} · ${f.minimal.from} → ${f.minimal.steps} steg · ${f.minimal.verified}</div>
+      <ol class="mini">${f.minimal.actions.map((a) => `<li>${esc(a)}</li>`).join('') || '<li>bara att öppna sidan räcker</li>'}</ol>
+      <pre class="code"></pre>
+      <div class="row-btn"><button class="cp">kopiera test</button><a class="dl" download="${esc(s.page.replace(/\W+/g, '-').replace(/^-|-$/g, '') || 'start')}-${f.type}.kaos.spec.js" href="${url}">ladda ner .spec.js</a></div>`;
+    div.querySelector('.code').textContent = code;
+    div.querySelector('.cp').onclick = (e) => navigator.clipboard?.writeText(code).then(() => (e.target.textContent = 'kopierat ✓'));
+    box.appendChild(div);
+  }
 }
 
 function play() {

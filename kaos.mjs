@@ -247,12 +247,32 @@ async function unleash({ seed, nb, delay }) {
     const e = { type: kind };
     if (kind === 'clicker' || kind === 'toucher') e.action = a[2];
     if (kind === 'typer') e.action = `tangent "${a[2]}"`;
-    if (kind === 'formFiller') e.action = a.slice(2).filter((v) => typeof v === 'string').join(' ').slice(0, 60);
+    if (kind === 'typer') e.key = String(a[2]);
+    if (kind === 'formFiller') {
+      e.action = a.slice(2).filter((v) => typeof v === 'string').join(' ').slice(0, 60);
+      e.value = String(a[3] ?? '').slice(0, 200);
+      const el = a.find((v) => v && v.nodeType === 1);
+      if (el) { e.target = describe(el); const r = el.getBoundingClientRect(); e.x = Math.round(r.x + r.width / 2); e.y = Math.round(r.y + r.height / 2); }
+    }
     if (kind === 'scroller') e.action = 'scroll';
     const xy = at > -1 ? a.slice(at + 1).filter((v) => typeof v === 'number') : nums;
-    if (xy.length >= 2) { e.x = Math.round(xy[0]); e.y = Math.round(xy[1]); }
+    if (xy.length >= 2 && e.x === undefined) { e.x = Math.round(xy[0]); e.y = Math.round(xy[1]); }
+    if ((kind === 'clicker' || kind === 'toucher' || kind === 'typer') && Number.isFinite(e.x)) e.target = describe(document.elementFromPoint(e.x, e.y));
     window.__kaosLog(e);
   };
+  // Beskriv elementet så att ett test kan hitta det med getByRole/locator i stället för koordinater
+  function describe(el) {
+    if (!el || el.nodeType !== 1) return null;
+    const t = el.closest('a[href],button,input,select,textarea,summary,[role=button],[role=link],[role=tab],[role=menuitem],[role=checkbox],[role=switch],label') || el;
+    const tag = t.tagName.toLowerCase();
+    const inputRoles = { checkbox: 'checkbox', radio: 'radio', submit: 'button', button: 'button', reset: 'button', search: 'searchbox', range: 'slider' };
+    const role = t.getAttribute('role')
+      || { a: 'link', button: 'button', select: 'combobox', textarea: 'textbox', summary: 'button' }[tag]
+      || (tag === 'input' ? inputRoles[t.type] || 'textbox' : null);
+    const name = (t.getAttribute('aria-label') || t.labels?.[0]?.innerText || t.getAttribute('placeholder')
+      || t.innerText || t.getAttribute('title') || t.getAttribute('alt') || '').trim().replace(/\s+/g, ' ').slice(0, 80);
+    return { tag, role, name, id: t.id || null, href: tag === 'a' ? t.getAttribute('href') : null, interactive: t !== el || !!role };
+  }
   const noop = () => {};
   await g.createHorde({
     species: [

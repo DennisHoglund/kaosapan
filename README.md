@@ -27,8 +27,26 @@ Kommandot för varje session finns i PWA:n under "kör om exakt samma kaos". I A
 
 Vid fynd sparas video (i PWA:n) och Playwright-trace (som artifact i Actions, öppnas med `npx playwright show-trace`).
 
+## Krympapan ✂
+Efter varje körning kör `krymp.mjs` om stegen före varje unikt fynd (hög/medel), skalar bort allt som inte behövs (delta debugging) och verifierar resultatet två gånger. Ut kommer en färdig spec, t.ex.:
+
+```js
+await page.goto('/sv/webb-tv/');
+await page.getByRole('button', { name: 'Föregående månad', exact: true }).first().click();
+expect(fel.filter((m) => m.includes('Cannot read properties'))).toEqual([]);
+```
+
+**Till sviten:** öppna fyndet i PWA:n → *kopiera test* eller *ladda ner .spec.js* → lägg i t.ex. `tests/kaosapan/`.
+- Relativa sökvägar → din `baseURL` styr test/prod.
+- `test.skip(browserName !== 'webkit')` om felet bara fanns i en motor → passar dina projekt.
+- `test.fail()` håller sviten grön medan buggen finns. När den är rättad säger Playwright *"Expected to fail, but passed"* – ta bort raden så är det ett vanligt regressionstest.
+- Taggat `@kaosapan` → `npx playwright test --grep @kaosapan`.
+
+Lokalt: `node krymp.mjs --run <runId>`.
+
 ## Struktur
 - `kaos.mjs` – runnern
+- `krymp.mjs` – krympapan
 - `kaos.config.json` – sidor, devices, antal handlingar
 - `docs/` – PWA:n (GitHub Pages), `docs/data/` – resultat från körningarna
 - `test/` – självtest: apan måste hitta kända buggar på en lokal testsida

@@ -18,6 +18,10 @@ on:
         description: 'Antal handlingar per session'
         required: false
         default: '300'
+      krymp:
+        description: 'Kör krympapan efteråt (ja/nej)'
+        required: false
+        default: 'ja'
 
 permissions:
   contents: write
@@ -52,6 +56,11 @@ jobs:
           [ -n "${{ inputs.seed }}" ]    && ARGS+=(--seed "${{ inputs.seed }}")
           [ -n "${{ inputs.actions }}" ] && ARGS+=(--actions "${{ inputs.actions }}")
           node kaos.mjs "${ARGS[@]}" | tee out/summary.txt || true
+
+      - name: Krympapan
+        if: ${{ inputs.krymp != 'nej' }}
+        timeout-minutes: 25
+        run: node krymp.mjs | tee -a out/summary.txt || true
 
       - name: Sammanfattning
         if: always()

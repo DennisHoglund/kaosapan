@@ -10,8 +10,12 @@ const code = await new Promise((resolve) => {
   spawn('node', ['kaos.mjs', '--config', 'test/fixture.config.json', '--out', 'test/out', '--traces', 'test/out/traces', '--seed', '4711'], { stdio: 'inherit' })
     .on('exit', resolve);
 });
+if (code !== 0) { srv.close(); process.exit(code); }
+const code2 = await new Promise((resolve) => {
+  spawn('node', ['krymp.mjs', '--config', 'test/fixture.config.json', '--out', 'test/out'], { stdio: 'inherit' }).on('exit', resolve);
+});
 srv.close();
-if (code !== 0) process.exit(code);
+if (code2 !== 0) process.exit(code2);
 
 const [run] = JSON.parse(fs.readFileSync('test/out/index.json', 'utf8'));
 const res = JSON.parse(fs.readFileSync(`test/out/runs/${run.runId}/result.json`, 'utf8'));
@@ -24,6 +28,8 @@ const checks = [
   ['hittade 500 från API', types.has('http-500')],
   ...(process.env.CI ? [['sparade video', !!s.video && fs.existsSync(`test/out/runs/${run.runId}/${s.id}/video.webm`)]] : []),
   ['sparade skärmdump', s.shots.length > 0],
+  ['krympapan krympte JS-felet till ≤ 3 steg', s.findings.some((f) => f.type === 'js-error' && f.minimal?.file && f.minimal.steps <= 3)],
+  ['krympapan skrev en spec-fil', s.findings.some((f) => f.minimal?.file && fs.existsSync(`test/out/runs/${run.runId}/${s.id}/${f.minimal.file}`))],
 ];
 let ok = true;
 for (const [name, pass] of checks) { console.log(`${pass ? '✓' : '✗'} ${name}`); ok &&= pass; }
