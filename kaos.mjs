@@ -116,6 +116,14 @@ async function runSession({ pagePath, deviceName, seed }) {
     if (/Minified React error #(418|423|425)|Hydration failed/.test(e.message)) {
       return addFinding('react-hydrering', 'medel', e.message, { stack });
     }
+    // Playwrights WebKit (Linux) saknar helskärm för <video> – webkitEnterFullscreen kastar alltid. Inte sajtens fel.
+    if (/InvalidStateError/.test(e.message) && /webkitEnterFullScreen|requestFullscreen/.test(stack)) {
+      return addFinding('emulator-helskärm', 'låg', e.message, { stack, note: 'Helskärm stöds inte i testmotorn (WebKit på Linux) – verifiera på riktig iPhone' });
+    }
+    // play() som avbryts av navigering/ny källa – ofarligt, men ofångat
+    if (/^AbortError: The operation was aborted/.test(e.message) && !stack.includes(' at ')) {
+      return addFinding('avbruten-uppspelning', 'låg', e.message, { stack, note: 'Uppspelning avbröts (troligen play() som avbröts av navigering eller byte av video)' });
+    }
     // WebKit kallar avbrutna XHR "access control checks". Verifiera CORS själv innan vi larmar.
     const cors = /cannot load (\S+) due to access control checks/.exec(stack + ' ' + e.message);
     if (cors) {
