@@ -20,5 +20,7 @@ jobs:
         run: bash diag/cors.sh "${{ inputs.id }}" 2>&1 | tee cors.txt
       - name: Spelare i WebKit och Chromium
         run: node diag/player.mjs 2>&1 | tee player.txt
+      - name: Helskärm före laddning
+        run: node diag/fullscreen.mjs 2>&1 | tee fullscreen.txt
       - uses: actions/upload-artifact@v4
         with: { name: diag, path: '*.txt' }
