@@ -4500,7 +4500,19 @@
      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/riksdagsforvaltningens-diarium/",
      "t": 10968,
      "stack": "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at reportError (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:39904)\n    at f (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:194574)\n    at iT (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:135075)\n    at i_ (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:132980)\n    at iu (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:118966)\n    at io (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:117412)\n    at iY (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:139326)\n    at iW (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:137540)\n    at cc (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:170862)\n    at ci (https://www.riksdagen.se/_next/static/chunks/b8c85eb570bec0cd.js:1:169952)\n    at dispatchEvent ([native code]:0:0)\n    at unknown (web-inspector://bootstrap.js:970:219741)",
-     "shot": "shot-4.jpg"
+     "shot": "shot-4.jpg",
+     "minimal": {
+      "status": "krympt",
+      "from": 75,
+      "steps": 0,
+      "startPath": "/sv/dokument-och-lagar/riksdagsforvaltningens-diarium/",
+      "verified": "2/2",
+      "pause": 0,
+      "runs": 3,
+      "seconds": 16,
+      "file": "kaos-1.spec.js",
+      "actions": []
+     }
     },
     {
      "type": "avbruten-hämtning",
