@@ -509,10 +509,11 @@
      "reason": "fynd"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv__iphone-14__26112900.zip",
    "replay": "node kaos.mjs --page \"/sv/\" --device \"iPhone 14\" --seed 26112900 --actions 30",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv__pixel-7__26112901",
@@ -1057,10 +1058,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv__pixel-7__26112901.zip",
    "replay": "node kaos.mjs --page \"/sv/\" --device \"Pixel 7\" --seed 26112901 --actions 30",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-aktuellt__iphone-14__26112902",
@@ -1581,10 +1583,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-aktuellt__iphone-14__26112902.zip",
    "replay": "node kaos.mjs --page \"/sv/aktuellt/\" --device \"iPhone 14\" --seed 26112902 --actions 30",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-aktuellt__pixel-7__26112903",
@@ -2103,10 +2106,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-aktuellt__pixel-7__26112903.zip",
    "replay": "node kaos.mjs --page \"/sv/aktuellt/\" --device \"Pixel 7\" --seed 26112903 --actions 30",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-dokument-och-lagar__iphone-14__26112904",
@@ -2611,10 +2615,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-dokument-och-lagar__iphone-14__26112904.zip",
    "replay": "node kaos.mjs --page \"/sv/dokument-och-lagar/\" --device \"iPhone 14\" --seed 26112904 --actions 30",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-dokument-och-lagar__pixel-7__26112905",
@@ -3107,10 +3112,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-dokument-och-lagar__pixel-7__26112905.zip",
    "replay": "node kaos.mjs --page \"/sv/dokument-och-lagar/\" --device \"Pixel 7\" --seed 26112905 --actions 30",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-ledamoter-och-partier__iphone-14__26112906",
@@ -3625,10 +3631,11 @@
      "reason": "fynd"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-ledamoter-och-partier__iphone-14__26112906.zip",
    "replay": "node kaos.mjs --page \"/sv/ledamoter-och-partier/\" --device \"iPhone 14\" --seed 26112906 --actions 30",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-ledamoter-och-partier__pixel-7__26112907",
@@ -4159,10 +4166,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-ledamoter-och-partier__pixel-7__26112907.zip",
    "replay": "node kaos.mjs --page \"/sv/ledamoter-och-partier/\" --device \"Pixel 7\" --seed 26112907 --actions 30",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-webb-tv__iphone-14__26112908",
@@ -4644,10 +4652,11 @@
      "reason": "fynd"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-webb-tv__iphone-14__26112908.zip",
    "replay": "node kaos.mjs --page \"/sv/webb-tv/\" --device \"iPhone 14\" --seed 26112908 --actions 30",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-webb-tv__pixel-7__26112909",
@@ -5184,10 +5193,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-webb-tv__pixel-7__26112909.zip",
    "replay": "node kaos.mjs --page \"/sv/webb-tv/\" --device \"Pixel 7\" --seed 26112909 --actions 30",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-sa-funkar-riksdagen-ordbok__iphone-14__26112910",
@@ -5728,10 +5738,11 @@
      "reason": "fynd"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-sa-funkar-riksdagen-ordbok__iphone-14__26112910.zip",
    "replay": "node kaos.mjs --page \"/sv/sa-funkar-riksdagen/ordbok/\" --device \"iPhone 14\" --seed 26112910 --actions 30",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-sa-funkar-riksdagen-ordbok__pixel-7__26112911",
@@ -6237,10 +6248,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-sa-funkar-riksdagen-ordbok__pixel-7__26112911.zip",
    "replay": "node kaos.mjs --page \"/sv/sa-funkar-riksdagen/ordbok/\" --device \"Pixel 7\" --seed 26112911 --actions 30",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-dokument-och-lagar-dokument-skriftlig-fraga-utveckling-av-vindkraften-gv111164__iphone-14__26112912",
@@ -6777,10 +6789,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-dokument-och-lagar-dokument-skriftlig-fraga-utveckling-av-vindkraften-gv111164__iphone-14__26112912.zip",
    "replay": "node kaos.mjs --page \"/sv/dokument-och-lagar/dokument/skriftlig-fraga/utveckling-av-vindkraften_gv111164/\" --device \"iPhone 14\" --seed 26112912 --actions 30",
-   "kind": "slump"
+   "kind": "slump",
+   "videoRemoved": true
   },
   {
    "id": "sv-dokument-och-lagar-dokument-betankande-med-anledning-av-i-proposition-198182100-g501ku23__pixel-7__26112913",
@@ -7277,10 +7290,11 @@
      "reason": "fynd"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-dokument-och-lagar-dokument-betankande-med-anledning-av-i-proposition-198182100-g501ku23__pixel-7__26112913.zip",
    "replay": "node kaos.mjs --page \"/sv/dokument-och-lagar/dokument/betankande/med-anledning-av-i-proposition-198182100_g501ku23/\" --device \"Pixel 7\" --seed 26112913 --actions 30",
-   "kind": "slump"
+   "kind": "slump",
+   "videoRemoved": true
   },
   {
    "id": "sv-dokument-och-lagar-dokument-motion-med-anledning-av-propositionen-19777865-om-vissa-g102682__iphone-14__26112914",
@@ -7842,10 +7856,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-dokument-och-lagar-dokument-motion-med-anledning-av-propositionen-19777865-om-vissa-g102682__iphone-14__26112914.zip",
    "replay": "node kaos.mjs --page \"/sv/dokument-och-lagar/dokument/motion/med-anledning-av-propositionen-19777865-om-vissa_g102682/\" --device \"iPhone 14\" --seed 26112914 --actions 30",
-   "kind": "slump"
+   "kind": "slump",
+   "videoRemoved": true
   },
   {
    "id": "sv-dokument-och-lagar-dokument-svar-pa-skriftlig-fraga-regelbordan-for-svenska-foretag-gw121005__pixel-7__26112915",
@@ -8357,10 +8372,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-dokument-och-lagar-dokument-svar-pa-skriftlig-fraga-regelbordan-for-svenska-foretag-gw121005__pixel-7__26112915.zip",
    "replay": "node kaos.mjs --page \"/sv/dokument-och-lagar/dokument/svar-pa-skriftlig-fraga/regelbordan-for-svenska-foretag_gw121005/\" --device \"Pixel 7\" --seed 26112915 --actions 30",
-   "kind": "slump"
+   "kind": "slump",
+   "videoRemoved": true
   },
   {
    "id": "sv-dokument-och-lagar-dokument-proposition-kungl-majts-proposition-nr-55-dx3055__iphone-14__26112916",
@@ -8860,10 +8876,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-dokument-och-lagar-dokument-proposition-kungl-majts-proposition-nr-55-dx3055__iphone-14__26112916.zip",
    "replay": "node kaos.mjs --page \"/sv/dokument-och-lagar/dokument/proposition/kungl-majts-proposition-nr-55_dx3055/\" --device \"iPhone 14\" --seed 26112916 --actions 30",
-   "kind": "slump"
+   "kind": "slump",
+   "videoRemoved": true
   },
   {
    "id": "sv-dokument-och-lagar-dokument-motion-motioner-i-andra-kammaren-nr-291-dg2o291__pixel-7__26112917",
@@ -9396,10 +9413,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-dokument-och-lagar-dokument-motion-motioner-i-andra-kammaren-nr-291-dg2o291__pixel-7__26112917.zip",
    "replay": "node kaos.mjs --page \"/sv/dokument-och-lagar/dokument/motion/motioner-i-andra-kammaren-nr-291_dg2o291/\" --device \"Pixel 7\" --seed 26112917 --actions 30",
-   "kind": "slump"
+   "kind": "slump",
+   "videoRemoved": true
   }
  ],
  "findings": 20,

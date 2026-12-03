@@ -2788,9 +2788,10 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-webb-tv__iphone-14__26112908.zip",
-   "replay": "node kaos.mjs --page \"/sv/webb-tv/\" --device \"iPhone 14\" --seed 26112908 --actions 300"
+   "replay": "node kaos.mjs --page \"/sv/webb-tv/\" --device \"iPhone 14\" --seed 26112908 --actions 300",
+   "videoRemoved": true
   }
  ],
  "findings": 3,
