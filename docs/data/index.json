@@ -1,5 +1,18 @@
 [
  {
+  "runId": "2026-12-05T10-39-51",
+  "date": "2026-12-05T10:50:08.777Z",
+  "baseUrl": "https://www.riksdagen.se",
+  "baseSeed": 26120500,
+  "sessions": 18,
+  "findings": 90,
+  "bySeverity": {
+   "medel": 83,
+   "låg": 6,
+   "hög": 1
+  }
+ },
+ {
   "runId": "2026-12-04T03-09-19",
   "date": "2026-12-04T03:17:45.406Z",
   "baseUrl": "https://www.riksdagen.se",
