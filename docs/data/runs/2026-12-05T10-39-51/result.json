@@ -4521,7 +4521,19 @@
      "url": "https://www.riksdagen.se/sv/kontakt-och-besok/riksdagens-myndigheter-och-namnder/valprovningsnamnden/overklaganden-av-valen-2022/",
      "t": 22083,
      "stack": "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at reportError (https://www.riksdagen.se/_next/static/chunks/1uzqubf0pi73-.js:1:61521)\n    at f (https://www.riksdagen.se/_next/static/chunks/1uzqubf0pi73-.js:1:15330)\n    at iT (https://www.riksdagen.se/_next/static/chunks/1uzqubf0pi73-.js:1:156672)\n    at i_ (https://www.riksdagen.se/_next/static/chunks/1uzqubf0pi73-.js:1:154577)\n    at iu (https://www.riksdagen.se/_next/static/chunks/1uzqubf0pi73-.js:1:140569)\n    at io (https://www.riksdagen.se/_next/static/chunks/1uzqubf0pi73-.js:1:139015)\n    at iY (https://www.riksdagen.se/_next/static/chunks/1uzqubf0pi73-.js:1:160802)\n    at R (https://www.riksdagen.se/_next/static/chunks/1uzqubf0pi73-.js:1:202806)",
-     "shot": "shot-6.jpg"
+     "shot": "shot-6.jpg",
+     "minimal": {
+      "status": "krympt",
+      "from": 186,
+      "steps": 0,
+      "startPath": "/sv/kontakt-och-besok/riksdagens-myndigheter-och-namnder/valprovningsnamnden/overklaganden-av-valen-2022/",
+      "verified": "2/2",
+      "pause": 0,
+      "runs": 3,
+      "seconds": 18,
+      "file": "kaos-2.spec.js",
+      "actions": []
+     }
     },
     {
      "type": "react-hydrering",
