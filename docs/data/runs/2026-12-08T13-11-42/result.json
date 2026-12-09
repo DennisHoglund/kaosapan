@@ -32003,7 +32003,12 @@
      "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/tony-ring_d049280b-2e71-426f-ba1b-4c7702330b2f/?riksmote=2026%2F27%2C2026%2F27&doktyp=mot%2Cmot",
      "t": 31371,
      "stack": "Unhandled Promise Rejection: TypeError: undefined is not an object (evaluating 'e.relatedDocuments')\n    at unknown (https://www.riksdagen.se/_next/static/chunks/0qq9tpn576v3-.js:1:7148)\n    at unknown (https://www.riksdagen.se/_next/static/chunks/0nkkrzfw0xlxb.js:3:8702)",
-     "shot": "shot-8.jpg"
+     "shot": "shot-8.jpg",
+     "minimal": {
+      "status": "ej återskapat",
+      "runs": 9,
+      "note": "Felet kom inte tillbaka vid omkörning – troligen tidsberoende"
+     }
     },
     {
      "type": "console-error",
@@ -36464,7 +36469,12 @@
      "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/merit-frost-lindberg_20345589-95e2-4dc0-aec9-89a5c85d55dc/?doktyp=bet&riksmote=2026%2F27",
      "t": 5528,
      "stack": "TypeError: Cannot read properties of undefined (reading 'filter')\n    at https://www.riksdagen.se/_next/static/chunks/0qq9tpn576v3-.js:1:7166\n    at h (https://www.riksdagen.se/_next/static/chunks/0nkkrzfw0xlxb.js:3:8701)",
-     "shot": "shot-2.jpg"
+     "shot": "shot-2.jpg",
+     "minimal": {
+      "status": "ej återskapat",
+      "runs": 9,
+      "note": "Felet kom inte tillbaka vid omkörning – troligen tidsberoende"
+     }
     },
     {
      "type": "react-hydrering",
@@ -45639,7 +45649,12 @@
      "url": "https://www.riksdagen.se/sv/webb-tv/video/regeringsforklaring/regeringsforklaring-teckensprakstolkad_hec120261204rf2tt/",
      "t": 8718,
      "stack": "",
-     "shot": "shot-3.jpg"
+     "shot": "shot-3.jpg",
+     "minimal": {
+      "status": "ej återskapat",
+      "runs": 9,
+      "note": "Felet kom inte tillbaka vid omkörning – troligen tidsberoende"
+     }
     },
     {
      "type": "react-hydrering",
@@ -54563,7 +54578,49 @@
      "url": "https://www.riksdagen.se/sv/kontakt-och-besok/riksdagsbiblioteket/bestall-och-lana/registrera-dig-som-lantagare/",
      "t": 29277,
      "stack": "ReferenceError: jQuery is not defined\n    at initForms (https://www.riksdagen.se/api/forms/scripts/?url=/sv/kontakt-och-besok/riksdagsbiblioteket/bestall-och-lana/registrera-dig-som-lantagare/:59:82)\n    at HTMLScriptElement.onLoad (https://www.riksdagen.se/_next/static/chunks/0_8w2n0h7jobt.js:1:3175)\n    at HTMLScriptElement.<anonymous> (https://www.riksdagen.se/_next/static/chunks/0c1t0em4pzcuw.js:5:1530)",
-     "shot": "shot-8.jpg"
+     "shot": "shot-8.jpg",
+     "minimal": {
+      "status": "instabil",
+      "from": 287,
+      "steps": 29,
+      "startPath": "/sv/kontakt-och-besok/riksdagsbiblioteket/bestall-och-lana/registrera-dig-som-lantagare/",
+      "verified": "0/2",
+      "pause": 0,
+      "runs": 23,
+      "seconds": 344,
+      "file": "kaos-1.spec.js",
+      "actions": [
+       "click 178,134",
+       "scroll 0,1081",
+       "dblclick 87,546",
+       "type b",
+       "scroll 0,2199",
+       "click 343,552",
+       "scroll 0,4700",
+       "fill 206,-918 = \"!\"",
+       "click 356,602",
+       "click 166,8",
+       "fill textbox \"Adresstillägg c/o\" = \"N\"",
+       "scroll 0,1614",
+       "click 322,711",
+       "scroll 0,3820",
+       "click 375,450",
+       "fill textbox \"Adresstillägg c/o\" = \"6\"",
+       "type ©",
+       "click 200,381",
+       "fill 206,-2443 = \"L\"",
+       "scroll 0,1702",
+       "click null \"Kakor\"",
+       "type \u001b",
+       "type ",
+       "click 356,157",
+       "dblclick 399,46",
+       "click 58,696",
+       "fill 206,-882 = \"2\"",
+       "scroll 0,4844",
+       "dblclick 99,113"
+      ]
+     }
     }
    ],
    "shots": [
