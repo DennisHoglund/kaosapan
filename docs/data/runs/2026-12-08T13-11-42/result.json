@@ -4545,7 +4545,19 @@
      "url": "https://www.riksdagen.se/sv/webb-tv/video/regeringsforklaring/regeringsforklaring_hec120261204rf/",
      "t": 21707,
      "stack": "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at reportError (https://www.riksdagen.se/_next/static/chunks/1uzqubf0pi73-.js:1:61521)\n    at f (https://www.riksdagen.se/_next/static/chunks/1uzqubf0pi73-.js:1:15330)\n    at iT (https://www.riksdagen.se/_next/static/chunks/1uzqubf0pi73-.js:1:156672)\n    at i_ (https://www.riksdagen.se/_next/static/chunks/1uzqubf0pi73-.js:1:154577)\n    at iu (https://www.riksdagen.se/_next/static/chunks/1uzqubf0pi73-.js:1:140569)\n    at io (https://www.riksdagen.se/_next/static/chunks/1uzqubf0pi73-.js:1:139015)\n    at iY (https://www.riksdagen.se/_next/static/chunks/1uzqubf0pi73-.js:1:160802)\n    at R (https://www.riksdagen.se/_next/static/chunks/1uzqubf0pi73-.js:1:202806)",
-     "shot": "shot-6.jpg"
+     "shot": "shot-6.jpg",
+     "minimal": {
+      "status": "krympt",
+      "from": 166,
+      "steps": 0,
+      "startPath": "/sv/webb-tv/video/regeringsforklaring/regeringsforklaring_hec120261204rf/",
+      "verified": "2/2",
+      "pause": 0,
+      "runs": 3,
+      "seconds": 14,
+      "file": "kaos-3.spec.js",
+      "actions": []
+     }
     },
     {
      "type": "avbruten-hämtning",
@@ -68252,7 +68264,12 @@
      "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/gurgin-bakircioglu_b7b92d3b-b95a-48a8-b486-0c79847fdb6d/?doktyp=fr%2Ckam-al%2Cfr%2Ckam-al",
      "t": 29937,
      "stack": "Unhandled Promise Rejection: TypeError: undefined is not an object (evaluating 'e.relatedDocuments')\n    at unknown (https://www.riksdagen.se/_next/static/chunks/0qq9tpn576v3-.js:1:7148)\n    at unknown (https://www.riksdagen.se/_next/static/chunks/0nkkrzfw0xlxb.js:3:8702)",
-     "shot": "shot-6.jpg"
+     "shot": "shot-6.jpg",
+     "minimal": {
+      "status": "ej återskapat",
+      "runs": 9,
+      "note": "Felet kom inte tillbaka vid omkörning – troligen tidsberoende"
+     }
     }
    ],
    "shots": [
