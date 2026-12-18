@@ -4520,7 +4520,12 @@
      "url": "https://www.riksdagen.se/sv/",
      "t": 5109,
      "stack": "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at reportError (https://www.riksdagen.se/_next/static/chunks/1uzqubf0pi73-.js:1:61521)\n    at f (https://www.riksdagen.se/_next/static/chunks/1uzqubf0pi73-.js:1:15330)\n    at iT (https://www.riksdagen.se/_next/static/chunks/1uzqubf0pi73-.js:1:156672)\n    at i_ (https://www.riksdagen.se/_next/static/chunks/1uzqubf0pi73-.js:1:154577)\n    at iu (https://www.riksdagen.se/_next/static/chunks/1uzqubf0pi73-.js:1:140569)\n    at io (https://www.riksdagen.se/_next/static/chunks/1uzqubf0pi73-.js:1:139015)\n    at iY (https://www.riksdagen.se/_next/static/chunks/1uzqubf0pi73-.js:1:160802)\n    at R (https://www.riksdagen.se/_next/static/chunks/1uzqubf0pi73-.js:1:202806)",
-     "shot": "shot-1.jpg"
+     "shot": "shot-1.jpg",
+     "minimal": {
+      "status": "ej återskapat",
+      "runs": 3,
+      "note": "Felet kom inte tillbaka vid omkörning – troligen tidsberoende"
+     }
     },
     {
      "type": "avbruten-hämtning",
@@ -36771,7 +36776,12 @@
      "url": "https://www.riksdagen.se/sv/webb-tv/video/debatt-om-forslag/utgiftsomrade-3-skatt-tull-och-exekution_he01sku1/?pos=668&autoplay=true",
      "t": 23287,
      "stack": "",
-     "shot": "shot-12.jpg"
+     "shot": "shot-12.jpg",
+     "minimal": {
+      "status": "ej återskapat",
+      "runs": 9,
+      "note": "Felet kom inte tillbaka vid omkörning – troligen tidsberoende"
+     }
     }
    ],
    "shots": [
@@ -45945,7 +45955,21 @@
      "url": "https://www.riksdagen.se/sv/sa-fungerar-riksdagen/",
      "t": 9109,
      "resource": "document",
-     "shot": "shot-4.jpg"
+     "shot": "shot-4.jpg",
+     "minimal": {
+      "status": "krympt",
+      "from": 93,
+      "steps": 1,
+      "startPath": "/sv/sa-fungerar-riksdagen/",
+      "verified": "2/2",
+      "pause": 0,
+      "runs": 13,
+      "seconds": 86,
+      "file": "kaos-1.spec.js",
+      "actions": [
+       "gå till /sv/Recycle-Bin/beslutar-om-statens-budget2/"
+      ]
+     }
     },
     {
      "type": "react-hydrering",
@@ -45965,7 +45989,12 @@
      "url": "https://www.riksdagen.se/sv/Recycle-Bin/beslutar-om-statens-budget2/",
      "t": 10320,
      "resource": "fetch",
-     "shot": "shot-6.jpg"
+     "shot": "shot-6.jpg",
+     "minimal": {
+      "status": "ej återskapat",
+      "runs": 9,
+      "note": "Felet kom inte tillbaka vid omkörning – troligen tidsberoende"
+     }
     },
     {
      "type": "react-hydrering",
