@@ -31645,7 +31645,12 @@
      "t": 16537,
      "stack": "Fetch API cannot load https://www.riksdagen.se/_next/data/5o_UP1IMKLi8AcNo9sVdj/sv/ledamoter-och-partier/ledamot/elisabeth-thand-ringqvist_0a3d47e0-9e04-4726-b141-966d1ba8064d.json due to access control checks.\n    at e (https://www.riksdagen.se/_next/static/chunks/0c1t0em4pzcuw.js:5:33278)\n    at d (https://www.riksdagen.se/_next/static/chunks/0c1t0em4pzcuw.js:5:33440)\n    at Y (https://www.riksdagen.se/_next/static/chunks/0c1t0em4pzcuw.js:5:34658)\n    at z (https://www.riksdagen.se/_next/static/chunks/0c1t0em4pzcuw.js:5:30655)",
      "shot": "shot-3.jpg",
-     "note": "Kunde inte verifiera CORS (inget svar från servern)"
+     "note": "Kunde inte verifiera CORS (inget svar från servern)",
+     "minimal": {
+      "status": "ej återskapat",
+      "runs": 6,
+      "note": "Felet kom inte tillbaka vid omkörning – troligen tidsberoende"
+     }
     },
     {
      "type": "cors-misstänkt",
@@ -31672,7 +31677,12 @@
      "t": 17089,
      "stack": "Fetch API cannot load https://www.riksdagen.se/_next/data/5o_UP1IMKLi8AcNo9sVdj/sv/ledamoter-och-partier/ledamot/hannes-hervieu_95d25487-ff55-468d-a188-a6c6b4006377.json?slug=ledamoter-och-partier&slug=ledamot&slug=hannes-hervieu_95d25487-ff55-468d-a188-a6c6b4006377 due to access control checks.\n    at e (https://www.riksdagen.se/_next/static/chunks/0c1t0em4pzcuw.js:5:33278)\n    at d (https://www.riksdagen.se/_next/static/chunks/0c1t0em4pzcuw.js:5:33440)\n    at Y (https://www.riksdagen.se/_next/static/chunks/0c1t0em4pzcuw.js:5:34658)\n    at z (https://www.riksdagen.se/_next/static/chunks/0c1t0em4pzcuw.js:5:30655)",
      "shot": "shot-3.jpg",
-     "note": "Servern svarade utan Access-Control-Allow-Origin – riktigt CORS-fel"
+     "note": "Servern svarade utan Access-Control-Allow-Origin – riktigt CORS-fel",
+     "minimal": {
+      "status": "ej återskapat",
+      "runs": 6,
+      "note": "Felet kom inte tillbaka vid omkörning – troligen tidsberoende"
+     }
     },
     {
      "type": "cors-misstänkt",
@@ -31715,7 +31725,12 @@
      "t": 17976,
      "stack": "Fetch API cannot load https://www.riksdagen.se/_next/data/5o_UP1IMKLi8AcNo9sVdj/sv/ledamoter-och-partier/ledamot/daniel-backstrom_d9b65520-dba2-4ec1-a124-d89d667ebf37.json?slug=ledamoter-och-partier&slug=ledamot&slug=daniel-backstrom_d9b65520-dba2-4ec1-a124-d89d667ebf37 due to access control checks.\n    at e (https://www.riksdagen.se/_next/static/chunks/0c1t0em4pzcuw.js:5:33278)\n    at d (https://www.riksdagen.se/_next/static/chunks/0c1t0em4pzcuw.js:5:33440)\n    at Y (https://www.riksdagen.se/_next/static/chunks/0c1t0em4pzcuw.js:5:34658)\n    at z (https://www.riksdagen.se/_next/static/chunks/0c1t0em4pzcuw.js:5:30655)",
      "note": "Servern svarade utan Access-Control-Allow-Origin – riktigt CORS-fel",
-     "shot": "shot-4.jpg"
+     "shot": "shot-4.jpg",
+     "minimal": {
+      "status": "ej återskapat",
+      "runs": 6,
+      "note": "Felet kom inte tillbaka vid omkörning – troligen tidsberoende"
+     }
     },
     {
      "type": "cors-misstänkt",
@@ -31726,7 +31741,12 @@
      "t": 17995,
      "stack": "Fetch API cannot load https://www.riksdagen.se/_next/data/5o_UP1IMKLi8AcNo9sVdj/sv/ledamoter-och-partier/ledamot/muharrem-demirok_8f411454-d7ac-46dd-b505-ad4de24ad18b.json due to access control checks.\n    at e (https://www.riksdagen.se/_next/static/chunks/0c1t0em4pzcuw.js:5:33278)\n    at d (https://www.riksdagen.se/_next/static/chunks/0c1t0em4pzcuw.js:5:33440)\n    at Y (https://www.riksdagen.se/_next/static/chunks/0c1t0em4pzcuw.js:5:34658)\n    at z (https://www.riksdagen.se/_next/static/chunks/0c1t0em4pzcuw.js:5:30655)",
      "note": "Servern svarade utan Access-Control-Allow-Origin – riktigt CORS-fel",
-     "shot": "shot-4.jpg"
+     "shot": "shot-4.jpg",
+     "minimal": {
+      "status": "ej återskapat",
+      "runs": 6,
+      "note": "Felet kom inte tillbaka vid omkörning – troligen tidsberoende"
+     }
     },
     {
      "type": "cors-misstänkt",
