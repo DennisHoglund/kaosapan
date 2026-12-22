@@ -4609,10 +4609,11 @@
      "reason": "fynd"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv__iphone-14__26121900.zip",
    "replay": "node kaos.mjs --page \"/sv/\" --device \"iPhone 14\" --seed 26121900 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv__pixel-7__26121901",
@@ -9250,10 +9251,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv__pixel-7__26121901.zip",
    "replay": "node kaos.mjs --page \"/sv/\" --device \"Pixel 7\" --seed 26121901 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-aktuellt__iphone-14__26121902",
@@ -13872,10 +13874,11 @@
      "reason": "fynd"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-aktuellt__iphone-14__26121902.zip",
    "replay": "node kaos.mjs --page \"/sv/aktuellt/\" --device \"iPhone 14\" --seed 26121902 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-aktuellt__pixel-7__26121903",
@@ -18404,10 +18407,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-aktuellt__pixel-7__26121903.zip",
    "replay": "node kaos.mjs --page \"/sv/aktuellt/\" --device \"Pixel 7\" --seed 26121903 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-dokument-och-lagar__iphone-14__26121904",
@@ -23083,10 +23087,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-dokument-och-lagar__iphone-14__26121904.zip",
    "replay": "node kaos.mjs --page \"/sv/dokument-och-lagar/\" --device \"iPhone 14\" --seed 26121904 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-dokument-och-lagar__pixel-7__26121905",
@@ -27638,10 +27643,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-dokument-och-lagar__pixel-7__26121905.zip",
    "replay": "node kaos.mjs --page \"/sv/dokument-och-lagar/\" --device \"Pixel 7\" --seed 26121905 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-ledamoter-och-partier__iphone-14__26121906",
@@ -32349,10 +32355,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-ledamoter-och-partier__iphone-14__26121906.zip",
    "replay": "node kaos.mjs --page \"/sv/ledamoter-och-partier/\" --device \"iPhone 14\" --seed 26121906 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-ledamoter-och-partier__pixel-7__26121907",
@@ -36991,10 +36998,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-ledamoter-och-partier__pixel-7__26121907.zip",
    "replay": "node kaos.mjs --page \"/sv/ledamoter-och-partier/\" --device \"Pixel 7\" --seed 26121907 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-webb-tv__iphone-14__26121908",
@@ -41559,10 +41567,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-webb-tv__iphone-14__26121908.zip",
    "replay": "node kaos.mjs --page \"/sv/webb-tv/\" --device \"iPhone 14\" --seed 26121908 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-webb-tv__pixel-7__26121909",
@@ -46140,10 +46149,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-webb-tv__pixel-7__26121909.zip",
    "replay": "node kaos.mjs --page \"/sv/webb-tv/\" --device \"Pixel 7\" --seed 26121909 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-sa-funkar-riksdagen-ordbok__iphone-14__26121910",
@@ -50812,10 +50822,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-sa-funkar-riksdagen-ordbok__iphone-14__26121910.zip",
    "replay": "node kaos.mjs --page \"/sv/sa-funkar-riksdagen/ordbok/\" --device \"iPhone 14\" --seed 26121910 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-sa-funkar-riksdagen-ordbok__pixel-7__26121911",
@@ -55351,10 +55362,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-sa-funkar-riksdagen-ordbok__pixel-7__26121911.zip",
    "replay": "node kaos.mjs --page \"/sv/sa-funkar-riksdagen/ordbok/\" --device \"Pixel 7\" --seed 26121911 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-lattlast__iphone-14__26121912",
@@ -59822,10 +59834,11 @@
      "reason": "fynd"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-lattlast__iphone-14__26121912.zip",
    "replay": "node kaos.mjs --page \"/sv/lattlast/\" --device \"iPhone 14\" --seed 26121912 --actions 300",
-   "kind": "slump"
+   "kind": "slump",
+   "videoRemoved": true
   },
   {
    "id": "sv-aktuellt-kalendersida-kalenderhandelse-2027-juni-9-arbetsplenum-rdhec120270610ap__pixel-7__26121913",
@@ -64290,10 +64303,11 @@
      "reason": "fynd"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-aktuellt-kalendersida-kalenderhandelse-2027-juni-9-arbetsplenum-rdhec120270610ap__pixel-7__26121913.zip",
    "replay": "node kaos.mjs --page \"/sv/aktuellt/kalendersida/kalenderhandelse/2027/juni/9/arbetsplenum_rdhec120270610ap/\" --device \"Pixel 7\" --seed 26121913 --actions 300",
-   "kind": "slump"
+   "kind": "slump",
+   "videoRemoved": true
   },
   {
    "id": "sv-kontakt-och-besok-for-larare-skolbesok-demokrativerkstaden__iphone-14__26121914",
@@ -68876,10 +68890,11 @@
      "reason": "fynd"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-kontakt-och-besok-for-larare-skolbesok-demokrativerkstaden__iphone-14__26121914.zip",
    "replay": "node kaos.mjs --page \"/sv/kontakt-och-besok/for-larare/skolbesok/demokrativerkstaden/\" --device \"iPhone 14\" --seed 26121914 --actions 300",
-   "kind": "slump"
+   "kind": "slump",
+   "videoRemoved": true
   },
   {
    "id": "sv-utskick-bik-2025-apr-2-riksdagsbeslut-2-april__pixel-7__26121915",
@@ -73448,10 +73463,11 @@
      "reason": "fynd"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-utskick-bik-2025-apr-2-riksdagsbeslut-2-april__pixel-7__26121915.zip",
    "replay": "node kaos.mjs --page \"/sv/utskick-bik/2025/apr/2/riksdagsbeslut-2-april/\" --device \"Pixel 7\" --seed 26121915 --actions 300",
-   "kind": "slump"
+   "kind": "slump",
+   "videoRemoved": true
   },
   {
    "id": "sv-sok__iphone-14__26121916",
@@ -77965,10 +77981,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-sok__iphone-14__26121916.zip",
    "replay": "node kaos.mjs --page \"/sv/sok/\" --device \"iPhone 14\" --seed 26121916 --actions 300",
-   "kind": "slump"
+   "kind": "slump",
+   "videoRemoved": true
   },
   {
    "id": "sv-sa-fungerar-riksdagen-riksdagens-uppgifter-beslutar-om-statens-budget-sa-tar-riksdagen-beslut-om-statens-budget__pixel-7__26121917",
@@ -82572,10 +82589,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-sa-fungerar-riksdagen-riksdagens-uppgifter-beslutar-om-statens-budget-sa-tar-riksdagen-beslut-om-statens-budget__pixel-7__26121917.zip",
    "replay": "node kaos.mjs --page \"/sv/sa-fungerar-riksdagen/riksdagens-uppgifter/beslutar-om-statens-budget/sa-tar-riksdagen-beslut-om-statens-budget/\" --device \"Pixel 7\" --seed 26121917 --actions 300",
-   "kind": "slump"
+   "kind": "slump",
+   "videoRemoved": true
   }
  ],
  "findings": 84,

@@ -4643,10 +4643,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv__iphone-14__26121700.zip",
    "replay": "node kaos.mjs --page \"/sv/\" --device \"iPhone 14\" --seed 26121700 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv__pixel-7__26121701",
@@ -9152,10 +9153,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv__pixel-7__26121701.zip",
    "replay": "node kaos.mjs --page \"/sv/\" --device \"Pixel 7\" --seed 26121701 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-aktuellt__iphone-14__26121702",
@@ -13819,10 +13821,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-aktuellt__iphone-14__26121702.zip",
    "replay": "node kaos.mjs --page \"/sv/aktuellt/\" --device \"iPhone 14\" --seed 26121702 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-aktuellt__pixel-7__26121703",
@@ -18477,10 +18480,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-aktuellt__pixel-7__26121703.zip",
    "replay": "node kaos.mjs --page \"/sv/aktuellt/\" --device \"Pixel 7\" --seed 26121703 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-dokument-och-lagar__iphone-14__26121704",
@@ -23014,10 +23018,11 @@
      "reason": "fynd"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-dokument-och-lagar__iphone-14__26121704.zip",
    "replay": "node kaos.mjs --page \"/sv/dokument-och-lagar/\" --device \"iPhone 14\" --seed 26121704 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-dokument-och-lagar__pixel-7__26121705",
@@ -27610,10 +27615,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-dokument-och-lagar__pixel-7__26121705.zip",
    "replay": "node kaos.mjs --page \"/sv/dokument-och-lagar/\" --device \"Pixel 7\" --seed 26121705 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-ledamoter-och-partier__iphone-14__26121706",
@@ -32184,10 +32190,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-ledamoter-och-partier__iphone-14__26121706.zip",
    "replay": "node kaos.mjs --page \"/sv/ledamoter-och-partier/\" --device \"iPhone 14\" --seed 26121706 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-ledamoter-och-partier__pixel-7__26121707",
@@ -36870,10 +36877,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-ledamoter-och-partier__pixel-7__26121707.zip",
    "replay": "node kaos.mjs --page \"/sv/ledamoter-och-partier/\" --device \"Pixel 7\" --seed 26121707 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-webb-tv__iphone-14__26121708",
@@ -41458,10 +41466,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-webb-tv__iphone-14__26121708.zip",
    "replay": "node kaos.mjs --page \"/sv/webb-tv/\" --device \"iPhone 14\" --seed 26121708 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-webb-tv__pixel-7__26121709",
@@ -46135,10 +46144,11 @@
      "reason": "fynd"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-webb-tv__pixel-7__26121709.zip",
    "replay": "node kaos.mjs --page \"/sv/webb-tv/\" --device \"Pixel 7\" --seed 26121709 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-sa-funkar-riksdagen-ordbok__iphone-14__26121710",
@@ -50697,10 +50707,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-sa-funkar-riksdagen-ordbok__iphone-14__26121710.zip",
    "replay": "node kaos.mjs --page \"/sv/sa-funkar-riksdagen/ordbok/\" --device \"iPhone 14\" --seed 26121710 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-sa-funkar-riksdagen-ordbok__pixel-7__26121711",
@@ -55423,10 +55434,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-sa-funkar-riksdagen-ordbok__pixel-7__26121711.zip",
    "replay": "node kaos.mjs --page \"/sv/sa-funkar-riksdagen/ordbok/\" --device \"Pixel 7\" --seed 26121711 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-dokument-och-lagar-dokument-motion-rodljuskameror-for-okad-trafiksakerhet-hd022583__iphone-14__26121712",
@@ -60044,10 +60056,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-dokument-och-lagar-dokument-motion-rodljuskameror-for-okad-trafiksakerhet-hd022583__iphone-14__26121712.zip",
    "replay": "node kaos.mjs --page \"/sv/dokument-och-lagar/dokument/motion/rodljuskameror-for-okad-trafiksakerhet_hd022583/\" --device \"iPhone 14\" --seed 26121712 --actions 300",
-   "kind": "slump"
+   "kind": "slump",
+   "videoRemoved": true
   },
   {
    "id": "sv-lattlast-besok-riksdagen__pixel-7__26121713",
@@ -64647,10 +64660,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-lattlast-besok-riksdagen__pixel-7__26121713.zip",
    "replay": "node kaos.mjs --page \"/sv/lattlast/besok-riksdagen/\" --device \"Pixel 7\" --seed 26121713 --actions 300",
-   "kind": "slump"
+   "kind": "slump",
+   "videoRemoved": true
   },
   {
    "id": "sv-om-webbplatsen-tillganglighet-for-riksdagens-webbplats-anmal-brister-i-webbplatsens-tillganglighet__iphone-14__26121714",
@@ -69117,10 +69131,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-om-webbplatsen-tillganglighet-for-riksdagens-webbplats-anmal-brister-i-webbplatsens-tillganglighet__iphone-14__26121714.zip",
    "replay": "node kaos.mjs --page \"/sv/om-webbplatsen/tillganglighet-for-riksdagens-webbplats/anmal-brister-i-webbplatsens-tillganglighet/\" --device \"iPhone 14\" --seed 26121714 --actions 300",
-   "kind": "slump"
+   "kind": "slump",
+   "videoRemoved": true
   },
   {
    "id": "sv-dokument-och-lagar-riksdagens-oppna-data-anvandarstod-om-apiet__pixel-7__26121715",
@@ -73832,10 +73847,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-dokument-och-lagar-riksdagens-oppna-data-anvandarstod-om-apiet__pixel-7__26121715.zip",
    "replay": "node kaos.mjs --page \"/sv/dokument-och-lagar/riksdagens-oppna-data/anvandarstod/om-apiet/\" --device \"Pixel 7\" --seed 26121715 --actions 300",
-   "kind": "slump"
+   "kind": "slump",
+   "videoRemoved": true
   },
   {
    "id": "sv-teckensprak-sa-fungerar-riksdagen-sa-arbetar-ledamoterna__iphone-14__26121716",
@@ -78431,10 +78447,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-teckensprak-sa-fungerar-riksdagen-sa-arbetar-ledamoterna__iphone-14__26121716.zip",
    "replay": "node kaos.mjs --page \"/sv/teckensprak/sa-fungerar-riksdagen/sa-arbetar-ledamoterna/\" --device \"iPhone 14\" --seed 26121716 --actions 300",
-   "kind": "slump"
+   "kind": "slump",
+   "videoRemoved": true
   },
   {
    "id": "sv-ledamoter-och-partier-ledamot-marie-nordstrom-6a699b57-fc64-4f63-b7f6-0379622d56be__pixel-7__26121717",
@@ -82977,10 +82994,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-ledamoter-och-partier-ledamot-marie-nordstrom-6a699b57-fc64-4f63-b7f6-0379622d56be__pixel-7__26121717.zip",
    "replay": "node kaos.mjs --page \"/sv/ledamoter-och-partier/ledamot/marie-nordstrom_6a699b57-fc64-4f63-b7f6-0379622d56be/\" --device \"Pixel 7\" --seed 26121717 --actions 300",
-   "kind": "slump"
+   "kind": "slump",
+   "videoRemoved": true
   }
  ],
  "findings": 97,
