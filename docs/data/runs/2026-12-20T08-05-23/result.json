@@ -4572,10 +4572,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv__iphone-14__26122000.zip",
    "replay": "node kaos.mjs --page \"/sv/\" --device \"iPhone 14\" --seed 26122000 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv__pixel-7__26122001",
@@ -9133,10 +9134,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv__pixel-7__26122001.zip",
    "replay": "node kaos.mjs --page \"/sv/\" --device \"Pixel 7\" --seed 26122001 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-aktuellt__iphone-14__26122002",
@@ -13571,10 +13573,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-aktuellt__iphone-14__26122002.zip",
    "replay": "node kaos.mjs --page \"/sv/aktuellt/\" --device \"iPhone 14\" --seed 26122002 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-aktuellt__pixel-7__26122003",
@@ -18035,10 +18038,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-aktuellt__pixel-7__26122003.zip",
    "replay": "node kaos.mjs --page \"/sv/aktuellt/\" --device \"Pixel 7\" --seed 26122003 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-dokument-och-lagar__iphone-14__26122004",
@@ -22520,10 +22524,11 @@
      "reason": "fynd"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-dokument-och-lagar__iphone-14__26122004.zip",
    "replay": "node kaos.mjs --page \"/sv/dokument-och-lagar/\" --device \"iPhone 14\" --seed 26122004 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-dokument-och-lagar__pixel-7__26122005",
@@ -27112,10 +27117,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-dokument-och-lagar__pixel-7__26122005.zip",
    "replay": "node kaos.mjs --page \"/sv/dokument-och-lagar/\" --device \"Pixel 7\" --seed 26122005 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-ledamoter-och-partier__iphone-14__26122006",
@@ -31948,10 +31954,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-ledamoter-och-partier__iphone-14__26122006.zip",
    "replay": "node kaos.mjs --page \"/sv/ledamoter-och-partier/\" --device \"iPhone 14\" --seed 26122006 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-ledamoter-och-partier__pixel-7__26122007",
@@ -36573,10 +36580,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-ledamoter-och-partier__pixel-7__26122007.zip",
    "replay": "node kaos.mjs --page \"/sv/ledamoter-och-partier/\" --device \"Pixel 7\" --seed 26122007 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-webb-tv__iphone-14__26122008",
@@ -41214,10 +41222,11 @@
      "reason": "fynd"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-webb-tv__iphone-14__26122008.zip",
    "replay": "node kaos.mjs --page \"/sv/webb-tv/\" --device \"iPhone 14\" --seed 26122008 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-webb-tv__pixel-7__26122009",
@@ -45804,10 +45813,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-webb-tv__pixel-7__26122009.zip",
    "replay": "node kaos.mjs --page \"/sv/webb-tv/\" --device \"Pixel 7\" --seed 26122009 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-sa-funkar-riksdagen-ordbok__iphone-14__26122010",
@@ -50433,10 +50443,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-sa-funkar-riksdagen-ordbok__iphone-14__26122010.zip",
    "replay": "node kaos.mjs --page \"/sv/sa-funkar-riksdagen/ordbok/\" --device \"iPhone 14\" --seed 26122010 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-sa-funkar-riksdagen-ordbok__pixel-7__26122011",
@@ -55170,10 +55181,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-sa-funkar-riksdagen-ordbok__pixel-7__26122011.zip",
    "replay": "node kaos.mjs --page \"/sv/sa-funkar-riksdagen/ordbok/\" --device \"Pixel 7\" --seed 26122011 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-dokument-och-lagar-dokument-yttrande-varandringsbudget-for-2022-h905juu8y__iphone-14__26122012",
@@ -59828,10 +59840,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-dokument-och-lagar-dokument-yttrande-varandringsbudget-for-2022-h905juu8y__iphone-14__26122012.zip",
    "replay": "node kaos.mjs --page \"/sv/dokument-och-lagar/dokument/yttrande/varandringsbudget-for-2022_h905juu8y/\" --device \"iPhone 14\" --seed 26122012 --actions 300",
-   "kind": "slump"
+   "kind": "slump",
+   "videoRemoved": true
   },
   {
    "id": "sv-kontakt-och-besok-arbeta-hos-oss-lediga-jobb-annons-sakerhetshandlaggare-till-sakerhetsavdelningen-1001__pixel-7__26122013",
@@ -64553,10 +64566,11 @@
      "reason": "fynd"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-kontakt-och-besok-arbeta-hos-oss-lediga-jobb-annons-sakerhetshandlaggare-till-sakerhetsavdelningen-1001__pixel-7__26122013.zip",
    "replay": "node kaos.mjs --page \"/sv/kontakt-och-besok/arbeta-hos-oss/lediga-jobb/annons/sakerhetshandlaggare-till-sakerhetsavdelningen_1001/\" --device \"Pixel 7\" --seed 26122013 --actions 300",
-   "kind": "slump"
+   "kind": "slump",
+   "videoRemoved": true
   },
   {
    "id": "sv-webb-tv-video-beslut-beslut-h8c320210617juu23__iphone-14__26122014",
@@ -69114,10 +69128,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-webb-tv-video-beslut-beslut-h8c320210617juu23__iphone-14__26122014.zip",
    "replay": "node kaos.mjs --page \"/sv/webb-tv/video/beslut/beslut_h8c320210617juu23/\" --device \"iPhone 14\" --seed 26122014 --actions 300",
-   "kind": "slump"
+   "kind": "slump",
+   "videoRemoved": true
   },
   {
    "id": "sv-aktuellt-kalendersida-kalenderhandelse-2020-apr-22-skatteutskottets-sammantrade-rdh7a3sku20__pixel-7__26122015",
@@ -73705,10 +73720,11 @@
      "reason": "fynd"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-aktuellt-kalendersida-kalenderhandelse-2020-apr-22-skatteutskottets-sammantrade-rdh7a3sku20__pixel-7__26122015.zip",
    "replay": "node kaos.mjs --page \"/sv/aktuellt/kalendersida/kalenderhandelse/2020/apr/22/skatteutskottets-sammantrade_rdh7a3sku20/\" --device \"Pixel 7\" --seed 26122015 --actions 300",
-   "kind": "slump"
+   "kind": "slump",
+   "videoRemoved": true
   },
   {
    "id": "sv-dokument-och-lagar-dokument-svar-pa-skriftlig-fraga-regeringens-bedomning-av-paverkade-vattenkraftverk-hc121127__iphone-14__26122016",
@@ -78288,10 +78304,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-dokument-och-lagar-dokument-svar-pa-skriftlig-fraga-regeringens-bedomning-av-paverkade-vattenkraftverk-hc121127__iphone-14__26122016.zip",
    "replay": "node kaos.mjs --page \"/sv/dokument-och-lagar/dokument/svar-pa-skriftlig-fraga/regeringens-bedomning-av-paverkade-vattenkraftverk_hc121127/\" --device \"iPhone 14\" --seed 26122016 --actions 300",
-   "kind": "slump"
+   "kind": "slump",
+   "videoRemoved": true
   },
   {
    "id": "sv-kontakt-och-besok-arbeta-hos-oss-lediga-jobb-annons-utredare-till-riksdagens-utvarderings-och-993__pixel-7__26122017",
@@ -82799,10 +82816,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-kontakt-och-besok-arbeta-hos-oss-lediga-jobb-annons-utredare-till-riksdagens-utvarderings-och-993__pixel-7__26122017.zip",
    "replay": "node kaos.mjs --page \"/sv/kontakt-och-besok/arbeta-hos-oss/lediga-jobb/annons/utredare-till-riksdagens-utvarderings-och_993/\" --device \"Pixel 7\" --seed 26122017 --actions 300",
-   "kind": "slump"
+   "kind": "slump",
+   "videoRemoved": true
   }
  ],
  "findings": 107,
