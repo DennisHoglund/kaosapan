@@ -4461,10 +4461,11 @@
      "reason": "fynd"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv__iphone-14__26122500.zip",
    "replay": "node kaos.mjs --page \"/sv/\" --device \"iPhone 14\" --seed 26122500 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv__pixel-7__26122501",
@@ -48919,10 +48920,11 @@
      "reason": "fynd"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-sa-funkar-riksdagen-ordbok__iphone-14__26122510.zip",
    "replay": "node kaos.mjs --page \"/sv/sa-funkar-riksdagen/ordbok/\" --device \"iPhone 14\" --seed 26122510 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-sa-funkar-riksdagen-ordbok__pixel-7__26122511",

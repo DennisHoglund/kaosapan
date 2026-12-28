@@ -4586,10 +4586,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv__iphone-14__26122400.zip",
    "replay": "node kaos.mjs --page \"/sv/\" --device \"iPhone 14\" --seed 26122400 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv__pixel-7__26122401",
@@ -9180,10 +9181,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv__pixel-7__26122401.zip",
    "replay": "node kaos.mjs --page \"/sv/\" --device \"Pixel 7\" --seed 26122401 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-aktuellt__iphone-14__26122402",
@@ -13778,10 +13780,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-aktuellt__iphone-14__26122402.zip",
    "replay": "node kaos.mjs --page \"/sv/aktuellt/\" --device \"iPhone 14\" --seed 26122402 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-aktuellt__pixel-7__26122403",
@@ -18345,10 +18348,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-aktuellt__pixel-7__26122403.zip",
    "replay": "node kaos.mjs --page \"/sv/aktuellt/\" --device \"Pixel 7\" --seed 26122403 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-dokument-och-lagar__iphone-14__26122404",
@@ -22891,10 +22895,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-dokument-och-lagar__iphone-14__26122404.zip",
    "replay": "node kaos.mjs --page \"/sv/dokument-och-lagar/\" --device \"iPhone 14\" --seed 26122404 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-dokument-och-lagar__pixel-7__26122405",
@@ -27637,10 +27642,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-dokument-och-lagar__pixel-7__26122405.zip",
    "replay": "node kaos.mjs --page \"/sv/dokument-och-lagar/\" --device \"Pixel 7\" --seed 26122405 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-ledamoter-och-partier__iphone-14__26122406",
@@ -32213,10 +32219,11 @@
      "reason": "fynd"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-ledamoter-och-partier__iphone-14__26122406.zip",
    "replay": "node kaos.mjs --page \"/sv/ledamoter-och-partier/\" --device \"iPhone 14\" --seed 26122406 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-ledamoter-och-partier__pixel-7__26122407",
@@ -36765,10 +36772,11 @@
      "reason": "fynd"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-ledamoter-och-partier__pixel-7__26122407.zip",
    "replay": "node kaos.mjs --page \"/sv/ledamoter-och-partier/\" --device \"Pixel 7\" --seed 26122407 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-webb-tv__iphone-14__26122408",
@@ -41334,10 +41342,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-webb-tv__iphone-14__26122408.zip",
    "replay": "node kaos.mjs --page \"/sv/webb-tv/\" --device \"iPhone 14\" --seed 26122408 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-webb-tv__pixel-7__26122409",
@@ -45784,10 +45793,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-webb-tv__pixel-7__26122409.zip",
    "replay": "node kaos.mjs --page \"/sv/webb-tv/\" --device \"Pixel 7\" --seed 26122409 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-sa-funkar-riksdagen-ordbok__iphone-14__26122410",
@@ -50422,10 +50432,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-sa-funkar-riksdagen-ordbok__iphone-14__26122410.zip",
    "replay": "node kaos.mjs --page \"/sv/sa-funkar-riksdagen/ordbok/\" --device \"iPhone 14\" --seed 26122410 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-sa-funkar-riksdagen-ordbok__pixel-7__26122411",
@@ -54972,10 +54983,11 @@
      "reason": "fynd"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-sa-funkar-riksdagen-ordbok__pixel-7__26122411.zip",
    "replay": "node kaos.mjs --page \"/sv/sa-funkar-riksdagen/ordbok/\" --device \"Pixel 7\" --seed 26122411 --actions 300",
-   "kind": "fast"
+   "kind": "fast",
+   "videoRemoved": true
   },
   {
    "id": "sv-utskick-bik-2024-sep-25-riksdagsbeslut-25-september__iphone-14__26122412",
@@ -59624,10 +59636,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-utskick-bik-2024-sep-25-riksdagsbeslut-25-september__iphone-14__26122412.zip",
    "replay": "node kaos.mjs --page \"/sv/utskick-bik/2024/sep/25/riksdagsbeslut-25-september/\" --device \"iPhone 14\" --seed 26122412 --actions 300",
-   "kind": "slump"
+   "kind": "slump",
+   "videoRemoved": true
   },
   {
    "id": "sv-kontakt-och-besok-riksdagsbiblioteket-kurser-och-boka-bibliotekarie__pixel-7__26122413",
@@ -64064,10 +64077,11 @@
      "reason": "fynd"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-kontakt-och-besok-riksdagsbiblioteket-kurser-och-boka-bibliotekarie__pixel-7__26122413.zip",
    "replay": "node kaos.mjs --page \"/sv/kontakt-och-besok/riksdagsbiblioteket/kurser-och-boka-bibliotekarie/\" --device \"Pixel 7\" --seed 26122413 --actions 300",
-   "kind": "slump"
+   "kind": "slump",
+   "videoRemoved": true
   },
   {
    "id": "sv-webb-tv-video-beslut-beslut-h8c320201111nu7__iphone-14__26122414",
@@ -68780,10 +68794,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-webb-tv-video-beslut-beslut-h8c320201111nu7__iphone-14__26122414.zip",
    "replay": "node kaos.mjs --page \"/sv/webb-tv/video/beslut/beslut_h8c320201111nu7/\" --device \"iPhone 14\" --seed 26122414 --actions 300",
-   "kind": "slump"
+   "kind": "slump",
+   "videoRemoved": true
   },
   {
    "id": "sv-teckensprak-sa-fungerar-eu-eu-valet-2019__pixel-7__26122415",
@@ -73362,10 +73377,11 @@
      "reason": "fynd"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-teckensprak-sa-fungerar-eu-eu-valet-2019__pixel-7__26122415.zip",
    "replay": "node kaos.mjs --page \"/sv/teckensprak/sa-fungerar-eu/eu-valet-2019/\" --device \"Pixel 7\" --seed 26122415 --actions 300",
-   "kind": "slump"
+   "kind": "slump",
+   "videoRemoved": true
   },
   {
    "id": "sv-utskick-aktuellt-2025-juni-10-aktuellt-utskott-staller-sig-bakom-forslag-till-ny-marin-nationalpark-i-ostersjon__iphone-14__26122416",
@@ -77907,10 +77923,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-utskick-aktuellt-2025-juni-10-aktuellt-utskott-staller-sig-bakom-forslag-till-ny-marin-nationalpark-i-ostersjon__iphone-14__26122416.zip",
    "replay": "node kaos.mjs --page \"/sv/utskick-aktuellt/2025/juni/10/aktuellt-utskott-staller-sig-bakom-forslag-till-ny-marin-nationalpark-i-ostersjon/\" --device \"iPhone 14\" --seed 26122416 --actions 300",
-   "kind": "slump"
+   "kind": "slump",
+   "videoRemoved": true
   },
   {
    "id": "sv-ledamoter-och-partier-ledamot-solveig-ternstrom-cee84ede-7ee0-41f5-8f24-8612ad791788__pixel-7__26122417",
@@ -82374,10 +82391,11 @@
      "reason": "ny sida"
     }
    ],
-   "video": "video.mp4",
+   "video": null,
    "trace": "sv-ledamoter-och-partier-ledamot-solveig-ternstrom-cee84ede-7ee0-41f5-8f24-8612ad791788__pixel-7__26122417.zip",
    "replay": "node kaos.mjs --page \"/sv/ledamoter-och-partier/ledamot/solveig-ternstrom_cee84ede-7ee0-41f5-8f24-8612ad791788/\" --device \"Pixel 7\" --seed 26122417 --actions 300",
-   "kind": "slump"
+   "kind": "slump",
+   "videoRemoved": true
   }
  ],
  "findings": 96,
