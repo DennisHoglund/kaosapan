@@ -10,6 +10,7 @@ concurrency:
   group: prestanda
 jobs:
   kartlagg:
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -24,7 +25,6 @@ jobs:
 
   # Liten körning mot publika sajten: verifierar scriptet, är inget lasttest
   k6:
-    needs: kartlagg
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -35,6 +35,12 @@ jobs:
       - run: k6 version && node prestanda/hamta-sidor.mjs
       - run: k6 run --no-color --quiet -e TAKT=1 -e TID=80s prestanda/k6.js
         env: { K6_WEB_DASHBOARD: 'true', K6_WEB_DASHBOARD_EXPORT: rapport.html }
+      - if: always()
+        run: node prestanda/sondera.mjs
+      - if: always()
+        run: k6 run --no-color --quiet -e TEST=kall -e VILA=5 -e TAKT=1 -e TID=45s prestanda/k6.js
+      - if: always()
+        run: k6 run --no-color --quiet -e TEST=utgang -e TAKT=2 -e TID=5m prestanda/k6.js
       - if: always()
         uses: actions/upload-artifact@v4
         with: { name: k6-rapport, path: rapport.html, if-no-files-found: ignore, retention-days: 14 }
