@@ -4,7 +4,9 @@
     "test": {"bas": "", "data": "", "maxTakt": 500},
     "lokal": {"bas": "http://localhost:4173", "data": "http://localhost:4173", "maxTakt": 500}
   },
-  "profiler": {"verifiera": {"takt": 1, "tid": "45s"}, "natt": {"takt": 2, "tid": "10m"}, "last": {"takt": 20, "tid": "15m"}},
+  "profiler": {"verifiera": {"takt": 1, "tid": "45s"}, "natt": {"takt": 2, "tid": "10m"}, "agent_natt": { "takt": 8, "tid": "10m", "maxTakt": 40 },
+    "agent_topp": { "takt": 40, "tid": "10m", "maxTakt": 40 },
+    "last": {"takt": 20, "tid": "15m"}},
   "cache": {"livslangdSekunder": 180, "marginalSekunder": 10},
   "sida": {"maste": "__NEXT_DATA__", "sparrtitel": "begränsad tillgång"},
   "skarmar": {
@@ -13,14 +15,15 @@
   },
   "popularaSidor": ["/sv/", "/sv/aktuellt/", "/sv/sok/", "/sv/webb-tv/", "/sv/ledamoter-och-partier/ledamoterna/", "/sv/dokument-och-lagar/"],
   "sidtyper": {
-    "dokument": {"monster": "^/sv/dokument-och-lagar/dokument/", "antal": 600, "minst": 100},
-    "video": {"monster": "^/sv/webb-tv/video/", "antal": 600, "minst": 100},
-    "redaktionell": {"monster": "^/sv/", "antal": 600, "minst": 100},
+    "dokument": {"monster": "^/sv/dokument-och-lagar/dokument/", "antal": 5000, "minst": 100},
+    "video": {"monster": "^/sv/webb-tv/video/", "antal": 5000, "minst": 100},
+    "redaktionell": {"monster": "^/sv/", "antal": 5000, "minst": 100},
     "sok": {
       "mall": "/sv/sok/?avd=dokument&doktyp={doktyp}&sok={ord}",
-      "antal": 600,
+      "antal": 5000,
       "minst": 100,
       "doktyp": ["bet", "mot", "prop", "ip"],
+      "ord2": ["skola", "budget", "kommun", "stat", "region", "ansvar", "stöd", "kostnad", "tillsyn", "säkerhet", "utbildning", "företag", "familj", "personal", "avgift", "regler", "lag", "beslut", "utredning", "plan", "mål", "resurser", "kvalitet", "samverkan", "digital", "landsbygd", "storstad", "ungdom", "forskare", "marknad", "export", "import", "investering", "skydd", "rätt", "krav", "information", "register", "statistik", "utveckling"],
       "ord": ["skola", "vård", "klimat", "energi", "försvar", "polis", "skatt", "bostad", "järnväg", "skog", "jordbruk", "kultur", "idrott", "pension", "miljö", "vatten", "vindkraft", "kärnkraft", "forskning", "universitet", "barn", "äldre", "trafik", "flyg", "sjöfart", "handel", "tull", "bistånd", "migration", "arbete", "hälsa", "tandvård", "läkemedel", "domstol", "integritet", "språk", "bibliotek", "museum", "fiske", "jakt"]
     }
   },

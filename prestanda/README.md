@@ -63,6 +63,16 @@ Inte med: filer som laddas av JavaScript, webbanalys och socket-anslutningen.
 
 Mot prod går det inte att köra över `maxTakt` (anrop per sekund och scenario) utan `PROD_GODKAND=ja`, även om man valt fel miljö.
 
+### Testagenten i prod (rate limit 250 anrop/s per IP)
+
+| PROFIL | `bas` ger ungefär | Av gränsen |
+|---|---|---|
+| `agent_natt` | 35 anrop/s | 14 % |
+| `agent_topp` | 170 anrop/s | 68 % |
+
+`bas` gör drygt 4 anrop per `TAKT`, eftersom testet har flera delar och förhämtningar. Övriga test ligger på högst `TAKT` anrop/s.
+Kör ett test i taget från agenten. `agent_topp` körs bara efter avstämning med drift.
+
 ## Prova utan trafik
 
 `node prestanda/attrapp.mjs` startar en låtsassajt. Kör sedan med `lokal` som miljö. Pipelinen gör det för alla testfall vid varje push.

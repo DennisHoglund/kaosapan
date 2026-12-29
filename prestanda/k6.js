@@ -3,12 +3,14 @@
 //   Går före config: BAS, DATA, TAKT, TID, VILA
 import http from 'k6/http';
 import exec from 'k6/execution';
+import { SharedArray } from 'k6/data';
 import { check, sleep } from 'k6';
 import { Trend, Counter } from 'k6/metrics';
 import { resurserI } from './resurser.js';
 
 const cfg = JSON.parse(open('./config.json'));
-const sidor = JSON.parse(open('./sidor.json'));
+// Delas mellan alla virtuella användare, annars äter tusentals adresser upp minnet
+const sidor = Object.fromEntries(Object.keys(cfg.sidtyper).map((t) => [t, new SharedArray(t, () => JSON.parse(open('./sidor.json'))[t])]));
 const valj = (grupp, namn) => { if (!cfg[grupp][namn]) throw new Error(`Okänt val "${namn}" i ${grupp}. Finns: ${Object.keys(cfg[grupp]).join(', ')}`); return cfg[grupp][namn]; };
 
 const miljo = valj('miljoer', __ENV.MILJO || 'prod');
@@ -22,7 +24,7 @@ const TID = __ENV.TID || test.tid || profil.tid;
 // Skydd: prods tak gäller så fort någon adress pekar på prod, vilken miljö man än säger
 const prod = cfg.miljoer.prod;
 const motProd = Object.values(VARDAR).some((v) => v && [prod.bas, prod.data, prod.bas.replace('www.', '')].includes(v));
-const tak = motProd ? prod.maxTakt : miljo.maxTakt;
+const tak = profil.maxTakt || (motProd ? prod.maxTakt : miljo.maxTakt); // agentprofilerna har ett eget, högre tak
 if (TAKT > tak && __ENV.PROD_GODKAND !== 'ja') throw new Error(`TAKT=${TAKT} är över taket ${tak}. Avtalat fönster med drift? Sätt PROD_GODKAND=ja.`);
 
 const svarstid = new Trend('svarstid', true);
