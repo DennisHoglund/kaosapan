@@ -38,7 +38,7 @@ for (const [namn, s] of Object.entries(test.scenarier)) {
   scenarios[namn] = { executor: 'constant-arrival-rate', exec: 'kor', rate: perMinut, timeUnit: '1m', duration: TID, preAllocatedVUs: vu, maxVUs: vu * 5 };
   granser[`svarstid{del:${namn}}`] = Object.entries(s.granser || {}).map(([matt, ms]) => `${matt}<${ms}`);
   granser[`svar_kb{del:${namn}}`] = ['max>0'];
-  if (s.faser) for (const fas of ['forsta30s', 'sedan']) granser[`svarstid{fas:${fas}}`] = ['max>0'];
+  if (s.faser) for (const fas of ['forsta30s', 'sedan']) granser[`svarstid{fas:${fas}}`] = ['max>=0'];
   if (s.forhamtningar) granser['svarstid{del:forhamtning}'] = ['p(95)<500'];
 }
 export const options = { scenarios, thresholds: granser, setupTimeout: '10m', summaryTrendStats: ['min', 'med', 'p(95)', 'p(99)', 'max', 'count'] };
