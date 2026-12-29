@@ -16,7 +16,17 @@ BAS=https://<test> node prestanda/hamta-sidor.mjs test
 k6 run -e MILJO=test -e BAS=https://<test> -e DATA=https://<test-data> -e PROFIL=last -e TEST=sok prestanda/k6.js
 ```
 
-HTML-rapport: sätt `K6_WEB_DASHBOARD=true` och `K6_WEB_DASHBOARD_EXPORT=rapport.html`.
+## Rapport
+
+```
+mkdir -p resultat
+k6 run --out json=resultat/bas.json.gz -e TEST=bas prestanda/k6.js     # ett eller flera test
+node prestanda/rapport.mjs resultat                                    # → resultat/rapport.html
+```
+
+Rapporten är en enda fil utan externa beroenden, så den kan läggas direkt på IIS-sajten.
+Spara `resultat/historik.json` mellan körningarna för att få trenden. Texterna i rapporten (`namn`, `syfte`, `omRod`) ändras i `config.json`.
+
 Slutkod 99 betyder att ett gränsvärde inte höll, så pipelinen blir röd.
 
 ## Ändra

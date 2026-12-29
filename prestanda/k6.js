@@ -29,19 +29,22 @@ const htmlKb = new Trend('svar_kb');
 const statuskoder = new Counter('statuskoder');
 const HUVUD = { 'Accept-Encoding': 'gzip, br', 'User-Agent': 'k6-prestandatest' };
 
-const granser = { checks: ['rate>0.99'], dropped_iterations: ['count<5'], 'statuskoder{kod:429}': ['count<1'] };
+const granser = { checks: [`rate>${cfg.gemensamt.godkandaKontroller}`], dropped_iterations: [`count<${cfg.gemensamt.overhoppade}`], 'statuskoder{kod:429}': ['count<1'] };
+const somGranser = (g) => Object.entries(g || {}).map(([matt, ms]) => `${matt}<${ms}`);
 const scenarios = {};
 for (const [namn, s] of Object.entries(test.scenarier)) {
   if (!VARDAR[s.vard || 'bas']) throw new Error(`Adress saknas för ${namn}. Ange -e ${s.vard === 'data' ? 'DATA' : 'BAS'}=https://…`);
   const perMinut = Math.max(1, Math.round(TAKT * (s.andel || 1) * 60));
   const vu = Math.ceil(perMinut / 60) * 3 + 2;
   scenarios[namn] = { executor: 'constant-arrival-rate', exec: 'kor', rate: perMinut, timeUnit: '1m', duration: TID, preAllocatedVUs: vu, maxVUs: vu * 5 };
-  granser[`svarstid{del:${namn}}`] = Object.entries(s.granser || {}).map(([matt, ms]) => `${matt}<${ms}`);
+  granser[`svarstid{del:${namn}}`] = somGranser(s.granser);
   granser[`svar_kb{del:${namn}}`] = ['max>0'];
   if (s.faser) for (const fas of ['forsta30s', 'sedan']) granser[`svarstid{fas:${fas}}`] = ['max>=0'];
-  if (s.forhamtningar) granser['svarstid{del:forhamtning}'] = ['p(95)<500'];
+  if (s.forhamtningar) granser['svarstid{del:forhamtning}'] = somGranser(s.forhamtningar.granser);
 }
-export const options = { scenarios, thresholds: granser, setupTimeout: '10m', summaryTrendStats: ['min', 'med', 'p(95)', 'p(99)', 'max', 'count'] };
+// Taggarna följer med i rådatan, så att rapport.mjs vet vad som kördes
+const tags = { test: __ENV.TEST || 'bas', miljo: motProd ? 'prod' : __ENV.MILJO || 'prod', takt: String(TAKT), tid: TID };
+export const options = { tags, scenarios, thresholds: granser, setupTimeout: '10m', summaryTrendStats: ['min', 'med', 'p(95)', 'p(99)', 'max', 'count'] };
 
 const listan = (s) => (Array.isArray(s.sidor) ? s.sidor : s.sidor === 'populara' ? cfg.popularaSidor : sidor[s.sidor.replace('typ:', '')]);
 const slump = (a) => a[Math.floor(Math.random() * a.length)];

@@ -21,9 +21,11 @@ jobs:
       - run: |
           node prestanda/attrapp.mjs & sleep 1
           node prestanda/hamta-sidor.mjs lokal
+          mkdir -p resultat
           for t in $(jq -r '.tester|keys[]' prestanda/config.json); do
-            echo "=== $t"; k6 run --quiet --no-color -e MILJO=lokal -e TEST=$t -e TAKT=10 -e TID=4s -e VILA=1 prestanda/k6.js
+            echo "=== $t"; k6 run --quiet --no-color -e MILJO=lokal -e TEST=$t -e TAKT=10 -e TID=4s -e VILA=1 --out json=resultat/$t.json.gz prestanda/k6.js
           done
+          node prestanda/rapport.mjs
           echo "=== skyddet"; if k6 run --quiet -e MILJO=test -e BAS=https://www.riksdagen.se -e TAKT=50 prestanda/k6.js 2>skydd.txt; then echo "Skyddet släppte igenom!"; exit 1; fi
           grep -o "är över taket 2" skydd.txt
   prod:      # liten verifiering: startas för hand eller med [prod] i commit-texten
@@ -37,15 +39,20 @@ jobs:
         with: { node-version: 22 }
       - uses: grafana/setup-k6-action@v1
       - run: node prestanda/hamta-sidor.mjs prod
+      # Historiken följer med mellan körningarna, så att rapporten kan visa trenden
+      - uses: actions/cache@v4
+        with: { path: resultat/historik.json, key: 'prestanda-historik-${{ github.run_id }}', restore-keys: prestanda-historik- }
       - env:
-          TESTER: ${{ inputs.test || 'bas sok bladdring kampanj saknas oppnadata' }}
-          K6_WEB_DASHBOARD: 'true'
+          TESTER: ${{ inputs.test || 'bas utgang sok bladdring kampanj saknas oppnadata' }}
         run: |
-          kod=0; mkdir -p rapport
+          kod=0; mkdir -p resultat
           for t in $TESTER; do
-            echo "=== $t"; K6_WEB_DASHBOARD_EXPORT=rapport/$t.html k6 run --quiet --no-color -e MILJO=prod -e PROFIL=verifiera -e TEST="$t" prestanda/k6.js || kod=$?
+            echo "=== $t"; k6 run --quiet --no-color -e MILJO=prod -e PROFIL=verifiera -e TEST="$t" --out json=resultat/$t.json.gz prestanda/k6.js || kod=$?
           done
+          node prestanda/rapport.mjs
           exit $kod
+      - if: always() && contains(github.event.head_commit.message, '[logg]')
+        run: gzip -9c resultat/rapport.html | base64 -w 3000 | sed 's/^/RAPP:/'
       - if: always()
         uses: actions/upload-artifact@v4
-        with: { name: rapporter, path: rapport, retention-days: 14 }
+        with: { name: prestandarapport, path: resultat/rapport.html, retention-days: 30 }

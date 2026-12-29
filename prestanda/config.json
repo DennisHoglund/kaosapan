@@ -1,70 +1,104 @@
 {
   "miljoer": {
-    "prod":  { "bas": "https://www.riksdagen.se", "data": "https://data.riksdagen.se", "maxTakt": 2 },
-    "test":  { "bas": "", "data": "", "maxTakt": 500 },
-    "lokal": { "bas": "http://localhost:4173", "data": "http://localhost:4173", "maxTakt": 500 }
+    "prod": {"bas": "https://www.riksdagen.se", "data": "https://data.riksdagen.se", "maxTakt": 2},
+    "test": {"bas": "", "data": "", "maxTakt": 500},
+    "lokal": {"bas": "http://localhost:4173", "data": "http://localhost:4173", "maxTakt": 500}
   },
-  "profiler": {
-    "verifiera": { "takt": 1, "tid": "45s" },
-    "natt":      { "takt": 2, "tid": "10m" },
-    "last":      { "takt": 20, "tid": "15m" }
-  },
-  "cache": { "livslangdSekunder": 180, "marginalSekunder": 10 },
-  "sida": { "maste": "__NEXT_DATA__", "sparrtitel": "begränsad tillgång" },
+  "profiler": {"verifiera": {"takt": 1, "tid": "45s"}, "natt": {"takt": 2, "tid": "10m"}, "last": {"takt": 20, "tid": "15m"}},
+  "cache": {"livslangdSekunder": 180, "marginalSekunder": 10},
+  "sida": {"maste": "__NEXT_DATA__", "sparrtitel": "begränsad tillgång"},
   "popularaSidor": ["/sv/", "/sv/aktuellt/", "/sv/sok/", "/sv/webb-tv/", "/sv/ledamoter-och-partier/ledamoterna/", "/sv/dokument-och-lagar/"],
   "sidtyper": {
-    "dokument":     { "monster": "^/sv/dokument-och-lagar/dokument/", "antal": 600, "minst": 100 },
-    "video":        { "monster": "^/sv/webb-tv/video/", "antal": 600, "minst": 100 },
-    "redaktionell": { "monster": "^/sv/", "antal": 600, "minst": 100 },
+    "dokument": {"monster": "^/sv/dokument-och-lagar/dokument/", "antal": 600, "minst": 100},
+    "video": {"monster": "^/sv/webb-tv/video/", "antal": 600, "minst": 100},
+    "redaktionell": {"monster": "^/sv/", "antal": 600, "minst": 100},
     "sok": {
-      "mall": "/sv/sok/?avd=dokument&doktyp={doktyp}&sok={ord}", "antal": 600, "minst": 100,
+      "mall": "/sv/sok/?avd=dokument&doktyp={doktyp}&sok={ord}",
+      "antal": 600,
+      "minst": 100,
       "doktyp": ["bet", "mot", "prop", "ip"],
       "ord": ["skola", "vård", "klimat", "energi", "försvar", "polis", "skatt", "bostad", "järnväg", "skog", "jordbruk", "kultur", "idrott", "pension", "miljö", "vatten", "vindkraft", "kärnkraft", "forskning", "universitet", "barn", "äldre", "trafik", "flyg", "sjöfart", "handel", "tull", "bistånd", "migration", "arbete", "hälsa", "tandvård", "läkemedel", "domstol", "integritet", "språk", "bibliotek", "museum", "fiske", "jakt"]
     }
   },
   "tester": {
     "bas": {
+      "namn": "Vardagstrafik",
       "syfte": "Vardagstrafik: varm cache, cachemissar och en webbläsares förhämtningar",
       "varmUpp": true,
+      "omRod": "Se vilken del som är röd. Är populära sidor långsamma men medianen låg beror det oftast på att cachen går ut.",
       "scenarier": {
-        "traff": { "sidor": "populara", "granser": { "med": 300, "p(95)": 500 } },
-        "miss_sok": { "sidor": "typ:sok", "andel": 0.25, "granser": { "p(95)": 3000 } },
-        "miss_redaktionell": { "sidor": "typ:redaktionell", "andel": 0.25, "granser": { "p(95)": 3000 } },
-        "miss_video": { "sidor": "typ:video", "andel": 0.25, "granser": { "p(95)": 3000 } },
-        "miss_dokument": { "sidor": "typ:dokument", "andel": 0.25, "granser": { "p(95)": 3000 } },
-        "besok": { "sidor": ["/sv/"], "andel": 0.2, "forhamtningar": true, "granser": { "p(95)": 1000 } }
+        "traff": {"namn": "Populära sidor", "sidor": "populara", "granser": {"med": 300, "p(95)": 500}},
+        "miss_sok": {"namn": "Sök, ny varje gång", "sidor": "typ:sok", "andel": 0.25, "granser": {"p(95)": 3000}},
+        "miss_redaktionell": {"namn": "Redaktionella sidor, ny varje gång", "sidor": "typ:redaktionell", "andel": 0.25, "granser": {"p(95)": 3000}},
+        "miss_video": {"namn": "Webb-tv, ny varje gång", "sidor": "typ:video", "andel": 0.25, "granser": {"p(95)": 3000}},
+        "miss_dokument": {"namn": "Dokument, nytt varje gång", "sidor": "typ:dokument", "andel": 0.25, "granser": {"p(95)": 3000}},
+        "besok": {
+          "namn": "Startsidan",
+          "sidor": ["/sv/"],
+          "andel": 0.2,
+          "forhamtningar": {"namn": "Menyns förhämtningar", "granser": {"p(95)": 500}},
+          "granser": {"p(95)": 1000}
+        }
       }
     },
     "kall": {
+      "namn": "Kall cache",
       "syfte": "Full last direkt efter att cachen gått ut. Kräver en miljö utan annan trafik",
       "vantaUtCache": true,
-      "scenarier": { "kall": { "sidor": "populara", "faser": true, "granser": { "p(95)": 3000 } } }
+      "omRod": "Servrarna hinner inte bygga upp cachen i den här takten.",
+      "scenarier": {"kall": {"namn": "Populära sidor", "sidor": "populara", "faser": true, "granser": {"p(95)": 3000}}}
     },
     "utgang": {
+      "namn": "När cachen går ut",
       "syfte": "En tung sida hela tiden: får besökare vänta varje gång cachen går ut?",
-      "varmUpp": true, "tid": "5m",
-      "scenarier": { "utgang": { "sidor": ["/sv/sok/?avd=dokument&doktyp=mot&sok=kommunalskatt"], "loggaOver": 600, "granser": { "p(99)": 1000 } } }
+      "varmUpp": true,
+      "tid": "5m",
+      "omRod": "Besökare får vänta medan sidan byggs om. Kontrollera om gammalt innehåll kan visas under tiden.",
+      "scenarier": {
+        "utgang": {"namn": "En söksida", "sidor": ["/sv/sok/?avd=dokument&doktyp=mot&sok=kommunalskatt"], "loggaOver": 600, "granser": {"p(99)": 1000}}
+      }
     },
     "sok": {
+      "namn": "Unika sökningar",
       "syfte": "Bara unika sökningar: vad klarar sökmotorn?",
-      "scenarier": { "sok": { "sidor": "typ:sok", "granser": { "med": 1500, "p(95)": 3000 } } }
+      "omRod": "Sökmotorn eller sidbygget är för långsamt. Jämför med serverloggen för att se vilket.",
+      "scenarier": {"sok": {"namn": "Sök", "sidor": "typ:sok", "granser": {"med": 1500, "p(95)": 3000}}}
     },
     "bladdring": {
+      "namn": "Djup bläddring i sök",
       "syfte": "Djup bläddring i sökresultat, som robotar gör",
-      "scenarier": { "bladdring": { "sidor": ["/sv/sok/?avd=dokument&p={tal:1-500}"], "granser": { "p(95)": 3000 } } }
+      "omRod": "Djupa sidor kostar mer. Överväg en gräns för hur långt man kan bläddra.",
+      "scenarier": {"bladdring": {"namn": "Sida 1–500", "sidor": ["/sv/sok/?avd=dokument&p={tal:1-500}"], "granser": {"p(95)": 3000}}}
     },
     "kampanj": {
+      "namn": "Delade länkar",
       "syfte": "Delade länkar med unika parametrar: går de förbi cachen?",
       "varmUpp": true,
-      "scenarier": { "kampanj": { "sidor": "populara", "tillagg": "?utm_source={unik}", "granser": { "p(95)": 1000 } } }
+      "omRod": "Okända parametrar verkar skapa egna cacheposter. Kontrollera cachens nyckel.",
+      "scenarier": {"kampanj": {"namn": "Populära sidor med utm_source", "sidor": "populara", "tillagg": "?utm_source={unik}", "granser": {"p(95)": 1000}}}
     },
     "saknas": {
+      "namn": "Dokument som inte finns",
       "syfte": "Gamla länkar och robotar: hur dyr är en 404 för ett dokument?",
-      "scenarier": { "saknas": { "sidor": ["/sv/dokument-och-lagar/dokument/motion/saknas_{unik}/"], "status": 404, "granser": { "p(95)": 1500 } } }
+      "omRod": "En 404 ska vara billig. Kontrollera om svaret går att cacha och om något annat än 404 kom tillbaka.",
+      "scenarier": {
+        "saknas": {"namn": "Dokumentsida", "sidor": ["/sv/dokument-och-lagar/dokument/motion/saknas_{unik}/"], "status": 404, "granser": {"p(95)": 1500}}
+      }
     },
     "oppnadata": {
+      "namn": "Öppna data",
       "syfte": "Dokumentlistan i öppna data med olika sökord",
-      "scenarier": { "oppnadata": { "vard": "data", "sidor": ["/dokumentlista/?sok={ord}&utformat=json&p={tal:1-20}"], "maste": "dokumentlista", "granser": { "p(95)": 3000 } } }
+      "omRod": "API:et svarar långsamt eller fel. Jämför med samma tid för webbplatsen.",
+      "scenarier": {
+        "oppnadata": {
+          "namn": "Dokumentlistan",
+          "vard": "data",
+          "sidor": ["/dokumentlista/?sok={ord}&utformat=json&p={tal:1-20}"],
+          "maste": "dokumentlista",
+          "granser": {"p(95)": 3000}
+        }
+      }
     }
-  }
+  },
+  "gemensamt": {"godkandaKontroller": 0.99, "overhoppade": 5}
 }
