@@ -32,7 +32,7 @@ jobs:
     needs: attrapp
     if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[prod]')
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -40,7 +40,7 @@ jobs:
       - uses: grafana/setup-k6-action@v1
       - run: node prestanda/hamta-sidor.mjs prod
       # Historiken följer med mellan körningarna, så att rapporten kan visa trenden
-      - uses: actions/cache@v4
+      - uses: actions/cache/restore@v4
         with: { path: resultat/historik.json, key: 'prestanda-historik-${{ github.run_id }}', restore-keys: prestanda-historik- }
       - env:
           TESTER: ${{ inputs.test || 'bas helsida helsida_mobil utgang sok bladdring kampanj saknas oppnadata' }}
@@ -51,6 +51,9 @@ jobs:
           done
           node prestanda/rapport.mjs
           exit $kod
+      - if: always()   # även röda körningar ska räknas in i trenden
+        uses: actions/cache/save@v4
+        with: { path: resultat/historik.json, key: 'prestanda-historik-${{ github.run_id }}' }
       - if: always() && contains(github.event.head_commit.message, '[logg]')
         run: gzip -9c resultat/rapport.html | base64 -w 3000 | sed 's/^/RAPP:/'
       - if: always()

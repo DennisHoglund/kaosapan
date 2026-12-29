@@ -77,7 +77,7 @@ function urval(p, grans) { // alla långsamma behålls så långt det går, rest
   return [...lang, ...Array.from({ length: URVAL / 2 }, (_, i) => ovr[Math.floor(i * steg)])].sort((a, b) => a[0] - b[0]);
 }
 function diagram(r, langd) {
-  const B = 640, H = 190, v = 52, h = 12, o = 14, n = 26, grans = r.granser.at(-1)?.grans;
+  const B = 640, H = 190, v = 52, h = 24, o = 14, n = 26, grans = r.granser.at(-1)?.grans;
   const hojd = Math.max(r.max, grans || 0) * 1.08, steg = [50, 100, 200, 250, 500, 1000, 2000, 5000, 10000, 20000].find((s) => hojd / s <= 4) || hojd;
   const x = (s) => v + (s / langd) * (B - v - h), y = (m) => H - n - (m / hojd) * (H - n - o);
   const linjer = []; for (let m = 0; m <= hojd; m += steg) linjer.push(`<line class="rut" x1="${v}" x2="${B - h}" y1="${y(m)}" y2="${y(m)}"/><text class="ax" x="${v - 7}" y="${y(m) + 4}" text-anchor="end">${m ? ms(m) : 0}</text>`);
