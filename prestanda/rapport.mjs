@@ -13,7 +13,7 @@ if (!filer.length) { console.error(`Inga *.json.gz i ${mapp}. Kör k6 med --out 
 
 // ---------- Läs rådatan ----------
 async function las(fil) {
-  const k = { delar: {}, kontroller: {}, koder: {}, anrop: 0, overhoppade: 0, start: Infinity, slut: 0 };
+  const k = { delar: {}, kontroller: {}, koder: {}, tunga: {}, anrop: 0, overhoppade: 0, start: Infinity, slut: 0 };
   for await (const rad of createInterface({ input: createReadStream(join(mapp, fil)).pipe(createGunzip()), crlfDelay: Infinity })) {
     if (!rad.includes('"Point"')) continue;
     const { metric, data } = JSON.parse(rad), tag = data.tags || {}, tid = Date.parse(data.time);
@@ -21,6 +21,7 @@ async function las(fil) {
     if (metric === 'svarstid') { (k.delar[tag.del] ||= []).push([tid, data.value]); k.start = Math.min(k.start, tid); k.slut = Math.max(k.slut, tid); }
     else if (metric === 'checks') { const c = (k.kontroller[tag.check] ||= [0, 0]); c[data.value ? 0 : 1]++; }
     else if (metric === 'http_reqs') { k.anrop += data.value; k.koder[tag.status] = (k.koder[tag.status] || 0) + data.value; }
+    else if (metric === 'tung_bild_kb') k.tunga[tag.fil] = { kb: data.value, sida: tag.sida };
     else if (metric === 'dropped_iterations') k.overhoppade += data.value;
   }
   return k;
@@ -33,7 +34,7 @@ for (const f of filer) {
   const k = await las(f), def = cfg.tester[k.test];
   if (!def) { console.warn(`Hoppar över ${f}: testet "${k.test}" finns inte i config.json`); continue; }
   const beskrivning = {};
-  for (const [id, s] of Object.entries(def.scenarier)) { beskrivning[id] = s; if (s.forhamtningar) beskrivning.forhamtning = s.forhamtningar; }
+  for (const [id, s] of Object.entries(def.scenarier)) { beskrivning[id] = s; if (s.forhamtningar) beskrivning.forhamtning = s.forhamtningar; if (s.resurser) Object.assign(beskrivning, { hela_besoket: s.resurser.helaBesoket }, s.resurser.delar); }
   k.def = def;
   k.rader = Object.entries(beskrivning).filter(([id]) => k.delar[id]?.length).map(([id, s]) => {
     const varden = k.delar[id].map((p) => p[1]).sort((a, b) => a - b);
@@ -96,6 +97,10 @@ function trend(r) {
   const topp = Math.max(...p), xy = p.map((m, i) => `${(2 + (i / (p.length - 1)) * 76).toFixed(1)},${(20 - (m / topp) * 17).toFixed(1)}`);
   return `<svg class="spark" viewBox="0 0 82 22" role="img" aria-label="Trend för 95 av 100, ${p.length} körningar"><polyline points="${xy.join(' ')}"/><circle cx="${xy.at(-1).split(',')[0]}" cy="${xy.at(-1).split(',')[1]}" r="2.5"/></svg>${text}`;
 }
+const tungaBilder = (k) => {
+  const t = Object.entries(k.tunga).sort((a, b) => b[1].kb - a[1].kb).slice(0, 10);
+  return t.length ? `<h3>Tunga bilder</h3><div class="rull"><table><thead><tr><th class="n">Storlek</th><th>Sida</th><th>Bild</th></tr></thead><tbody>${t.map(([u, b]) => `<tr><td class="n">${tal(Math.round(b.kb))} kB</td><td class="brett">${esc(b.sida)}</td><td class="adress"><a href="${esc(u)}">${esc(u.replace(/^https?:\/\//, ''))}</a></td></tr>`).join('')}</tbody></table></div>` : '';
+};
 const kort = (k) => {
   const langd = Math.max(1, (k.slut - k.start) / 1000), roda = k.rader.filter((r) => r.granser.some((g) => !g.ok));
   const visa = roda.length ? roda : [k.rader[0]], ovriga = k.rader.filter((r) => !visa.includes(r));
@@ -107,6 +112,7 @@ ${k.rader.map((r) => `<tr><th scope="row">${esc(r.namn)}</th><td class="n">${tal
 </tbody></table></div>
 <div class="dior">${visa.map((r) => diagram(r, langd)).join('')}</div>
 ${ovriga.length ? `<details><summary>Visa diagram för ${ovriga.length} ${ovriga.length === 1 ? 'del' : 'delar'} till</summary><div class="dior">${ovriga.map((r) => diagram(r, langd)).join('')}</div></details>` : ''}
+${tungaBilder(k)}
 ${k.ok || !k.def.omRod ? '' : `<p class="tips"><strong>Att undersöka:</strong> ${esc(k.def.omRod)}</p>`}</section>`;
 };
 
@@ -124,7 +130,7 @@ h2{font-size:21px;line-height:1.25;margin:0}.test header{display:flex;flex-wrap:
 .status{display:inline-flex;align-items:center;gap:6px;color:var(--ok)}.status.fel{color:var(--fel)}.test header .status{padding:3px 11px 3px 8px;border-radius:4px;background:var(--okyta);font-weight:600}.test header .status.fel{background:var(--felyta)}
 .ikon{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 .rull{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;padding:8px 14px 8px 0;border-top:1px solid var(--linje);vertical-align:top}thead th{border-top:0;color:var(--dov);font-weight:500;font-size:14px;white-space:nowrap}tbody th{font-weight:500;min-width:130px}.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td{white-space:nowrap}td.brett{white-space:normal}
-.oversikt a{color:inherit}.oversikt h2{margin-bottom:8px}.obs{background:var(--felyta);color:var(--fel);padding:8px 12px;border-radius:4px;margin:0 0 10px}.tips{margin:14px 0 0;max-width:72ch}
+.test h3{font-size:16px;margin:20px 0 6px}.adress{white-space:normal;overflow-wrap:anywhere;min-width:180px}.adress a{color:var(--data)}.oversikt a{color:inherit}.oversikt h2{margin-bottom:8px}.obs{background:var(--felyta);color:var(--fel);padding:8px 12px;border-radius:4px;margin:0 0 10px}.tips{margin:14px 0 0;max-width:72ch}
 .dior{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr));gap:16px 24px;margin-top:18px}figure{margin:0;min-width:0}figcaption{font-size:14px;color:var(--dov);margin-bottom:4px}.dia{width:100%;height:auto;display:block;touch-action:pan-y}
 .rut{stroke:var(--linje)}.ax{fill:var(--dov);font-size:12px}.dia circle{fill:var(--data);stroke:var(--yta);stroke-width:1}.dia circle.over{fill:var(--fel)}.dia circle.vald{stroke:var(--text);stroke-width:2}.grans{stroke:var(--text);stroke-dasharray:5 4;stroke-width:1.3}.granstext{fill:var(--text);font-size:12px;font-weight:600;paint-order:stroke;stroke:var(--yta);stroke-width:4px}
 .spark{width:82px;height:22px;vertical-align:-5px;margin-right:8px}.spark polyline{fill:none;stroke:var(--data);stroke-width:2}.spark circle{fill:var(--data)}.dov{color:var(--dov)}

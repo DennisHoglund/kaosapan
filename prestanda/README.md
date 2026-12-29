@@ -50,6 +50,13 @@ Ett nytt testfall kräver ingen kod:
 `sidor` är `"populara"`, `"typ:<sidtyp>"` eller en egen lista. Platshållare: `{unik}`, `{ord}`, `{tal:1-500}`.
 Fler val: `andel` (av takten), `status` (väntad kod), `maste` (text i svaret), `tillagg`, `loggaOver` (ms), `faser`, `vard: "data"`.
 
+## Bilder och filer (`helsida`)
+
+Bara `helsida` hämtar bilder, CSS, JavaScript och typsnitt. De läses ur HTML-sidan vid varje besök, som `inferHtmlResources` i Gatling.
+Ett besök är 30–40 anrop, därför är `andel` 0.02: då motsvarar `TAKT` ungefär anrop per sekund även här.
+Hämtning sker bara från värdarna i `resursvardar`. Mot testmiljön: `-e RESURSVARDAR=<webbvärd>,<bildvärd>`, annars bara webbvärden.
+Inte med: filer som laddas av JavaScript, bilder med `loading="lazy"`, webbanalys och socket-anslutningen.
+
 ## Skydd
 
 Mot prod går det inte att köra över `maxTakt` (anrop per sekund och scenario) utan `PROD_GODKAND=ja`, även om man valt fel miljö.

@@ -26,7 +26,11 @@ if (TAKT > tak && __ENV.PROD_GODKAND !== 'ja') throw new Error(`TAKT=${TAKT} är
 
 const svarstid = new Trend('svarstid', true);
 const htmlKb = new Trend('svar_kb');
+const bildKb = new Trend('tung_bild_kb');
 const statuskoder = new Counter('statuskoder');
+// Filer hämtas bara från de här värdarna. I testmiljön hoppas alltså länkar till prods bildserver över, om man inte själv lägger till dem.
+const vard = (u) => (u.match(/^https?:\/\/([^/]+)/) || [])[1];
+const RESURSVARDAR = __ENV.RESURSVARDAR ? __ENV.RESURSVARDAR.split(',') : miljo.resursvardar && !__ENV.BAS ? miljo.resursvardar : [vard(VARDAR.bas)];
 const HUVUD = { 'Accept-Encoding': 'gzip, br', 'User-Agent': 'k6-prestandatest' };
 
 const granser = { checks: [`rate>${cfg.gemensamt.godkandaKontroller}`], dropped_iterations: [`count<${cfg.gemensamt.overhoppade}`], 'statuskoder{kod:429}': ['count<1'] };
@@ -40,6 +44,10 @@ for (const [namn, s] of Object.entries(test.scenarier)) {
   granser[`svarstid{del:${namn}}`] = somGranser(s.granser);
   granser[`svar_kb{del:${namn}}`] = ['max>0'];
   if (s.faser) for (const fas of ['forsta30s', 'sedan']) granser[`svarstid{fas:${fas}}`] = ['max>=0'];
+  if (s.resurser) {
+    granser['svarstid{del:hela_besoket}'] = somGranser(s.resurser.helaBesoket.granser);
+    for (const [id, d] of Object.entries(s.resurser.delar)) granser[`svarstid{del:${id}}`] = somGranser(d.granser);
+  }
   if (s.forhamtningar) granser['svarstid{del:forhamtning}'] = somGranser(s.forhamtningar.granser);
 }
 // Taggarna följer med i rådatan, så att rapport.mjs vet vad som kördes
@@ -71,6 +79,7 @@ export function kor() {
   const vantad = s.status || 200, maste = s.maste || cfg.sida.maste;
   const taggar = s.faser ? { del, fas: sekund < 30 ? 'forsta30s' : 'sedan' } : { del };
 
+  const borjan = Date.now();
   const r = http.get(bas + vag, { headers: HUVUD, tags: { ...taggar, name: del }, responseCallback: http.expectedStatuses(vantad) });
   const text = r.body || '', titel = (text.match(/<title[^>]*>([^<]*)/) || [])[1] || '';
   svarstid.add(r.timings.duration, taggar); htmlKb.add(text.length / 1024, taggar); statuskoder.add(1, { kod: String(r.status) });
@@ -82,6 +91,7 @@ export function kor() {
   if (!ok) console.warn(`${del}: ${r.status} ${vag} titel="${titel}"`);
   if (s.loggaOver && r.timings.duration > s.loggaOver) console.log(`TOPP vid ${sekund} s: ${Math.round(r.timings.duration)} ms`);
   if (s.forhamtningar) forhamta(bas, text);
+  if (s.resurser) { hamtaResurser(bas, text, s.resurser); svarstid.add(Date.now() - borjan, { del: 'hela_besoket' }); }
 }
 
 // Gör som webbläsaren: hämtar data för huvudmenyns sidor. Meny och build-id läses ur sidan, så inget behöver uppdateras vid deploy.
@@ -92,4 +102,43 @@ function forhamta(bas, html) {
   const headers = { ...HUVUD, 'x-nextjs-data': '1', 'x-middleware-prefetch': '1', purpose: 'prefetch' };
   http.batch(meny.map((m) => ['GET', `${bas}/_next/data/${id}/${m}.json`, null, { headers, tags: { name: 'forhamtning' } }]))
     .forEach((x) => { svarstid.add(x.timings.duration, { del: 'forhamtning' }); check(x, { 'förhämtning 200': () => x.status === 200 }); });
+}
+
+// Motsvarar Gatlings inferHtmlResources: läser ut det som står i HTML-sidan och hämtar det parallellt (högst 6 per värd, som en webbläsare).
+// Filer som JavaScript laddar senare, och bilder med loading="lazy", kommer inte med.
+function hamtaResurser(bas, html, val) {
+  const adresser = resurserI(html, val.skarmbredd).map((u) => (u.startsWith('//') ? `https:${u}` : u.startsWith('/') ? bas + u : u)).filter((u) => /^https?:/.test(u) && RESURSVARDAR.includes(vard(u)));
+  const unika = [...new Set(adresser)];
+  if (!check(unika, { 'sidan har resurser': (u) => u.length > 0 })) return;
+  const delen = (u) => Object.keys(val.delar).find((id) => new RegExp(val.delar[id].monster).test(u));
+  http.batch(unika.map((u) => ['GET', u, null, { headers: HUVUD, responseType: 'binary', tags: { name: delen(u) } }])).forEach((x, i) => {
+    const del = delen(unika[i]);
+    svarstid.add(x.timings.duration, { del });
+    if (!check(x, { 'resurs 200': () => x.status === 200 })) console.warn(`resurs ${x.status} ${unika[i]}`);
+    const kb = x.body ? x.body.byteLength / 1024 : 0;
+    if (del !== 'fil' && kb > val.tungBildKb) bildKb.add(kb, { fil: unika[i], sida: (html.match(/<title[^>]*>([^<]*)/) || [])[1] || '' });
+  });
+}
+
+function resurserI(html, bredd) {
+  const attr = (tagg, namn) => ((tagg.match(new RegExp(`\\s${namn}="([^"]*)"`, 'i')) || [])[1] || '').replace(/&amp;/g, '&');
+  const ut = [];
+  for (const [t] of html.matchAll(/<script\b[^>]*>/gi)) if (attr(t, 'src') && !/\snomodule/i.test(t)) ut.push(attr(t, 'src'));
+  for (const [t] of html.matchAll(/<link\b[^>]*>/gi)) if (/^(stylesheet|preload)$/i.test(attr(t, 'rel')) && !/^image$/i.test(attr(t, 'as'))) ut.push(attr(t, 'href'));
+  for (const [t] of html.matchAll(/<img\b[^>]*>/gi)) if (!/loading="lazy"/i.test(t)) ut.push(valjBild(attr(t, 'src'), attr(t, 'srcset'), attr(t, 'sizes'), bredd));
+  return ut.filter(Boolean);
+}
+
+// Väljer bildstorlek ur srcset ungefär som webbläsaren gör på en vanlig skärm (1x)
+function valjBild(src, srcset, sizes, bredd) {
+  const val = srcset.split(/,\s+/).map((v) => v.trim().split(/\s+/)).filter((v) => v[0]).map(([u, d]) => ({ u, d: d || '1x' }));
+  if (!val.length) return src;
+  if (!val[0].d.endsWith('w')) return (val.find((v) => v.d === '1x') || val[0]).u;
+  let mal = bredd;
+  for (const del of sizes.split(',')) {
+    const min = del.match(/min-width:\s*(\d+)/), max = del.match(/max-width:\s*(\d+)/), m = del.match(/([\d.]+)(px|vw)\s*$/);
+    if (m && (!min || bredd >= Number(min[1])) && (!max || bredd <= Number(max[1]))) { mal = m[2] === 'vw' ? (bredd * m[1]) / 100 : Number(m[1]); break; }
+  }
+  const sorterad = val.sort((a, b) => parseInt(a.d) - parseInt(b.d));
+  return (sorterad.find((v) => parseInt(v.d) >= mal) || sorterad[sorterad.length - 1]).u;
 }

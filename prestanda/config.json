@@ -1,6 +1,6 @@
 {
   "miljoer": {
-    "prod": {"bas": "https://www.riksdagen.se", "data": "https://data.riksdagen.se", "maxTakt": 2},
+    "prod": {"bas": "https://www.riksdagen.se", "data": "https://data.riksdagen.se", "maxTakt": 2, "resursvardar": ["www.riksdagen.se", "media.riksdagen.se"]},
     "test": {"bas": "", "data": "", "maxTakt": 500},
     "lokal": {"bas": "http://localhost:4173", "data": "http://localhost:4173", "maxTakt": 500}
   },
@@ -38,6 +38,26 @@
           "andel": 0.2,
           "forhamtningar": {"namn": "Menyns förhämtningar", "granser": {"p(95)": 500}},
           "granser": {"p(95)": 1000}
+        }
+      }
+    },
+    "helsida": {
+      "namn": "Hela sidor med bilder och filer",
+      "syfte": "Som en förstagångsbesökare: HTML, bilder, CSS, JavaScript och typsnitt hämtas parallellt",
+      "tid": "5m",
+      "omRod": "Jämför delarna: omvandlade bilder kostar CPU, vanliga bilder och filer kostar mest bandbredd. Titta på listan över tunga bilder.",
+      "scenarier": {
+        "helsida": {
+          "namn": "HTML", "sidor": ["/sv/", "/sv/aktuellt/", "/sv/webb-tv/", "/sv/sok/?avd=webbtv"], "andel": 0.02, "granser": {"p(95)": 3000},
+          "resurser": {
+            "skarmbredd": 1366, "tungBildKb": 300,
+            "helaBesoket": {"namn": "Hela besöket, allt hämtat", "granser": {"p(95)": 5000}},
+            "delar": {
+              "omvandlad_bild": {"namn": "Omvandlade bilder", "monster": "/_next/image", "granser": {"p(95)": 1000}},
+              "fil": {"namn": "CSS, JavaScript och typsnitt", "monster": "\\.(css|js|woff2?)([?]|$)", "granser": {"p(95)": 1000}},
+              "bild": {"namn": "Vanliga bilder", "monster": ".", "granser": {"p(95)": 1000}}
+            }
+          }
         }
       }
     },

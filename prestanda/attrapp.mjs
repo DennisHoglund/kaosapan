@@ -10,6 +10,10 @@ createServer((q, s) => {
   if (v === '/del.xml') return svar(200, `<urlset>${n('/sv/dokument-och-lagar/dokument/motion/m')}${n('/sv/webb-tv/video/debatt/v')}${n('/sv/om/')}</urlset>`);
   if (v.startsWith('/dokumentlista/')) return svar(200, '{"dokumentlista":{}}', 'application/json');
   if (v.startsWith('/_next/data/attrapp/')) return svar(200, '{}', 'application/json');
-  const sida = (t) => `<title>${t}</title><a href="/sv/aktuellt/">A</a><a href="${bas}/sv/sok/">S</a><script id="__NEXT_DATA__">{"buildId":"attrapp"}</script>`;
+  // Bara rätt val ur srcset finns: hämtar k6 fel storlek eller en lat bild blir det 404 och testet rött
+  if (v === '/liten.jpg' || v === '/_next/image/?url=x&w=272') return svar(200, 'x'.repeat(400 * 1024), 'image/jpeg');
+  if (/^\/a\.(css|js)$/.test(v)) return svar(200, 'x', 'text/css');
+  if (/\.jpg$|^\/_next\/image/.test(v)) return svar(404, 'fel val');
+  const sida = (t) => `<title>${t}</title><a href="/sv/aktuellt/">A</a><a href="${bas}/sv/sok/">S</a><link rel="stylesheet" href="/a.css"/><script src="/a.js"></script><img src="/stor.jpg" srcSet="/liten.jpg 400w, /stor.jpg 2000w" sizes="(min-width: 1024px) 380px, 100vw"/><img src="/_next/image/?url=x&amp;w=640" srcSet="/_next/image/?url=x&amp;w=272 1x, /_next/image/?url=x&amp;w=640 2x"/><img loading="lazy" src="/lat.jpg"/><img src="https://media.riksdagen.se/images/far-inte-hamtas"/><script id="__NEXT_DATA__">{"buildId":"attrapp"}</script>`;
   setTimeout(() => svar(v.includes('saknas_') ? 404 : 200, sida('Attrapp')), 5);
 }).listen(PORT, () => console.log(`Attrappen svarar på ${bas}`));
