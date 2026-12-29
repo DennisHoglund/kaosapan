@@ -19,7 +19,7 @@ export function bilderI(html, skarm) {
 
 const attr = (tagg, namn) => ((tagg.match(new RegExp(`\\s${namn}="([^"]*)"`, 'i')) || [])[1] || '').replace(/&amp;/g, '&');
 
-// Samma regler som Chrome: räkna om varje kandidat till pixeltäthet och välj efter skärmens täthet
+// Samma regler som Chrome: räkna om varje kandidat till pixeltäthet och ta den minsta som räcker till skärmen
 function valjBild(src, srcset, sizes, { bredd, tathet }) {
   const plats = platsbredd(sizes, bredd);
   const val = srcset.split(/,\s+/).map((v) => v.trim().split(/\s+/)).filter((v) => v[0])
@@ -27,12 +27,7 @@ function valjBild(src, srcset, sizes, { bredd, tathet }) {
   if (!val.length) return src;
   if (!/\d+w(,|\s*$)/.test(srcset) && src && !val.some((v) => v.d === 1)) val.push({ u: src, d: 1 });
   val.sort((a, b) => a.d - b.d);
-  for (let i = 0; i < val.length - 1; i++) {
-    const denna = val[i].d, nasta = val[i + 1].d;
-    if (nasta < tathet) continue;
-    return (tathet <= 1 && tathet > denna) || tathet >= Math.sqrt(denna * nasta) ? val[i + 1].u : val[i].u;
-  }
-  return val[val.length - 1].u;
+  return (val.find((v) => v.d >= tathet) || val[val.length - 1]).u;
 }
 
 // Hur bred bilden blir på sidan enligt sizes-attributet, i CSS-pixlar

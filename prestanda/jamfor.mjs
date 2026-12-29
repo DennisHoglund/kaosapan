@@ -22,13 +22,16 @@ for (const j of jobb) {
   await p.waitForTimeout(1500);
   const k6 = new Set(bilderI(html, skarm).map((u) => new URL(u, bas).href)), chrome = new Set(storlek.keys());
   const saknas = [...chrome].filter((u) => !k6.has(u)), extra = [...k6].filter((u) => !chrome.has(u));
-  fel += saknas.length + extra.length;
+  // Fel är bara det som står i en <img>. Bilder från JavaScript och CSS syns inte för k6, de redovisas för sig.
+  const taggar = [...html.matchAll(/<img\b[^>]*>/gi)].map((m) => m[0].replace(/&amp;/g, '&')).join(' ');
+  const iTagg = saknas.filter((u) => taggar.includes(u.replace(bas, ''))), utanfor = saknas.filter((u) => !iTagg.includes(u));
+  fel += iTagg.length + extra.length;
   const kb = (l) => [...l].reduce((s, u) => s + (storlek.get(u) || 0), 0);
-  console.log(`${saknas.length || extra.length ? 'SKILJER' : 'LIKA'} ${namn} ${vag}: k6 ${k6.size}, Chrome ${chrome.size} (${utanScroll.size} utan att scrolla), ${kb(chrome)} kB`);
-  saknas.forEach((u) => console.log(`   bara Chrome: ${u}`)); extra.forEach((u) => console.log(`   bara k6:     ${u}`));
-  // Visa märkningen bakom skillnaden, så att det går att se varför
-  if (extra.length) { const t = [...html.matchAll(/<img\b[^>]*>/gi)].map((m) => m[0]).find((x) => extra.some((u) => x.includes(u.replace(bas, '').replace(/&/g, '&amp;')))) || ''; console.log(`   sizes="${(t.match(/sizes="([^"]*)"/i) || [])[1]}" bredder: ${[...((t.match(/srcset="([^"]*)"/i) || [])[1] || '').matchAll(/\s([\d.]+[wx])/g)].map((m) => m[1]).join(' ')}`); }
-  for (const u of saknas.filter((x) => !x.includes('/_next/image'))) { const n = html.indexOf(u.split('/').pop()); console.log(`   var i HTML (${u.slice(-14)}): ${n < 0 ? 'finns inte' : html.slice(Math.max(0, n - 130), n + 60).replace(/\s+/g, ' ')}`); }
+  console.log(`${iTagg.length || extra.length ? 'SKILJER' : 'LIKA'} ${namn} ${vag}: k6 ${k6.size}, Chrome ${chrome.size} (${utanScroll.size} utan att scrolla), ${kb(chrome)} kB`);
+  utanfor.forEach((u) => console.log(`   läggs in av JavaScript eller CSS, mäts inte: ${storlek.get(u)} kB ${u}`));
+  iTagg.forEach((u) => console.log(`   bara Chrome: ${u}`)); extra.forEach((u) => console.log(`   bara k6:     ${u}`));
+  if (extra.length) { const t = [...html.matchAll(/<img\b[^>]*>/gi)].map((m) => m[0]).find((x) => extra.some((u) => x.includes(u.replace(bas, '').replace(/&/g, '&amp;')))) || ''; console.log(`   sizes="${(t.match(/sizes="([^"]*)"/i) || [])[1]}"`); }
+  [...storlek].sort((a, b) => b[1] - a[1]).slice(0, 2).filter(([, k]) => k > 100).forEach(([u, k]) => console.log(`   tung: ${k} kB ${u}`));
   await ctx.close();
 }
 await b.close();
