@@ -64,3 +64,5 @@ Mot prod går det inte att köra över `maxTakt` (anrop per sekund och scenario)
 ## Prova utan trafik
 
 `node prestanda/attrapp.mjs` startar en låtsassajt. Kör sedan med `lokal` som miljö. Pipelinen gör det för alla testfall vid varje push.
+
+`[prod]` i commit-texten kör alla test försiktigt mot prod.
