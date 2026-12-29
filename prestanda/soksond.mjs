@@ -1,14 +1,15 @@
 import { chromium } from '@playwright/test';
-const b = await chromium.launch(); const p = await (await b.newContext({ locale: 'sv-SE' })).newPage();
-await p.goto('https://www.riksdagen.se/sv/sok/', { waitUntil: 'load' }); await p.waitForTimeout(3000);
-console.log('INPUTS', JSON.stringify(await p.evaluate(() => [...document.querySelectorAll('input:not([type=checkbox]):not([type=radio])')].map((i) => ({ n: i.name, id: i.id, t: i.type, ph: i.placeholder, a: i.getAttribute('aria-label'), vis: !!i.offsetParent })))));
-for (const t of [/avvisa|neka|endast nödvändiga|nödvändiga/i]) await p.getByRole('button', { name: t }).first().click({ timeout: 2000 }).catch(() => {});
-p.on('request', (r) => { if (['fetch', 'xhr', 'document'].includes(r.resourceType()) && /sok|search/i.test(r.url())) console.log('ANROP', r.method(), r.url()); });
-const f = p.locator('main input[type=search]:visible, main input[type=text]:visible, input[type=search]:visible').first();
-await f.fill('kommunalskatt'); await f.press('Enter'); await p.waitForTimeout(6000);
-console.log('URL', p.url());
-const traffar = () => p.evaluate(() => (document.querySelector('main')?.innerText.match(/[^\n]*(träffar|resultat)[^\n]*/gi) || []).slice(0, 5));
-console.log('TRÄFFAR', JSON.stringify(await traffar()));
-for (const u of ['/sv/sok/?q=zzqxqz', '/sv/sok/?sok=zzqxqz', '/sv/sok/?avd=dokument&p=501', '/sv/sok/?avd=dokument&p=1001']) { const r = await p.goto('https://www.riksdagen.se' + u); await p.waitForTimeout(2000); console.log('PROV', u, r.status(), JSON.stringify(await traffar())); }
-console.log('MENY', JSON.stringify(await p.goto('https://www.riksdagen.se/sv/').then(() => p.evaluate(() => [...document.querySelectorAll('header a[href^="/sv/"], nav a[href^="/sv/"]')].map((a) => a.getAttribute('href'))))));
+const b = await chromium.launch();
+for (const v of ['/sv/', '/sv/aktuellt/', '/sv/webb-tv/']) {
+  const p = await (await b.newContext({ locale: 'sv-SE', viewport: { width: 1366, height: 768 } })).newPage(); const a = [];
+  p.on('requestfinished', async (r) => { const z = await r.sizes().catch(() => ({})); a.push([r.resourceType(), r.url(), Math.round((z.responseBodySize || 0) / 1024)]); });
+  const r = await p.goto('https://www.riksdagen.se' + v, { waitUntil: 'load' }); await p.waitForTimeout(3000); const html = await r.text();
+  console.log('SOND ##', v);
+  const t = {}; a.forEach(([ty, u, k]) => { const n = ty + ' ' + new URL(u).host; (t[n] ??= [0, 0])[0]++; t[n][1] += k; }); console.log('SOND', JSON.stringify(t));
+  a.filter((x) => ['image', 'font', 'stylesheet'].includes(x[0])).slice(0, 22).forEach((x) => console.log('SOND  ', x[0], x[2] + 'kB', x[1].slice(0, 190), html.includes(x[1].replace(/&/g, '&amp;').replace('https://www.riksdagen.se', '')) ? 'IHTML' : 'saknas'));
+  const js = a.filter((x) => x[0] === 'script'); console.log('SOND script i html', js.filter((x) => html.includes(new URL(x[1]).pathname)).length, 'av', js.length, js.filter((x) => !html.includes(new URL(x[1]).pathname)).slice(0, 4).map((x) => x[1].slice(0, 100)).join(' '));
+  [...html.matchAll(/<img[^>]*>/g)].slice(0, 60).filter((_, i) => i % 6 === 0).forEach((m) => console.log('SOND IMG', m[0].slice(0, 700)));
+  [...html.matchAll(/<link[^>]*>/g)].slice(0, 30).forEach((m) => console.log('SOND LINK', m[0].slice(0, 220)));
+  console.log('SOND img', (html.match(/<img/g) || []).length, 'lazy', (html.match(/loading="lazy"/g) || []).length, 'source', (html.match(/<source/g) || []).length, 'bakgrund', (html.match(/background-image/g) || []).length);
+}
 await b.close();
