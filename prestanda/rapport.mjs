@@ -84,7 +84,7 @@ function diagram(r, langd) {
   for (let s = 0; s <= langd; s += tsteg) tid.push(`<text class="ax" x="${x(s)}" y="${H - 7}" text-anchor="middle">${langd > 180 ? `${(s / 60).toLocaleString('sv-SE')} min` : `${s} s`}</text>`);
   const p = urval(r.punkter, grans || Infinity);
   return `<figure><figcaption>${esc(r.namn)}: svarstid under körningen${p.length < r.punkter.length ? ` (${tal(p.length)} av ${tal(r.punkter.length)} anrop visas, de långsammaste är med)` : ''}</figcaption>
-<svg class="dia" viewBox="0 0 ${B} ${H}" role="img" aria-label="${esc(r.namn)}: median ${ms(r.med)}, långsammast ${ms(r.max)}">${linjer.join('')}${tid.join('')}
+<svg class="dia${p.length > 200 ? ' tat' : ''}" viewBox="0 0 ${B} ${H}" role="img" aria-label="${esc(r.namn)}: median ${ms(r.med)}, långsammast ${ms(r.max)}">${linjer.join('')}${tid.join('')}
 ${p.map(([s, m]) => `<circle${grans && m >= grans ? ' class="over"' : ''} cx="${x(s).toFixed(1)}" cy="${y(m).toFixed(1)}" r="${p.length > 200 ? 3 : 4}" data-t="${ms(m)} efter ${Math.round(s)} s"/>`).join('')}
 ${grans ? `<line class="grans" x1="${v}" x2="${B - h}" y1="${y(grans)}" y2="${y(grans)}"/><text class="granstext" x="${B - h}" y="${y(grans) - 5}" text-anchor="end">gräns ${ms(grans)}</text>` : ''}</svg></figure>`;
 }
@@ -100,7 +100,7 @@ const kort = (k) => {
   const langd = Math.max(1, (k.slut - k.start) / 1000), roda = k.rader.filter((r) => r.granser.some((g) => !g.ok));
   const visa = roda.length ? roda : [k.rader[0]], ovriga = k.rader.filter((r) => !visa.includes(r));
   return `<section class="test" id="${k.test}"><header><h2>${esc(k.def.namn || k.test)}</h2>${status(k.ok, k.ok ? 'Klarar gränserna' : 'Klarar inte gränserna')}</header>
-<p class="syfte">${esc(k.def.syfte)}. ${tal(k.anrop)} anrop, start ${klocka(k.start, { hour: '2-digit', minute: '2-digit' })}.</p>
+<p class="syfte">${esc(k.def.syfte)}${/[.?!]$/.test(k.def.syfte) ? '' : '.'} ${tal(k.anrop)} anrop, start ${klocka(k.start, { hour: '2-digit', minute: '2-digit' })}.</p>
 ${[...k.fel, ...k.missar].map((f) => `<p class="obs">${esc(f)}</p>`).join('')}
 <div class="rull"><table><thead><tr><th>Del</th><th class="n">Anrop</th><th class="n">Median</th><th class="n">95 av 100</th><th class="n">Långsammast</th><th>Gräns</th><th>Trend (95 av 100)</th></tr></thead><tbody>
 ${k.rader.map((r) => `<tr><th scope="row">${esc(r.namn)}</th><td class="n">${tal(r.antal)}</td><td class="n">${ms(r.med)}</td><td class="n">${ms(r.p95)}</td><td class="n">${ms(r.max)}</td><td>${r.granser.map((g) => `<div>${status(g.ok, `${mattnamn[g.m] || g.m} under ${ms(g.grans)}${g.ok ? '' : `, blev ${ms(g.varde)}`}`)}</div>`).join('')}</td><td>${trend(r)}</td></tr>`).join('')}
@@ -125,17 +125,19 @@ h2{font-size:21px;line-height:1.25;margin:0}.test header{display:flex;flex-wrap:
 .ikon{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 .rull{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;padding:8px 14px 8px 0;border-top:1px solid var(--linje);vertical-align:top}thead th{border-top:0;color:var(--dov);font-weight:500;font-size:14px;white-space:nowrap}tbody th{font-weight:500;min-width:130px}.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td{white-space:nowrap}td.brett{white-space:normal}
 .oversikt a{color:inherit}.oversikt h2{margin-bottom:8px}.obs{background:var(--felyta);color:var(--fel);padding:8px 12px;border-radius:4px;margin:0 0 10px}.tips{margin:14px 0 0;max-width:72ch}
-.dior{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr));gap:16px 24px;margin-top:18px}figure{margin:0;min-width:0;max-width:760px}figcaption{font-size:14px;color:var(--dov);margin-bottom:4px}.dia{width:100%;height:auto;display:block;touch-action:pan-y}
+.dior{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr));gap:16px 24px;margin-top:18px}figure{margin:0;min-width:0}figcaption{font-size:14px;color:var(--dov);margin-bottom:4px}.dia{width:100%;height:auto;display:block;touch-action:pan-y}
 .rut{stroke:var(--linje)}.ax{fill:var(--dov);font-size:12px}.dia circle{fill:var(--data);stroke:var(--yta);stroke-width:1}.dia circle.over{fill:var(--fel)}.dia circle.vald{stroke:var(--text);stroke-width:2}.grans{stroke:var(--text);stroke-dasharray:5 4;stroke-width:1.3}.granstext{fill:var(--text);font-size:12px;font-weight:600;paint-order:stroke;stroke:var(--yta);stroke-width:4px}
 .spark{width:82px;height:22px;vertical-align:-5px;margin-right:8px}.spark polyline{fill:none;stroke:var(--data);stroke-width:2}.spark circle{fill:var(--data)}.dov{color:var(--dov)}
 details{margin-top:14px}summary{cursor:pointer;color:var(--data)}.las dl{margin:10px 0 0;display:grid;gap:10px;max-width:72ch}.las dt{font-weight:600}.las dd{margin:0}
 #tips{position:fixed;pointer-events:none;background:var(--text);color:var(--yta);font-size:13px;padding:4px 8px;border-radius:4px;opacity:0;white-space:nowrap}
 @media print{body{background:#fff}.test{break-inside:avoid}.topp{print-color-adjust:exact;-webkit-print-color-adjust:exact}details{display:none}}
+.dia.tat circle{stroke-width:.3}.oversikt .rull{overflow:visible}.oversikt td.brett{padding-right:0}
+@media(max-width:560px){.test,.oversikt,.las{padding:16px}.oversikt thead{display:none}.oversikt tr{display:grid;grid-template-columns:1fr auto;border-top:1px solid var(--linje);padding:9px 0}.oversikt th,.oversikt td{border:0;padding:0}.oversikt td.brett{grid-column:1/-1;color:var(--dov);font-size:14px}}
 </style></head><body><div class="topp"><div class="bredd"><h1>${roda ? `${roda} av ${alla} prestandatest klarar inte sina gränser` : `Alla ${alla} prestandatest klarar sina gränser`}</h1>
 <p>riksdagen.se, miljö: ${miljoer.map(esc).join(', ')}. ${klocka(start, { dateStyle: 'long' })}, ${takter.map(esc).join(' och ')} anrop per sekund och testdel, ${tal(korningar.reduce((s, k) => s + k.anrop, 0))} anrop totalt.${lagt ? ' Lasten var låg: rapporten visar svarstider, inte hur många besökare webbplatsen klarar.' : ''}</p></div></div>
-<main class="bredd"><section class="oversikt"><h2>Översikt</h2><div class="rull"><table><thead><tr><th>Test</th><th>Vad det visar</th><th>Resultat</th></tr></thead><tbody>
-${korningar.map((k) => `<tr><th scope="row"><a href="#${k.test}">${esc(k.def.namn || k.test)}</a></th><td class="brett">${esc(k.def.syfte)}</td><td>${status(k.ok, k.ok ? 'Klarar' : 'Klarar inte')}</td></tr>`).join('')}
-${ejKorda.map((t) => `<tr><th scope="row">${esc(cfg.tester[t].namn || t)}</th><td class="brett">${esc(cfg.tester[t].syfte)}</td><td class="dov">Inte kört</td></tr>`).join('')}</tbody></table></div></section>
+<main class="bredd"><section class="oversikt"><h2>Översikt</h2><div class="rull"><table><thead><tr><th>Test</th><th>Resultat</th><th>Vad det visar</th></tr></thead><tbody>
+${korningar.map((k) => `<tr><th scope="row"><a href="#${k.test}">${esc(k.def.namn || k.test)}</a></th><td>${status(k.ok, k.ok ? 'Klarar' : 'Klarar inte')}</td><td class="brett">${esc(k.def.syfte)}</td></tr>`).join('')}
+${ejKorda.map((t) => `<tr><th scope="row">${esc(cfg.tester[t].namn || t)}</th><td class="dov">Inte kört</td><td class="brett">${esc(cfg.tester[t].syfte)}</td></tr>`).join('')}</tbody></table></div></section>
 ${korningar.map(kort).join('\n')}
 <section class="las"><h2>Så läser du rapporten</h2><dl><dt>Median</dt><dd>Hälften av anropen gick snabbare än så här. Det är vad en vanlig besökare märker.</dd><dt>95 av 100</dt><dd>95 av 100 anrop gick snabbare än så här. Kallas ofta p95 och visar hur det är för dem som har otur.</dd><dt>Cache</dt><dd>En färdig kopia av sidan som går snabbt att skicka. Efter en stund måste sidan byggas om, och då kan det ta längre tid.</dd><dt>Ny varje gång</dt><dd>Testet hämtar en ny adress vid varje anrop, så att servern måste arbeta på riktigt.</dd><dt>Gräns</dt><dd>Gränserna är satta av testteamet i config.json. De är inte ett krav från leverantören eller i lag.</dd></dl></section></main><div id="tips" role="status"></div>
 <script>const T=document.getElementById('tips');document.querySelectorAll('.dia').forEach(s=>{const c=[...s.querySelectorAll('circle')];let v;const av=()=>{v&&v.classList.remove('vald');v=null;T.style.opacity=0};

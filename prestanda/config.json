@@ -23,7 +23,7 @@
   "tester": {
     "bas": {
       "namn": "Vardagstrafik",
-      "syfte": "Vardagstrafik: varm cache, cachemissar och en webbläsares förhämtningar",
+      "syfte": "Blandad trafik: populära sidor, ovanliga sidor och det webbläsaren hämtar i förväg",
       "varmUpp": true,
       "omRod": "Se vilken del som är röd. Är populära sidor långsamma men medianen låg beror det oftast på att cachen går ut.",
       "scenarier": {

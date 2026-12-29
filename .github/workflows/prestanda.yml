@@ -51,8 +51,6 @@ jobs:
           done
           node prestanda/rapport.mjs
           exit $kod
-      - if: always() && contains(github.event.head_commit.message, '[logg]')
-        run: gzip -9c resultat/rapport.html | base64 -w 3000 | sed 's/^/RAPP:/'
       - if: always()
         uses: actions/upload-artifact@v4
         with: { name: prestandarapport, path: resultat/rapport.html, retention-days: 30 }
