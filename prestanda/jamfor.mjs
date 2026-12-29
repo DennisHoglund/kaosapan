@@ -26,7 +26,9 @@ for (const j of jobb) {
   const kb = (l) => [...l].reduce((s, u) => s + (storlek.get(u) || 0), 0);
   console.log(`${saknas.length || extra.length ? 'SKILJER' : 'LIKA'} ${namn} ${vag}: k6 ${k6.size}, Chrome ${chrome.size} (${utanScroll.size} utan att scrolla), ${kb(chrome)} kB`);
   saknas.forEach((u) => console.log(`   bara Chrome: ${u}`)); extra.forEach((u) => console.log(`   bara k6:     ${u}`));
-  if (saknas.length + extra.length) [...html.matchAll(/<img\b[^>]*>/gi)].map((m) => m[0]).filter((t) => extra.some((u) => t.includes(u.slice(-25).replace(/&/g, '&amp;')))).slice(0, 4).forEach((t) => console.log('   HTML:', t.replace(/class="[^"]*"/, '').slice(0, 900)));
+  // Visa märkningen bakom skillnaden, så att det går att se varför
+  if (extra.length) { const t = [...html.matchAll(/<img\b[^>]*>/gi)].map((m) => m[0]).find((x) => extra.some((u) => x.includes(u.replace(bas, '').replace(/&/g, '&amp;')))) || ''; console.log(`   sizes="${(t.match(/sizes="([^"]*)"/i) || [])[1]}" bredder: ${[...((t.match(/srcset="([^"]*)"/i) || [])[1] || '').matchAll(/\s([\d.]+[wx])/g)].map((m) => m[1]).join(' ')}`); }
+  for (const u of saknas.filter((x) => !x.includes('/_next/image'))) { const n = html.indexOf(u.split('/').pop()); console.log(`   var i HTML (${u.slice(-14)}): ${n < 0 ? 'finns inte' : html.slice(Math.max(0, n - 130), n + 60).replace(/\s+/g, ' ')}`); }
   await ctx.close();
 }
 await b.close();
