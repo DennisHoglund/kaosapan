@@ -1,25 +1,49 @@
-# Prestandatester (k6)
+# Prestandatester för riksdagen.se
 
-1. `node prestanda/hamta-sidor.mjs` – skapar `sidor.json` ur sajtkartan
-2. `k6 run -e BAS=https://<testmiljö> -e TAKT=20 -e TID=10m prestanda/k6.js`
+**Allt som brukar ändras ligger i `config.json`**: miljöer, last, sidtyper, testfall och gränsvärden.
 
-| Scenario | Vad det visar |
+## Köra
+
+```
+node prestanda/hamta-sidor.mjs prod
+k6 run -e TEST=bas -e MILJO=prod -e PROFIL=verifiera prestanda/k6.js
+```
+
+Testmiljön (adressen skrivs inte in i repot):
+
+```
+BAS=https://<test> node prestanda/hamta-sidor.mjs test
+k6 run -e MILJO=test -e BAS=https://<test> -e DATA=https://<test-data> -e PROFIL=last -e TEST=sok prestanda/k6.js
+```
+
+HTML-rapport: sätt `K6_WEB_DASHBOARD=true` och `K6_WEB_DASHBOARD_EXPORT=rapport.html`.
+Slutkod 99 betyder att ett gränsvärde inte höll, så pipelinen blir röd.
+
+## Ändra
+
+| Jag vill… | Ändra i `config.json` |
 |---|---|
-| traff | Populära sidor om och om igen – varm cache |
-| miss | Ny adress varje gång – servern måste arbeta |
-| besok | Startsidan plus menyns förhämtningar, som en webbläsare |
+| justera ett gränsvärde (ms) | `tester.<test>.scenarier.<del>.granser` |
+| ändra last eller längd | `profiler` |
+| följa med när sajten byter adresser | `sidtyper.<typ>.monster` |
+| lägga till ett testfall | nytt block under `tester` |
 
-De tre ovan körs tillsammans. Andra tester väljs med `-e TEST=`:
+Ett nytt testfall kräver ingen kod:
 
-| TEST | Vad det visar |
-|---|---|
-| kall | Väntar ut cachen (`VILA`, 190 s) och lägger sedan på full last. Kräver att ingen annan trafik finns, alltså testmiljön |
-| utgang | En tung sida (`SIDA`) hela tiden – skriver ut toppar över 400 ms och när de kom |
+```json
+"kalender": {
+  "syfte": "Kalendern med olika månader",
+  "scenarier": { "kalender": { "sidor": ["/sv/aktuellt/kalendersida/?p={tal:1-50}"], "granser": { "p(95)": 2000 } } }
+}
+```
 
-`node prestanda/sondera.mjs` letar efter svagheter med enstaka anrop.
+`sidor` är `"populara"`, `"typ:<sidtyp>"` eller en egen lista. Platshållare: `{unik}`, `{ord}`, `{tal:1-500}`.
+Fler val: `andel` (av takten), `status` (väntad kod), `maste` (text i svaret), `tillagg`, `loggaOver` (ms), `faser`, `vard: "data"`.
 
-`TAKT` är anrop per sekund **per scenario** (`besok` gör dessutom 8 förhämtningar per varv).
-Mot prod stoppar scriptet allt över `TAKT=2` om inte `PROD_GODKAND=ja` är satt.
-Med `BAS` mot testmiljön: kör även steg 1 med samma `BAS`, så att adresserna finns där.
-HTML-rapport: sätt `K6_WEB_DASHBOARD=true K6_WEB_DASHBOARD_EXPORT=rapport.html`.
-Gränsvärdena är startvärden. Sätt egna när ni har en veckas mätningar.
+## Skydd
+
+Mot prod går det inte att köra över `maxTakt` (anrop per sekund och scenario) utan `PROD_GODKAND=ja`, även om man valt fel miljö.
+
+## Prova utan trafik
+
+`node prestanda/attrapp.mjs` startar en låtsassajt. Kör sedan med `lokal` som miljö. Pipelinen gör det för alla testfall vid varje push.

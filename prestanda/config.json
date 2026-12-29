@@ -1,0 +1,70 @@
+{
+  "miljoer": {
+    "prod":  { "bas": "https://www.riksdagen.se", "data": "https://data.riksdagen.se", "maxTakt": 2 },
+    "test":  { "bas": "", "data": "", "maxTakt": 500 },
+    "lokal": { "bas": "http://localhost:4173", "data": "http://localhost:4173", "maxTakt": 500 }
+  },
+  "profiler": {
+    "verifiera": { "takt": 1, "tid": "45s" },
+    "natt":      { "takt": 2, "tid": "10m" },
+    "last":      { "takt": 20, "tid": "15m" }
+  },
+  "cache": { "livslangdSekunder": 180, "marginalSekunder": 10 },
+  "sida": { "maste": "__NEXT_DATA__", "sparrtitel": "begränsad tillgång" },
+  "popularaSidor": ["/sv/", "/sv/aktuellt/", "/sv/sok/", "/sv/webb-tv/", "/sv/ledamoter-och-partier/ledamoterna/", "/sv/dokument-och-lagar/"],
+  "sidtyper": {
+    "dokument":     { "monster": "^/sv/dokument-och-lagar/dokument/", "antal": 600, "minst": 100 },
+    "video":        { "monster": "^/sv/webb-tv/video/", "antal": 600, "minst": 100 },
+    "redaktionell": { "monster": "^/sv/", "antal": 600, "minst": 100 },
+    "sok": {
+      "mall": "/sv/sok/?avd=dokument&doktyp={doktyp}&sok={ord}", "antal": 600, "minst": 100,
+      "doktyp": ["bet", "mot", "prop", "ip"],
+      "ord": ["skola", "vård", "klimat", "energi", "försvar", "polis", "skatt", "bostad", "järnväg", "skog", "jordbruk", "kultur", "idrott", "pension", "miljö", "vatten", "vindkraft", "kärnkraft", "forskning", "universitet", "barn", "äldre", "trafik", "flyg", "sjöfart", "handel", "tull", "bistånd", "migration", "arbete", "hälsa", "tandvård", "läkemedel", "domstol", "integritet", "språk", "bibliotek", "museum", "fiske", "jakt"]
+    }
+  },
+  "tester": {
+    "bas": {
+      "syfte": "Vardagstrafik: varm cache, cachemissar och en webbläsares förhämtningar",
+      "varmUpp": true,
+      "scenarier": {
+        "traff": { "sidor": "populara", "granser": { "med": 300, "p(95)": 500 } },
+        "miss_sok": { "sidor": "typ:sok", "andel": 0.25, "granser": { "p(95)": 3000 } },
+        "miss_redaktionell": { "sidor": "typ:redaktionell", "andel": 0.25, "granser": { "p(95)": 3000 } },
+        "miss_video": { "sidor": "typ:video", "andel": 0.25, "granser": { "p(95)": 3000 } },
+        "miss_dokument": { "sidor": "typ:dokument", "andel": 0.25, "granser": { "p(95)": 3000 } },
+        "besok": { "sidor": ["/sv/"], "andel": 0.2, "forhamtningar": true, "granser": { "p(95)": 1000 } }
+      }
+    },
+    "kall": {
+      "syfte": "Full last direkt efter att cachen gått ut. Kräver en miljö utan annan trafik",
+      "vantaUtCache": true,
+      "scenarier": { "kall": { "sidor": "populara", "faser": true, "granser": { "p(95)": 3000 } } }
+    },
+    "utgang": {
+      "syfte": "En tung sida hela tiden: får besökare vänta varje gång cachen går ut?",
+      "varmUpp": true, "tid": "5m",
+      "scenarier": { "utgang": { "sidor": ["/sv/sok/?avd=dokument&doktyp=mot&sok=kommunalskatt"], "loggaOver": 600, "granser": { "p(99)": 1000 } } }
+    },
+    "sok": {
+      "syfte": "Bara unika sökningar: vad klarar sökmotorn?",
+      "scenarier": { "sok": { "sidor": "typ:sok", "granser": { "med": 1500, "p(95)": 3000 } } }
+    },
+    "bladdring": {
+      "syfte": "Djup bläddring i sökresultat, som robotar gör",
+      "scenarier": { "bladdring": { "sidor": ["/sv/sok/?avd=dokument&p={tal:1-500}"], "granser": { "p(95)": 3000 } } }
+    },
+    "kampanj": {
+      "syfte": "Delade länkar med unika parametrar: går de förbi cachen?",
+      "varmUpp": true,
+      "scenarier": { "kampanj": { "sidor": "populara", "tillagg": "?utm_source={unik}", "granser": { "p(95)": 1000 } } }
+    },
+    "saknas": {
+      "syfte": "Gamla länkar och robotar: hur dyr är en 404 för ett dokument?",
+      "scenarier": { "saknas": { "sidor": ["/sv/dokument-och-lagar/dokument/motion/saknas_{unik}/"], "status": 404, "granser": { "p(95)": 1500 } } }
+    },
+    "oppnadata": {
+      "syfte": "Dokumentlistan i öppna data med olika sökord",
+      "scenarier": { "oppnadata": { "vard": "data", "sidor": ["/dokumentlista/?sok={ord}&utformat=json&p={tal:1-20}"], "maste": "dokumentlista", "granser": { "p(95)": 3000 } } }
+    }
+  }
+}
