@@ -52,6 +52,8 @@ for (const [typ, vag] of Object.entries(SIDOR)) {
   const per = {}; anrop.forEach((a) => { const h = new URL(a.url).host; per[h] ??= [0, 0]; per[h][0]++; per[h][1] += a.kb; });
   console.log('  värdar', JSON.stringify(per));
   anrop.filter((a) => ['fetch', 'xhr'].includes(a.typ) || a.url.includes('_next/image')).slice(0, 25).forEach((a) => console.log('  ', a.typ, a.m, a.status, a.ttfb + 'ms', a.kb + 'kB', a.url.slice(0, 260), a.body || '', JSON.stringify({ c: a.cache['cache-control'], age: a.cache.age, x: a.cache['x-nextjs-cache'] || a.cache['x-cache'] })));
+  const nd = anrop.filter((a) => a.url.includes('_next/data'));
+  console.log('  SUMMA', typ, JSON.stringify({ anrop: anrop.length, kB: anrop.reduce((x, a) => x + a.kb, 0), forhamtningar: nd.length, utanCache: nd.filter((a) => /no-store/.test(a.cache['cache-control'] || '')).length, htmlKomprimerad: anrop.find((a) => a.typ === 'document')?.kb }));
   await vila(1500);
 }
 await b.close();
