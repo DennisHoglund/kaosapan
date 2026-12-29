@@ -52,10 +52,12 @@ Fler val: `andel` (av takten), `status` (väntad kod), `maste` (text i svaret), 
 
 ## Bilder och filer (`helsida`)
 
-Bara `helsida` hämtar bilder, CSS, JavaScript och typsnitt. De läses ur HTML-sidan vid varje besök, som `inferHtmlResources` i Gatling.
+Bara `helsida` (dator) och `helsida_mobil` hämtar bilder, CSS, JavaScript och typsnitt. De läses ur HTML-sidan vid varje besök, som `inferHtmlResources` i Gatling.
 Ett besök är 30–40 anrop, därför är `andel` 0.02: då motsvarar `TAKT` ungefär anrop per sekund även här.
 Hämtning sker bara från värdarna i `resursvardar`. Mot testmiljön: `-e RESURSVARDAR=<webbvärd>,<bildvärd>`, annars bara webbvärden.
-Inte med: filer som laddas av JavaScript, bilder med `loading="lazy"`, webbanalys och socket-anslutningen.
+Skärmarna ligger under `skarmar`: `bredd` i CSS-pixlar och `tathet`. Bildstorleken väljs efter dem, med samma regler som Chrome.
+`node prestanda/jamfor.mjs` jämför valen med riktiga Chrome, bild för bild. Kör den när sajtens HTML har ändrats.
+Inte med: filer som laddas av JavaScript, webbanalys och socket-anslutningen.
 
 ## Skydd
 

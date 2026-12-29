@@ -43,7 +43,7 @@ jobs:
       - uses: actions/cache@v4
         with: { path: resultat/historik.json, key: 'prestanda-historik-${{ github.run_id }}', restore-keys: prestanda-historik- }
       - env:
-          TESTER: ${{ inputs.test || 'bas helsida utgang sok bladdring kampanj saknas oppnadata' }}
+          TESTER: ${{ inputs.test || 'bas helsida helsida_mobil utgang sok bladdring kampanj saknas oppnadata' }}
         run: |
           kod=0; mkdir -p resultat
           for t in $TESTER; do
@@ -56,3 +56,13 @@ jobs:
       - if: always()
         uses: actions/upload-artifact@v4
         with: { name: prestandarapport, path: resultat/rapport.html, retention-days: 30 }
+  bildval:   # väljer k6 samma bilder som Chrome?
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[prod]') || contains(github.event.head_commit.message, '[bildval]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci && npx playwright install --with-deps chromium
+      - run: node prestanda/jamfor.mjs prod

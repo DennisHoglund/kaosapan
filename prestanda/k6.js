@@ -5,6 +5,7 @@ import http from 'k6/http';
 import exec from 'k6/execution';
 import { check, sleep } from 'k6';
 import { Trend, Counter } from 'k6/metrics';
+import { resurserI } from './resurser.js';
 
 const cfg = JSON.parse(open('./config.json'));
 const sidor = JSON.parse(open('./sidor.json'));
@@ -105,40 +106,17 @@ function forhamta(bas, html) {
 }
 
 // Motsvarar Gatlings inferHtmlResources: läser ut det som står i HTML-sidan och hämtar det parallellt (högst 6 per värd, som en webbläsare).
-// Filer som JavaScript laddar senare, och bilder med loading="lazy", kommer inte med.
+// Bildstorleken väljs efter skärmen i config.json. Kontrollera valet mot riktiga Chrome med jamfor.mjs.
 function hamtaResurser(bas, html, val) {
-  const adresser = resurserI(html, val.skarmbredd).map((u) => (u.startsWith('//') ? `https:${u}` : u.startsWith('/') ? bas + u : u)).filter((u) => /^https?:/.test(u) && RESURSVARDAR.includes(vard(u)));
+  const adresser = resurserI(html, cfg.skarmar[val.skarm]).map((u) => (u.startsWith('//') ? `https:${u}` : u.startsWith('/') ? bas + u : u)).filter((u) => /^https?:/.test(u) && RESURSVARDAR.includes(vard(u)));
   const unika = [...new Set(adresser)];
   if (!check(unika, { 'sidan har resurser': (u) => u.length > 0 })) return;
   const delen = (u) => Object.keys(val.delar).find((id) => new RegExp(val.delar[id].monster).test(u));
-  http.batch(unika.map((u) => ['GET', u, null, { headers: HUVUD, responseType: 'binary', tags: { name: delen(u) } }])).forEach((x, i) => {
+  http.batch(unika.map((u) => ['GET', u, null, { headers: { ...HUVUD, 'User-Agent': `k6-prestandatest ${val.skarm}` }, responseType: 'binary', tags: { name: delen(u) } }])).forEach((x, i) => {
     const del = delen(unika[i]);
     svarstid.add(x.timings.duration, { del });
     if (!check(x, { 'resurs 200': () => x.status === 200 })) console.warn(`resurs ${x.status} ${unika[i]}`);
     const kb = x.body ? x.body.byteLength / 1024 : 0;
     if (del !== 'fil' && kb > val.tungBildKb) bildKb.add(kb, { fil: unika[i], sida: (html.match(/<title[^>]*>([^<]*)/) || [])[1] || '' });
   });
-}
-
-function resurserI(html, bredd) {
-  const attr = (tagg, namn) => ((tagg.match(new RegExp(`\\s${namn}="([^"]*)"`, 'i')) || [])[1] || '').replace(/&amp;/g, '&');
-  const ut = [];
-  for (const [t] of html.matchAll(/<script\b[^>]*>/gi)) if (attr(t, 'src') && !/\snomodule/i.test(t)) ut.push(attr(t, 'src'));
-  for (const [t] of html.matchAll(/<link\b[^>]*>/gi)) if (/^(stylesheet|preload)$/i.test(attr(t, 'rel')) && !/^image$/i.test(attr(t, 'as'))) ut.push(attr(t, 'href'));
-  for (const [t] of html.matchAll(/<img\b[^>]*>/gi)) if (!/loading="lazy"/i.test(t)) ut.push(valjBild(attr(t, 'src'), attr(t, 'srcset'), attr(t, 'sizes'), bredd));
-  return ut.filter(Boolean);
-}
-
-// Väljer bildstorlek ur srcset ungefär som webbläsaren gör på en vanlig skärm (1x)
-function valjBild(src, srcset, sizes, bredd) {
-  const val = srcset.split(/,\s+/).map((v) => v.trim().split(/\s+/)).filter((v) => v[0]).map(([u, d]) => ({ u, d: d || '1x' }));
-  if (!val.length) return src;
-  if (!val[0].d.endsWith('w')) return (val.find((v) => v.d === '1x') || val[0]).u;
-  let mal = bredd;
-  for (const del of sizes.split(',')) {
-    const min = del.match(/min-width:\s*(\d+)/), max = del.match(/max-width:\s*(\d+)/), m = del.match(/([\d.]+)(px|vw)\s*$/);
-    if (m && (!min || bredd >= Number(min[1])) && (!max || bredd <= Number(max[1]))) { mal = m[2] === 'vw' ? (bredd * m[1]) / 100 : Number(m[1]); break; }
-  }
-  const sorterad = val.sort((a, b) => parseInt(a.d) - parseInt(b.d));
-  return (sorterad.find((v) => parseInt(v.d) >= mal) || sorterad[sorterad.length - 1]).u;
 }

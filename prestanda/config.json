@@ -7,6 +7,10 @@
   "profiler": {"verifiera": {"takt": 1, "tid": "45s"}, "natt": {"takt": 2, "tid": "10m"}, "last": {"takt": 20, "tid": "15m"}},
   "cache": {"livslangdSekunder": 180, "marginalSekunder": 10},
   "sida": {"maste": "__NEXT_DATA__", "sparrtitel": "begränsad tillgång"},
+  "skarmar": {
+    "dator": { "bredd": 1366, "hojd": 768, "tathet": 1, "lata": true },
+    "mobil": { "bredd": 390, "hojd": 844, "tathet": 3, "mobil": true, "lata": true }
+  },
   "popularaSidor": ["/sv/", "/sv/aktuellt/", "/sv/sok/", "/sv/webb-tv/", "/sv/ledamoter-och-partier/ledamoterna/", "/sv/dokument-och-lagar/"],
   "sidtyper": {
     "dokument": {"monster": "^/sv/dokument-och-lagar/dokument/", "antal": 600, "minst": 100},
@@ -42,7 +46,7 @@
       }
     },
     "helsida": {
-      "namn": "Hela sidor med bilder och filer",
+      "namn": "Hela sidor i dator",
       "syfte": "Som en förstagångsbesökare: HTML, bilder, CSS, JavaScript och typsnitt hämtas parallellt",
       "tid": "5m",
       "omRod": "Jämför delarna: omvandlade bilder kostar CPU, vanliga bilder och filer kostar mest bandbredd. Titta på listan över tunga bilder.",
@@ -50,7 +54,27 @@
         "helsida": {
           "namn": "HTML", "sidor": ["/sv/", "/sv/aktuellt/", "/sv/webb-tv/", "/sv/sok/?avd=webbtv"], "andel": 0.02, "granser": {"p(95)": 3000},
           "resurser": {
-            "skarmbredd": 1366, "tungBildKb": 300,
+            "skarm": "dator", "tungBildKb": 300,
+            "helaBesoket": {"namn": "Hela besöket, allt hämtat", "granser": {"p(95)": 5000}},
+            "delar": {
+              "omvandlad_bild": {"namn": "Omvandlade bilder", "monster": "/_next/image", "granser": {"p(95)": 1000}},
+              "fil": {"namn": "CSS, JavaScript och typsnitt", "monster": "\\.(css|js|woff2?)([?]|$)", "granser": {"p(95)": 1000}},
+              "bild": {"namn": "Vanliga bilder", "monster": ".", "granser": {"p(95)": 1000}}
+            }
+          }
+        }
+      }
+    },
+    "helsida_mobil": {
+      "namn": "Hela sidor i mobil",
+      "syfte": "Som en förstagångsbesökare med högupplöst mobil: HTML, bilder, CSS, JavaScript och typsnitt hämtas parallellt",
+      "tid": "5m",
+      "omRod": "Jämför delarna: omvandlade bilder kostar CPU, vanliga bilder och filer kostar mest bandbredd. Titta på listan över tunga bilder.",
+      "scenarier": {
+        "helsida": {
+          "namn": "HTML", "sidor": ["/sv/", "/sv/aktuellt/", "/sv/webb-tv/", "/sv/sok/?avd=webbtv"], "andel": 0.02, "granser": {"p(95)": 3000},
+          "resurser": {
+            "skarm": "mobil", "tungBildKb": 300,
             "helaBesoket": {"namn": "Hela besöket, allt hämtat", "granser": {"p(95)": 5000}},
             "delar": {
               "omvandlad_bild": {"namn": "Omvandlade bilder", "monster": "/_next/image", "granser": {"p(95)": 1000}},
