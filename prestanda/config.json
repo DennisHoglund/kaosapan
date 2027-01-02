@@ -19,9 +19,9 @@
     "video": {"monster": "^/sv/webb-tv/video/", "antal": 5000, "minst": 100},
     "redaktionell": {"monster": "^/sv/", "antal": 5000, "minst": 100},
     "sok": {
-      "mall": "/sv/sok/?avd=dokument&doktyp={doktyp}&sok={ord}",
+      "mall": "/sv/sok/?avd=dokument&doktyp={doktyp}&sok={ord}%20{ord2}",
       "antal": 5000,
-      "minst": 100,
+      "minst": 5000,
       "doktyp": ["bet", "mot", "prop", "ip"],
       "ord2": ["skola", "budget", "kommun", "stat", "region", "ansvar", "stöd", "kostnad", "tillsyn", "säkerhet", "utbildning", "företag", "familj", "personal", "avgift", "regler", "lag", "beslut", "utredning", "plan", "mål", "resurser", "kvalitet", "samverkan", "digital", "landsbygd", "storstad", "ungdom", "forskare", "marknad", "export", "import", "investering", "skydd", "rätt", "krav", "information", "register", "statistik", "utveckling"],
       "ord": ["skola", "vård", "klimat", "energi", "försvar", "polis", "skatt", "bostad", "järnväg", "skog", "jordbruk", "kultur", "idrott", "pension", "miljö", "vatten", "vindkraft", "kärnkraft", "forskning", "universitet", "barn", "äldre", "trafik", "flyg", "sjöfart", "handel", "tull", "bistånd", "migration", "arbete", "hälsa", "tandvård", "läkemedel", "domstol", "integritet", "språk", "bibliotek", "museum", "fiske", "jakt"]
