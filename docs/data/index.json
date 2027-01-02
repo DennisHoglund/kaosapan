@@ -1,5 +1,18 @@
 [
  {
+  "runId": "2027-01-02T09-06-28",
+  "date": "2027-01-02T09:18:14.886Z",
+  "baseUrl": "https://www.riksdagen.se",
+  "baseSeed": 27010200,
+  "sessions": 18,
+  "findings": 84,
+  "bySeverity": {
+   "medel": 76,
+   "hög": 5,
+   "låg": 3
+  }
+ },
+ {
   "runId": "2027-01-01T09-45-24",
   "date": "2027-01-01T09:56:14.238Z",
   "baseUrl": "https://www.riksdagen.se",
@@ -366,19 +379,6 @@
   "findings": 3,
   "bySeverity": {
    "medel": 3
-  }
- },
- {
-  "runId": "2026-11-29T07-46-13",
-  "date": "2026-11-29T07:48:22.881Z",
-  "baseUrl": "https://www.riksdagen.se",
-  "baseSeed": 26112908,
-  "sessions": 1,
-  "findings": 7,
-  "bySeverity": {
-   "medel": 2,
-   "hög": 3,
-   "låg": 2
   }
  }
 ]
